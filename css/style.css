@@ -2,22 +2,22 @@
 
 /* Tema predefinito: lavagna e oro in una taverna addobbata, come nei quiz show di riferimento. */
 :root {
-  --bg: radial-gradient(60% 55% at 100% 100%, rgba(31, 122, 58, .38), transparent 70%),
-    radial-gradient(45% 45% at 0% 100%, rgba(31, 122, 58, .22), transparent 70%),
+  --bg: radial-gradient(60% 55% at 100% 100%, rgba(28, 100, 12, .5), transparent 70%),
+    radial-gradient(45% 45% at 0% 100%, rgba(28, 100, 12, .3), transparent 70%),
     radial-gradient(120% 90% at 50% 0%, #5a2c14 0%, #2a1309 45%, #120704 100%);
-  --clue-ink: #f2bd45;
+  --clue-ink: #f7c03a;
   --garland: 9px;
   --gap: #0a0503;
-  --line: #d9a441;
+  --line: #f0a81c;
   --gapw: 3px;
-  --frame: 4px solid #d9a441;
-  --tile: #0d141b;
+  --frame: 4px solid #f0a81c;
+  --tile: #0c141c;
   --tile-hi: #17222b;
   --tile-off: #0a0f14;
   --clue-bg: radial-gradient(90% 90% at 50% 40%, #18232c, #0d141b 60%, #080c10);
   --cat-font: "Young Serif", Georgia, serif;
   --cat-case: none;
-  --gold: #f2bd45;
+  --gold: #f7c03a;
   --num: "Young Serif", Georgia, serif;
   --snow: #f4f7ff;
   --berry: #c8102e;
