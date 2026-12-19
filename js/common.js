@@ -30,7 +30,7 @@
 
   // ---------- decorazioni ----------
   function lights() {
-    const colors = ["#ff3b4e", "#ffcc4d", "#37d68c", "#f4f7ff"];
+    const colors = ["#ff3b4e", "#ffcc4d", "#37d68c", "#ffe6a8"];
     const row = el("div", { class: "lights", "aria-hidden": "true" });
     const n = Math.max(12, Math.round(window.innerWidth / 70));
     for (let i = 0; i < n; i++) {
