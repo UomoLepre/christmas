@@ -2,7 +2,11 @@
 
 /* Tema predefinito: lavagna e oro in una taverna addobbata, come nei quiz show di riferimento. */
 :root {
-  --bg: radial-gradient(120% 90% at 50% 0%, #5a2c14 0%, #2a1309 45%, #120704 100%);
+  --bg: radial-gradient(60% 55% at 100% 100%, rgba(31, 122, 58, .38), transparent 70%),
+    radial-gradient(45% 45% at 0% 100%, rgba(31, 122, 58, .22), transparent 70%),
+    radial-gradient(120% 90% at 50% 0%, #5a2c14 0%, #2a1309 45%, #120704 100%);
+  --clue-ink: #f2bd45;
+  --garland: 9px;
   --gap: #0a0503;
   --line: #d9a441;
   --gapw: 2px;
@@ -23,6 +27,8 @@
 /* Tema alternativo: tabellone blu classico. */
 :root[data-theme="blu"] {
   --bg: radial-gradient(120% 90% at 50% 0%, #0c1a6e 0%, #050a33 60%);
+  --clue-ink: #f4f7ff;
+  --garland: 3px;
   --gap: #01031a;
   --line: #01031a;
   --gapw: 7px;
@@ -59,7 +65,7 @@ button { cursor: pointer; }
 .lights {
   position: fixed; top: 0; left: 0; right: 0; height: 26px; z-index: 3;
   display: flex; justify-content: space-around; pointer-events: none;
-  border-top: 3px solid #0a3d27;
+  border-top: var(--garland) solid #14663a; box-shadow: inset 0 2px 0 #0a3d27;
 }
 .lights i {
   width: 12px; height: 17px; margin-top: 3px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
@@ -154,7 +160,7 @@ button { cursor: pointer; }
 @keyframes zoom { from { transform: scale(.25); opacity: 0; } }
 .clue-label { font-family: var(--display); color: var(--gold); font-size: clamp(1.1rem, 2vw, 2.2rem); letter-spacing: .04em; margin: 0; }
 .clue-q {
-  margin: 0; max-width: 24ch; font-size: clamp(1.7rem, 4.2vw, 4.8rem); line-height: 1.18;
+  color: var(--clue-ink); margin: 0; max-width: 24ch; font-size: clamp(1.7rem, 4.2vw, 4.8rem); line-height: 1.18;
   text-shadow: 4px 4px 0 var(--gap); text-wrap: balance;
 }
 .clue-q.long { max-width: 34ch; font-size: clamp(1.4rem, 3.2vw, 3.6rem); }
