@@ -120,7 +120,9 @@ button { cursor: pointer; }
   transition: filter .12s;
 }
 .tile:hover { filter: brightness(1.25); }
-.tile.used { background: var(--tile-off); color: rgba(255, 204, 77, .16); text-shadow: none; }
+/* come nel quiz show: la casella giocata resta vuota */
+.tile.used { background: var(--tile-off); color: transparent; text-shadow: none; }
+.tile.used:hover, .tile.used:focus-visible { color: rgba(255, 204, 77, .3); }
 
 /* ---------- punteggi ---------- */
 .scores {
@@ -178,6 +180,7 @@ button { cursor: pointer; }
   margin: 0; font-family: var(--display); color: var(--gold);
   font-size: clamp(1.8rem, 4vw, 4.4rem); text-shadow: 4px 4px 0 var(--gap);
 }
+.answer:not([hidden])::before { content: ""; display: block; width: min(60vw, 900px); height: 2px; margin: 0 auto 3.5vh; background: var(--gold); opacity: .8; }
 .fact { margin: 0; max-width: 60ch; font-size: clamp(1rem, 1.5vw, 1.6rem); opacity: .85; }
 .clue-actions { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; align-items: center; font-size: clamp(1rem, 1.4vw, 1.5rem); }
 .btn {
