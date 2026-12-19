@@ -30,7 +30,7 @@
   function play(cat, q, id, tile) {
     const given = new Set();
     openQuestion({
-      label: `${cat.name} · ${q.value}`,
+      label: `${cat.name} per ${q.value}`,
       q,
       afterReveal(box) {
         if (!state.teams.length) return;

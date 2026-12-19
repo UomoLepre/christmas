@@ -9,12 +9,14 @@
   --garland: 9px;
   --gap: #0a0503;
   --line: #d9a441;
-  --gapw: 2px;
-  --frame: 3px solid #d9a441;
-  --tile: #1a2226;
-  --tile-hi: #2a353a;
-  --tile-off: #10161a;
-  --clue-bg: radial-gradient(90% 90% at 50% 40%, #2c383d, #1a2226 60%, #0f1518);
+  --gapw: 3px;
+  --frame: 4px solid #d9a441;
+  --tile: #0d141b;
+  --tile-hi: #17222b;
+  --tile-off: #0a0f14;
+  --clue-bg: radial-gradient(90% 90% at 50% 40%, #18232c, #0d141b 60%, #080c10);
+  --cat-font: "Young Serif", Georgia, serif;
+  --cat-case: none;
   --gold: #f2bd45;
   --num: "Young Serif", Georgia, serif;
   --snow: #f4f7ff;
@@ -29,6 +31,8 @@
   --bg: radial-gradient(120% 90% at 50% 0%, #0c1a6e 0%, #050a33 60%);
   --clue-ink: #f4f7ff;
   --garland: 3px;
+  --cat-font: var(--display);
+  --cat-case: uppercase;
   --gap: #01031a;
   --line: #01031a;
   --gapw: 7px;
@@ -106,7 +110,7 @@ button { cursor: pointer; }
   border: 0; padding: .3em .5em;
 }
 .cat {
-  font-family: var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--gold);
+  font-family: var(--cat-font); text-transform: var(--cat-case); letter-spacing: .02em; color: var(--gold);
   font-size: clamp(.95rem, min(1.9vw, 3.6vh), 2.1rem); line-height: 1.1;
   text-shadow: 2px 2px 0 var(--gap);
 }
