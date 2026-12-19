@@ -253,7 +253,7 @@ window.JEOPARDY = {
           "type": "open",
           "question": "Prima di fondare la Lamborghini, cosa produceva Ferruccio Lamborghini?",
           "answer": "Trattori",
-          "funFact": "Lamborghini fondò la sua casa automobilistica nel 1963, dopo una disputa con Enzo Ferrari."
+          "funFact": "Lamborghini fondò la sua casa automobilistica nel 1963; secondo la leggenda, dopo uno scontro con Enzo Ferrari."
         },
         {
           "value": 400,

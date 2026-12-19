@@ -75,7 +75,7 @@
   const same = (a, b) => String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
   let current = null;
 
-  // opts: { label, q, afterReveal(box, close), onClose(revealed) }
+  // opts: { label, q, revealLabel, qClass, afterReveal(box, close), onClose(revealed) }
   function openQuestion(opts) {
     if (current) current.close();
     const q = opts.q;
@@ -85,11 +85,11 @@
     const extra = el("div", { class: "clue-actions" });
     const answer = el("p", { class: "answer", hidden: true }, q.answer);
     const fact = q.funFact ? el("p", { class: "fact", hidden: true }, q.funFact) : null;
-    const revealBtn = el("button", { class: "btn", type: "button", onclick: reveal }, "Mostra la risposta");
+    const revealBtn = el("button", { class: "btn", type: "button", onclick: reveal }, opts.revealLabel || "Mostra la risposta");
     const box = el("section", { class: "clue", role: "dialog", "aria-modal": "true", "aria-label": opts.label },
       el("button", { class: "ghost clue-close", type: "button", onclick: close }, "Chiudi"),
       el("p", { class: "clue-label" }, opts.label),
-      el("h2", { class: "clue-q" + (q.question.length > 110 ? " long" : "") }, q.question),
+      el("h2", { class: "clue-q" + (q.question.length > 110 ? " long" : "") + (opts.qClass ? " " + opts.qClass : "") }, q.question),
       multiple ? el("ol", { class: "opts" }, q.options.map((o, i) =>
         el("li", { class: same(o, q.answer) ? "right" : "" }, el("b", null, "ABCD"[i]), o))) : answer,
       fact,

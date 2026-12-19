@@ -4,6 +4,8 @@ Giochi a quiz per una serata di Natale tra amici: si collega il PC alla TV, uno 
 
 - **Jeopardy** (`jeopardy.html`): 5 categorie × 5 domande, da 100 a 500 punti. Due categorie "da ragazze", due "da ragazzi", una natalizia.
 - **Lui vs Lei** (`lui-vs-lei.html`): i ragazzi rispondono alle domande da ragazze, le ragazze a quelle da ragazzi. 16 carte per parte.
+- **Indovina la domanda** (`indovina-la-domanda.html`): sullo schermo appare la risposta, bisogna trovare la domanda. 24 carte, Natale e cultura pop.
+- **Natale in emoji** (`natale-in-emoji.html`): film, canzoni e tradizioni natalizie da indovinare dalle emoji. 24 carte.
 
 ## Come si gioca
 
@@ -16,7 +18,7 @@ Apri `index.html` con un doppio click: non serve installare niente. I font arriv
 
 ## Cambiare le domande
 
-Le domande stanno in `data/jeopardy.js` e `data/lui-vs-lei.js`. Ogni domanda ha questa forma:
+Le domande stanno nei file della cartella `data/`, uno per gioco. Ogni domanda ha questa forma:
 
 ```js
 { "value": 300, "type": "multiple", "question": "...", "options": ["A", "B", "C", "D"], "answer": "B", "funFact": "..." }

@@ -162,20 +162,28 @@ button { cursor: pointer; }
 .btn.no { background: var(--berry); color: var(--snow); }
 .clue-close { position: absolute; top: 40px; right: 2vw; }
 
+/* ---------- mazzo singolo ---------- */
+.solo { position: relative; z-index: 1; flex: 1; min-height: 0; margin: 0 2vw 2vh; grid-template-columns: repeat(6, 1fr); }
+.card.used { background: var(--tile-off); color: rgba(255, 204, 77, .25); text-shadow: none; }
+.card.used small { opacity: .45; }
+.clue-q.emoji { font-size: clamp(3rem, 9vw, 10rem); text-shadow: none; max-width: none; letter-spacing: .08em; }
+.clue-q.reverse { color: var(--gold); font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 7vw, 8rem); }
+.clue-q.reverse + .answer { font-family: var(--clue); color: var(--snow); max-width: 26ch; font-size: clamp(1.5rem, 3.4vw, 3.8rem); line-height: 1.2; text-wrap: balance; }
+
 /* ---------- hub ---------- */
-.hub { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 8vw; gap: 5vh; }
+.hub { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 30px 8vw 0; gap: 3.5vh; }
 .hub h1 {
   font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.08;
-  font-size: clamp(3rem, 10vw, 11rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
+  font-size: clamp(2.6rem, min(7.5vw, 13vh), 9rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
 }
 .hub p { margin: 0; font-size: clamp(1.1rem, 1.8vw, 2rem); max-width: 40ch; }
 .games { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 7px; background: var(--gap); border-radius: 4px; }
 .games a {
-  display: block; padding: 4vh 2.5vw; text-decoration: none; color: var(--snow);
+  display: block; padding: 2.6vh 2.5vw; text-decoration: none; color: var(--snow);
   background: linear-gradient(160deg, var(--tile-hi), var(--tile) 55%);
 }
 .games a:hover { filter: brightness(1.2); }
-.games strong { display: block; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.8rem, 4vw, 4.4rem); text-shadow: 4px 4px 0 var(--gap); }
+.games strong { display: block; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.6rem, min(3.4vw, 6vh), 3.8rem); text-shadow: 4px 4px 0 var(--gap); }
 .games span { font-size: clamp(1rem, 1.4vw, 1.5rem); }
 
 /* ---------- lui vs lei ---------- */
@@ -205,6 +213,7 @@ button { cursor: pointer; }
   body { overflow: auto; }
   .board { min-height: 70vh; margin: 0 4px; gap: 3px; padding: 3px; }
   .duel, .games, .opts { grid-template-columns: 1fr; }
+  .solo { grid-template-columns: repeat(3, 1fr); }
   .deck { min-height: 60vh; }
 }
 @media (prefers-reduced-motion: reduce) {

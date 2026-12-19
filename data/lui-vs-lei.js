@@ -12,7 +12,7 @@ window.LUI_VS_LEI = {
         "Unghie"
       ],
       "answer": "Ciglia",
-      "funFact": "Il nome viene dallo spagnolo 'máscara', maschera."
+      "funFact": "Il nome è parente dello spagnolo 'máscara' e dell'italiano 'maschera'."
     },
     {
       "topic": "Capelli",
@@ -197,7 +197,7 @@ window.LUI_VS_LEI = {
     {
       "topic": "Videogiochi",
       "type": "open",
-      "question": "Come si chiama l'idraulico coi baffi e la salopette rossa di Nintendo?",
+      "question": "Come si chiama l'idraulico di Nintendo coi baffi, il cappello rosso e la salopette blu?",
       "answer": "Mario"
     },
     {
