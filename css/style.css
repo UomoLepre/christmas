@@ -1,12 +1,18 @@
 @import url("https://fonts.googleapis.com/css2?family=Anton&family=Young+Serif&display=swap");
 
+/* Tema predefinito: lavagna e oro in una taverna addobbata, come nei quiz show di riferimento. */
 :root {
-  --night: #050a33;
-  --gap: #01031a;
-  --tile: #1226b8;
-  --tile-hi: #1d3cea;
-  --tile-off: #0a1257;
-  --gold: #ffcc4d;
+  --bg: radial-gradient(120% 90% at 50% 0%, #5a2c14 0%, #2a1309 45%, #120704 100%);
+  --gap: #0a0503;
+  --line: #d9a441;
+  --gapw: 2px;
+  --frame: 3px solid #d9a441;
+  --tile: #1a2226;
+  --tile-hi: #2a353a;
+  --tile-off: #10161a;
+  --clue-bg: radial-gradient(90% 90% at 50% 40%, #2c383d, #1a2226 60%, #0f1518);
+  --gold: #f2bd45;
+  --num: "Young Serif", Georgia, serif;
   --snow: #f4f7ff;
   --berry: #c8102e;
   --pine: #0f7b4b;
@@ -14,12 +20,28 @@
   --clue: "Young Serif", Georgia, "Times New Roman", serif;
 }
 
+/* Tema alternativo: tabellone blu classico. */
+:root[data-theme="blu"] {
+  --bg: radial-gradient(120% 90% at 50% 0%, #0c1a6e 0%, #050a33 60%);
+  --gap: #01031a;
+  --line: #01031a;
+  --gapw: 7px;
+  --frame: 0 solid transparent;
+  --tile: #1226b8;
+  --tile-hi: #1d3cea;
+  --tile-off: #0a1257;
+  --clue-bg: radial-gradient(90% 90% at 50% 40%, #1d3cea, #1226b8 55%, #0a1670);
+  --gold: #ffcc4d;
+  --num: var(--display);
+}
+
 * { box-sizing: border-box; }
 
 html, body { height: 100%; margin: 0; }
+html { font-variant-numeric: lining-nums; }
 
 body {
-  background: radial-gradient(120% 90% at 50% 0%, #0c1a6e 0%, var(--night) 60%);
+  background: var(--bg);
   color: var(--snow);
   font-family: var(--clue);
   overflow: hidden;
@@ -69,8 +91,8 @@ button { cursor: pointer; }
   position: relative; z-index: 1; flex: 1; min-height: 0;
   display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: minmax(0, 1fr) repeat(5, minmax(0, 1.5fr));
   grid-auto-flow: column;
-  gap: 7px; padding: 7px; margin: 0 2vw; background: var(--gap);
-  border-radius: 4px;
+  gap: var(--gapw); padding: var(--gapw); margin: 0 2vw; background: var(--line);
+  border: var(--frame); border-radius: 4px; box-shadow: 0 10px 40px rgba(0, 0, 0, .55);
 }
 .cat, .tile {
   display: grid; place-items: center; text-align: center;
@@ -78,16 +100,16 @@ button { cursor: pointer; }
   border: 0; padding: .3em .5em;
 }
 .cat {
-  font-family: var(--display); text-transform: uppercase; letter-spacing: .04em;
+  font-family: var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--gold);
   font-size: clamp(.95rem, min(1.9vw, 3.6vh), 2.1rem); line-height: 1.1;
   text-shadow: 2px 2px 0 var(--gap);
 }
 .cat[data-kind="natale"] {
-  background: linear-gradient(160deg, #e2203f, var(--berry) 55%);
+  color: var(--snow); background: linear-gradient(160deg, #e2203f, var(--berry) 55%);
   box-shadow: inset 0 -6px 0 var(--pine);
 }
 .tile {
-  font-family: var(--display); color: var(--gold);
+  font-family: var(--num); color: var(--gold);
   font-size: clamp(1.6rem, min(4.4vw, 8.5vh), 5.5rem); line-height: 1; text-shadow: 4px 4px 0 var(--gap);
   transition: filter .12s;
 }
@@ -102,21 +124,21 @@ button { cursor: pointer; }
 }
 .team {
   display: flex; align-items: center; gap: .5rem;
-  background: var(--gap); border-radius: 6px; padding: .3rem .6rem;
+  background: var(--gap); border: var(--frame); border-width: 2px; border-radius: 999px; padding: .3rem 1rem;
 }
 .team input {
   width: 9em; background: none; border: 0; border-bottom: 1px dashed rgba(244, 247, 255, .3);
   font-size: clamp(.9rem, 1.2vw, 1.3rem);
 }
 .team output {
-  font-family: var(--display); color: var(--gold); min-width: 3.2em; text-align: right;
+  font-family: var(--num); color: var(--gold); min-width: 3.2em; text-align: right;
   font-size: clamp(1.3rem, 2.1vw, 2.4rem);
 }
 .team button {
   width: 1.9em; height: 1.9em; border-radius: 50%; border: 0; line-height: 1;
-  background: var(--tile); font-size: clamp(1rem, 1.3vw, 1.4rem);
+  background: var(--tile-hi); font-size: clamp(1rem, 1.3vw, 1.4rem);
 }
-.team button:hover { background: var(--tile-hi); }
+.team button:hover { filter: brightness(1.4); }
 .team .rm { background: none; opacity: .5; }
 
 /* ---------- domanda ---------- */
@@ -124,9 +146,10 @@ button { cursor: pointer; }
   position: fixed; inset: 0; z-index: 5;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3.5vh;
   padding: 6vh 6vw; text-align: center;
-  background: radial-gradient(90% 90% at 50% 40%, var(--tile-hi), var(--tile) 55%, #0a1670);
+  background: var(--clue-bg);
   animation: zoom .28s ease-out;
 }
+.clue::before { content: ""; position: absolute; inset: 16px; border: var(--frame); border-radius: 6px; pointer-events: none; }
 .clue[hidden] { display: none; }
 @keyframes zoom { from { transform: scale(.25); opacity: 0; } }
 .clue-label { font-family: var(--display); color: var(--gold); font-size: clamp(1.1rem, 2vw, 2.2rem); letter-spacing: .04em; margin: 0; }
@@ -160,7 +183,8 @@ button { cursor: pointer; }
 .btn.quiet { background: var(--gap); color: var(--snow); }
 .btn.on { background: var(--pine); color: var(--snow); }
 .btn.no { background: var(--berry); color: var(--snow); }
-.clue-close { position: absolute; top: 40px; right: 2vw; }
+.clue-close { position: absolute; top: 40px; right: 2.5vw; z-index: 1; }
+.hub .ghost { align-self: flex-start; }
 
 /* ---------- mazzo singolo ---------- */
 .solo { position: relative; z-index: 1; flex: 1; min-height: 0; margin: 0 2vw 2vh; grid-template-columns: repeat(6, 1fr); }
@@ -177,7 +201,7 @@ button { cursor: pointer; }
   font-size: clamp(2.6rem, min(7.5vw, 13vh), 9rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
 }
 .hub p { margin: 0; font-size: clamp(1.1rem, 1.8vw, 2rem); max-width: 40ch; }
-.games { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 7px; background: var(--gap); border-radius: 4px; }
+.games { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gapw); padding: var(--gapw); background: var(--line); border: var(--frame); border-radius: 4px; }
 .games a {
   display: block; padding: 2.6vh 2.5vw; text-decoration: none; color: var(--snow);
   background: linear-gradient(160deg, var(--tile-hi), var(--tile) 55%);
@@ -194,13 +218,13 @@ button { cursor: pointer; }
 .side[data-side="lei"] header { background: var(--berry); }
 .side h2 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(1.3rem, 2.4vw, 2.7rem); letter-spacing: .03em; }
 .side header small { display: block; font-family: var(--clue); font-size: .5em; letter-spacing: 0; opacity: .9; }
-.side output { font-family: var(--display); color: var(--gold); font-size: clamp(2.2rem, 4.5vw, 5rem); text-shadow: 3px 3px 0 var(--gap); }
+.side output { font-family: var(--num); color: var(--gold); font-size: clamp(2.2rem, 4.5vw, 5rem); text-shadow: 3px 3px 0 var(--gap); }
 .side.turn header { box-shadow: 0 0 0 3px var(--gold); }
-.deck { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 7px; padding: 7px; background: var(--gap); border-radius: 4px; }
+.deck { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: var(--gapw); padding: var(--gapw); background: var(--line); border: var(--frame); border-radius: 4px; }
 .card {
   border: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2em;
   background: linear-gradient(160deg, var(--tile-hi), var(--tile) 55%);
-  font-family: var(--display); color: var(--gold); font-size: clamp(1.4rem, 3vw, 3.4rem); text-shadow: 3px 3px 0 var(--gap);
+  font-family: var(--num); color: var(--gold); font-size: clamp(1.4rem, 3vw, 3.4rem); text-shadow: 3px 3px 0 var(--gap);
 }
 .card small { font-family: var(--clue); color: var(--snow); font-size: clamp(.7rem, 1vw, 1.1rem); text-shadow: none; }
 .card:hover { filter: brightness(1.25); }

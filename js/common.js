@@ -2,6 +2,19 @@
 (function () {
   "use strict";
 
+  // tema: "taverna" (predefinito) oppure "blu"
+  const THEME_KEY = "natale-tema";
+  function theme(set) {
+    try {
+      if (set) localStorage.setItem(THEME_KEY, set);
+      const t = localStorage.getItem(THEME_KEY);
+      if (t === "blu") document.documentElement.dataset.theme = "blu";
+      else delete document.documentElement.dataset.theme;
+      return t === "blu" ? "blu" : "taverna";
+    } catch (e) { return "taverna"; }
+  }
+  theme();
+
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function el(tag, attrs, ...kids) {
@@ -129,6 +142,16 @@
     revealBtn.focus();
   }
 
+  function themeButton(btn) {
+    const label = () => { btn.textContent = theme() === "blu" ? "Passa al tema taverna" : "Passa al tema blu classico"; };
+    btn.addEventListener("click", () => { theme(theme() === "blu" ? "taverna" : "blu"); label(); });
+    label();
+  }
+
   window.Xmas = { el, store, openQuestion };
-  document.addEventListener("DOMContentLoaded", () => { snow(); lights(); });
+  document.addEventListener("DOMContentLoaded", () => {
+    snow(); lights();
+    const btn = document.getElementById("theme");
+    if (btn) themeButton(btn);
+  });
 })();

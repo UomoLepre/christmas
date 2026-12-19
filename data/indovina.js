@@ -89,7 +89,7 @@ window.DECK = {
       "topic": "Cibo",
       "question": "Margherita",
       "answer": "Quale pizza prende il nome da una regina?",
-      "funFact": "Fu dedicata alla regina Margherita di Savoia."
+      "funFact": "Secondo la leggenda fu dedicata alla regina Margherita di Savoia nel 1889."
     },
     {
       "topic": "Cibo",

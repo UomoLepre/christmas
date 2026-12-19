@@ -16,6 +16,10 @@ Apri `index.html` con un doppio click: non serve installare niente. I font arriv
 - Dopo la risposta puoi assegnare i punti a una squadra. I punteggi sono facoltativi: nomi modificabili, `+`/`−` per correggere a mano.
 - La partita resta salvata nel browser anche se ricarichi la pagina. "Nuova partita" azzera tutto.
 
+## Aspetto
+
+Il tema predefinito riprende i quiz show di riferimento: lavagna scura, cornice e numeri oro, sfondo caldo da taverna con le lucine. Dalla pagina iniziale si può passare al tabellone blu classico; la scelta resta salvata.
+
 ## Cambiare le domande
 
 Le domande stanno nei file della cartella `data/`, uno per gioco. Ogni domanda ha questa forma:
