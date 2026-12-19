@@ -6,6 +6,7 @@ Giochi a quiz per una serata di Natale tra amici: si collega il PC alla TV, uno 
 - **Lui vs Lei** (`lui-vs-lei.html`): i ragazzi rispondono alle domande da ragazze, le ragazze a quelle da ragazzi. 16 carte per parte.
 - **Indovina la domanda** (`indovina-la-domanda.html`): sullo schermo appare la risposta, bisogna trovare la domanda. 24 carte, Natale e cultura pop.
 - **Natale in emoji** (`natale-in-emoji.html`): film, canzoni e tradizioni natalizie da indovinare dalle emoji. 24 carte.
+- **Anagrammi di Natale** (`anagrammi.html`): parole natalizie con le lettere mescolate e una sola lettera di aiuto. 24 carte.
 
 ## Come si gioca
 

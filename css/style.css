@@ -204,6 +204,7 @@ button { cursor: pointer; }
 .card.used { background: var(--tile-off); color: rgba(255, 204, 77, .25); text-shadow: none; }
 .card.used small { opacity: .45; }
 .clue-q.emoji { font-size: clamp(3rem, 9vw, 10rem); text-shadow: none; max-width: none; letter-spacing: .08em; }
+.clue-q.anagram { font-family: var(--display); font-weight: 400; letter-spacing: .14em; white-space: pre-line; max-width: none; line-height: 1.5; font-size: clamp(2rem, 5.5vw, 6.5rem); }
 .clue-q.reverse { color: var(--gold); font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 7vw, 8rem); }
 .clue-q.reverse + .answer { font-family: var(--clue); color: var(--snow); max-width: 26ch; font-size: clamp(1.5rem, 3.4vw, 3.8rem); line-height: 1.2; text-wrap: balance; }
 
@@ -214,6 +215,7 @@ button { cursor: pointer; }
   font-size: clamp(2.6rem, min(7.5vw, 13vh), 9rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
 }
 .hub p { margin: 0; font-size: clamp(1.1rem, 1.8vw, 2rem); max-width: 40ch; }
+.games a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .games { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gapw); padding: var(--gapw); background: var(--line); border: var(--frame); border-radius: 4px; }
 .games a {
   display: block; padding: 2.6vh 2.5vw; text-decoration: none; color: var(--snow);
