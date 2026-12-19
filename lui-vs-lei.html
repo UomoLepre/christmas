@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lui vs Lei</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Lui vs Lei</h1>
+    <button class="ghost" id="reset" type="button">Nuova partita</button>
+    <a href="index.html">Tutti i giochi</a>
+  </header>
+  <main class="duel">
+    <section class="side" data-side="lui">
+      <header>
+        <h2>Ragazzi <small>rispondono alle domande da ragazze</small></h2>
+        <output>0</output>
+      </header>
+      <div class="deck"></div>
+    </section>
+    <section class="side" data-side="lei">
+      <header>
+        <h2>Ragazze <small>rispondono alle domande da ragazzi</small></h2>
+        <output>0</output>
+      </header>
+      <div class="deck"></div>
+    </section>
+  </main>
+  <script src="data/lui-vs-lei.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/lui-vs-lei.js"></script>
+</body>
+</html>
