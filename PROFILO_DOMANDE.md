@@ -115,13 +115,11 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 
 ## Natale in emoji
 
-- **Niente canzoni** nelle carte nuove (scelta dell'utente). Categorie: Film, Tradizione, Cibo, Personaggio.
-- Carte 1–10: quelle rimaste dalla prima versione (comprese le canzoni Jingle Bells e Feliz Navidad), nel loro ordine originale.
-- Carte 11–24: le 14 rifatte su richiesta, da rivedere. Tra queste:
-  - Film: Love Actually, Trappola di cristallo, Gremlins, Una promessa è una promessa, L'amore non va in vacanza
-  - Tradizioni: maglione brutto, mutande rosse di Capodanno, Babbo Natale segreto, mercatini
-  - Cibo: struffoli, vin brulé, zampone e lenticchie
-  - Personaggi: Rudolph, Zio Paperone
+- **Niente canzoni** nelle carte nuove (scelta dell'utente).
+- **Il gusto giusto:** simboli classici del Natale, riconoscibili da tutti (Pandoro, Re Magi, Rudolph, slitta, camino, Babbo Natale…). Non film di nicchia, non tradizioni di altri paesi, non cose "da adulti" (cocktail, Capodanno).
+- Carte 1–10: rimaste dalla prima versione, nel loro ordine originale.
+- Carte 11–24, scelte dall'utente in più giri: Pandoro · I Re Magi · La letterina a Babbo Natale · Rudolph · Le lucine dell'albero · Gli elfi di Babbo Natale · La slitta di Babbo Natale · La cioccolata calda · Il pupazzo di neve · Le palline dell'albero · Il camino · Babbo Natale · Il pacco regalo · Il carbone della Befana.
+- **Scartate** (non riproporre): Love Actually, Trappola di cristallo, Gremlins, Una promessa è una promessa, L'amore non va in vacanza, Natale sul Nilo, La vita è meravigliosa, Natale in casa Cupiello, maglione brutto, mutande rosse, Babbo Natale segreto, mercatini, struffoli, vin brulé, zampone e lenticchie, torrone, pan di zenzero, cappelletti, caldarroste, mandarini, cannella, Zio Paperone, Santa Lucia, angelo, bue e asinello, Lo Schiaccianoci, zampognari, countdown di Capodanno, San Silvestro, Vigilia, messa di mezzanotte, ghirlanda, puntale, campane, palla di neve, cappello di Babbo Natale, latte e biscotti, bastoncino di zucchero, stella di Natale, agrifoglio, stella cometa, corona dell'Avvento, trenino, albero di Natale, abete, Polo Nord, Betlemme, sette e mezzo, pattinaggio, scartare i regali, rosso e verde, pigiama coordinato.
 - Solo emoji diffuse: niente emoji uscite dopo il 2020, che su PC vecchi si vedono come quadratini.
 
 ## Da non fare
