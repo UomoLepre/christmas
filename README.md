@@ -14,7 +14,7 @@ Apri `index.html` con un doppio click: non serve installare niente. I font arriv
 
 - Click su una casella per aprire la domanda.
 - `Spazio` mostra la risposta, di nuovo `Spazio` (o `Esc`) torna al tabellone.
-- Dopo la risposta puoi assegnare i punti a una squadra. I punteggi sono facoltativi: nomi modificabili, `+`/`−` per correggere a mano.
+- Dopo la risposta puoi assegnare i punti a una squadra. I punteggi sono facoltativi: nomi modificabili, `+`/`−` per correggere a mano, a passi di 50.
 - La partita resta salvata nel browser anche se ricarichi la pagina. "Nuova partita" azzera tutto.
 
 ## Aspetto

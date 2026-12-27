@@ -61,9 +61,9 @@
       scores.append(el("div", { class: "team" },
         el("input", { value: t.name, "aria-label": "Nome squadra", maxlength: 18,
           oninput(e) { t.name = e.target.value; st.save(); } }),
-        el("button", { type: "button", "aria-label": `Togli 100 a ${t.name}`, onclick: bump(-100) }, "−"),
+        el("button", { type: "button", "aria-label": `Togli 50 a ${t.name}`, onclick: bump(-50) }, "−"),
         el("output", null, String(t.score)),
-        el("button", { type: "button", "aria-label": `Aggiungi 100 a ${t.name}`, onclick: bump(100) }, "+"),
+        el("button", { type: "button", "aria-label": `Aggiungi 50 a ${t.name}`, onclick: bump(50) }, "+"),
         state.teams.length > 1 ? el("button", { class: "rm", type: "button", "aria-label": `Elimina ${t.name}`,
           onclick() { state.teams.splice(i, 1); st.save(); drawScores(); } }, "×") : null
       ));
