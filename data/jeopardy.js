@@ -1,108 +1,122 @@
 // Domande del gioco. Per cambiarle basta modificare questo file.
+// Stile e regole: vedi PROFILO_DOMANDE.md
 window.JEOPARDY = {
   "categories": [
     {
-      "name": "Glow & Gucci",
-      "kind": "lei",
+      "name": "Storia",
+      "kind": "storia",
       "questions": [
         {
           "value": 100,
-          "type": "multiple",
-          "question": "Quale borsa Hermès prende il nome dall'attrice Jane Birkin?",
-          "options": [
-            "Birkin",
-            "Baguette",
-            "Speedy",
-            "Saddle"
-          ],
-          "answer": "Birkin"
+          "type": "open",
+          "question": "In che anno è caduto il muro di Berlino?",
+          "answer": "1989",
+          "funFact": "Cadde la notte del 9 novembre, dopo un annuncio sbagliato in conferenza stampa sull'apertura delle frontiere."
         },
         {
           "value": 200,
-          "type": "open",
-          "question": "Quale maison di moda ha come logo due C intrecciate?",
-          "answer": "Chanel"
+          "type": "multiple",
+          "question": "Chi fu il primo imperatore romano?",
+          "options": [
+            "Giulio Cesare",
+            "Augusto",
+            "Nerone",
+            "Caligola"
+          ],
+          "answer": "Augusto",
+          "funFact": "Giulio Cesare fu dittatore, mai imperatore: il titolo arrivò con il figlio adottivo Ottaviano, detto Augusto."
         },
         {
           "value": 300,
-          "type": "open",
-          "question": "Come si chiama la tecnica di trucco che scolpisce il viso con ombre e luci?",
-          "answer": "Contouring"
+          "type": "multiple",
+          "question": "Quanto durò la Guerra dei Cent'anni?",
+          "options": [
+            "100 anni",
+            "99 anni",
+            "116 anni",
+            "130 anni"
+          ],
+          "answer": "116 anni",
+          "funFact": "Dal 1337 al 1453, con lunghe tregue in mezzo."
         },
         {
           "value": 400,
-          "type": "multiple",
-          "question": "Quale BHA, liposolubile, è usato per esfoliare in profondità i pori?",
-          "options": [
-            "Acido salicilico",
-            "Acido glicolico",
-            "Acido lattico",
-            "Acido mandelico"
-          ],
-          "answer": "Acido salicilico",
-          "funFact": "Glicolico, lattico e mandelico sono invece AHA, idrosolubili."
+          "type": "open",
+          "question": "Quale fu la prima capitale del Regno d'Italia, nel 1861?",
+          "answer": "Torino",
+          "funFact": "Poi toccò a Firenze nel 1865, e infine a Roma nel 1871."
         },
         {
           "value": 500,
-          "type": "open",
-          "question": "Quale stilista francese rivoluzionò la moda nel 1947 con il \"New Look\"?",
-          "answer": "Christian Dior",
-          "funFact": "Vita strettissima e gonna ampia: il nome \"New Look\" lo coniò una giornalista di Harper's Bazaar."
+          "type": "multiple",
+          "question": "Chi era il re d'Italia quando, nel 1946, vinse la Repubblica?",
+          "options": [
+            "Vittorio Emanuele III",
+            "Umberto II",
+            "Umberto I",
+            "Vittorio Emanuele II"
+          ],
+          "answer": "Umberto II",
+          "funFact": "Regnò poco più di un mese: per questo lo chiamano il \"re di maggio\"."
         }
       ]
     },
     {
-      "name": "Rom-com & Serie TV",
-      "kind": "lei",
+      "name": "Cartoni Animati & Serie TV",
+      "kind": "tv",
       "questions": [
         {
           "value": 100,
           "type": "multiple",
-          "question": "In quale città è ambientata la serie Emily in Paris?",
+          "question": "Come si chiama il cane dei Simpson?",
           "options": [
-            "Parigi",
-            "Lione",
-            "Nizza",
-            "Marsiglia"
+            "Palla di Neve",
+            "Piccolo Aiutante di Babbo Natale",
+            "Brian",
+            "Pluto"
           ],
-          "answer": "Parigi"
+          "answer": "Piccolo Aiutante di Babbo Natale",
+          "funFact": "Homer lo adotta proprio nel primo episodio della serie, quello di Natale. Palla di Neve è il gatto."
         },
         {
           "value": 200,
-          "type": "open",
-          "question": "Come si chiama la protagonista di Sex and the City che scrive una rubrica sul sesso?",
-          "answer": "Carrie Bradshaw"
+          "type": "multiple",
+          "question": "Qual è il Pokémon numero 1 del Pokédex?",
+          "options": [
+            "Pikachu",
+            "Bulbasaur",
+            "Charmander",
+            "Mew"
+          ],
+          "answer": "Bulbasaur",
+          "funFact": "Pikachu è solo il numero 25."
         },
         {
           "value": 300,
-          "type": "multiple",
-          "question": "Chi interpreta il Primo Ministro britannico in Love Actually?",
-          "options": [
-            "Hugh Grant",
-            "Colin Firth",
-            "Bill Nighy",
-            "Alan Rickman"
-          ],
-          "answer": "Hugh Grant",
-          "funFact": "Colin Firth, Bill Nighy e Alan Rickman sono nel cast, ma con ruoli diversi."
+          "type": "open",
+          "question": "In quale cittadina dell'Indiana è ambientata Stranger Things?",
+          "answer": "Hawkins",
+          "funFact": "La città è inventata: le riprese sono state fatte soprattutto in Georgia."
         },
         {
           "value": 400,
-          "type": "open",
-          "question": "Come si chiama il personaggio interpretato da Ellen Pompeo in Grey's Anatomy?",
-          "answer": "Meredith Grey"
+          "type": "multiple",
+          "question": "In Friends, come si chiama la scimmietta di Ross?",
+          "options": [
+            "Abu",
+            "Marcel",
+            "George",
+            "Bobo"
+          ],
+          "answer": "Marcel",
+          "funFact": "Abu è la scimmia di Aladdin."
         },
         {
           "value": 500,
-          "type": "multiple",
-          "question": "Da quale scrittrice sono tratti i romanzi alla base di Bridgerton?",
-          "options": [
-            "Julia Quinn",
-            "Jane Austen",
-            "Lisa Kleypas",
-            "Eloisa James"
-          ],
-          "answer": "Julia Quinn"
+          "type": "open",
+          "question": "Qual è il secondo nome di Homer Simpson?",
+          "answer": "Jay",
+          "funFact": "Homer Jay Simpson: la J è un omaggio a Jay Ward, il creatore dei cartoni di Rocky e Bullwinkle."
         }
       ]
     },
@@ -113,161 +127,179 @@ window.JEOPARDY = {
         {
           "value": 100,
           "type": "multiple",
-          "question": "Come viene comunemente chiamata la stella che guidò i Magi fino a Betlemme?",
+          "question": "Quale tra queste è una delle renne di Babbo Natale?",
           "options": [
-            "Stella cometa",
-            "Stella polare",
-            "Sirio",
-            "Venere"
+            "Zampetto",
+            "Coda",
+            "Freccia",
+            "Cannella"
           ],
-          "answer": "Stella cometa",
-          "funFact": "Giotto la dipinse come una cometa nel 1305, forse ispirato dal passaggio della cometa di Halley."
+          "answer": "Freccia",
+          "funFact": "Freccia è il nome italiano di Dasher, la prima renna citata nella poesia del 1823."
         },
         {
           "value": 200,
           "type": "open",
-          "question": "Quante renne trainano la slitta di Babbo Natale, senza contare Rudolph dal naso rosso?",
-          "answer": "Otto",
-          "funFact": "Sono le otto della poesia americana del 1823. Rudolph è arrivato solo nel 1939, in un opuscolo pubblicitario."
+          "question": "Quante sono le renne di Babbo Natale?",
+          "answer": "8, oppure 9 contando Rudolph: valgono tutte e due",
+          "funFact": "Le 8 vengono dalla poesia di Clement C. Moore del 1823. Rudolph, quello col naso rosso, arrivò nel 1939."
         },
         {
           "value": 300,
           "type": "multiple",
-          "question": "Quali sono, per tradizione, i nomi dei tre Re Magi?",
+          "question": "In quale città è nato il pandoro?",
           "options": [
-            "Gaspare, Melchiorre e Geremia",
-            "Gaspare, Melchiorre e Baldassarre",
-            "Qui, Quo e Qua",
-            "Baldovino, Melchiorre e Baldassarre"
+            "Milano",
+            "Verona",
+            "Torino",
+            "Venezia"
           ],
-          "answer": "Gaspare, Melchiorre e Baldassarre",
-          "funFact": "Il Vangelo di Matteo non riporta i nomi e non dice nemmeno che fossero tre."
+          "answer": "Verona",
+          "funFact": "Lo brevettò il pasticcere veronese Domenico Melegatti nel 1894. Milano è la città del panettone."
         },
         {
           "value": 400,
-          "type": "open",
-          "question": "Chi allestì il primo presepe vivente a Greccio, nel 1223?",
-          "answer": "San Francesco d'Assisi",
-          "funFact": "Per questo San Francesco è considerato l'inventore del presepe."
+          "type": "multiple",
+          "question": "Da quale santo deriva la figura di Babbo Natale?",
+          "options": [
+            "San Francesco",
+            "San Nicola",
+            "San Giuseppe",
+            "San Martino"
+          ],
+          "answer": "San Nicola",
+          "funFact": "San Nicola di Myra, vescovo del IV secolo, famoso per i doni ai bambini. Le sue reliquie sono a Bari."
         },
         {
           "value": 500,
           "type": "open",
-          "question": "In quale paese fu eseguita per la prima volta nel 1818 la canzone \"Astro del ciel\" (\"Stille Nacht\")?",
-          "answer": "Austria",
-          "funFact": "Fu cantata nella chiesa di Oberndorf, vicino a Salisburgo, con accompagnamento di chitarra."
+          "question": "Chi allestì il primo presepe, e dove?",
+          "answer": "San Francesco d'Assisi, a Greccio",
+          "funFact": "Era la notte di Natale del 1223, in una grotta vicino a Rieti."
         }
       ]
     },
     {
-      "name": "Calcio",
-      "kind": "lui",
+      "name": "Musica dal 2000",
+      "kind": "musica",
       "questions": [
         {
           "value": 100,
           "type": "multiple",
-          "question": "Quante squadre partecipano normalmente alla Serie A?",
+          "question": "Chi canta Despacito insieme a Daddy Yankee?",
           "options": [
-            "18",
-            "20",
-            "22",
-            "24"
+            "Justin Bieber",
+            "Luis Fonsi",
+            "J Balvin",
+            "Enrique Iglesias"
           ],
-          "answer": "20",
-          "funFact": "Dalla stagione 2004-05 il campionato di Serie A è composto da venti squadre."
+          "answer": "Luis Fonsi",
+          "funFact": "Justin Bieber c'è solo nel remix uscito qualche mese dopo."
+        },
+        {
+          "value": 200,
+          "type": "open",
+          "question": "Con quale canzone i Måneskin vinsero Sanremo e l'Eurovision nel 2021?",
+          "answer": "Zitti e buoni",
+          "funFact": "Erano 31 anni che l'Italia non vinceva l'Eurovision."
+        },
+        {
+          "value": 300,
+          "type": "multiple",
+          "question": "Di chi è l'album \"21\", quello di Rolling in the Deep?",
+          "options": [
+            "Amy Winehouse",
+            "Adele",
+            "Taylor Swift",
+            "Rihanna"
+          ],
+          "answer": "Adele",
+          "funFact": "Il titolo è l'età che Adele aveva quando lo scrisse."
+        },
+        {
+          "value": 400,
+          "type": "multiple",
+          "question": "Chi ha vinto il Festival di Sanremo 2024?",
+          "options": [
+            "Geolier",
+            "Angelina Mango",
+            "Annalisa",
+            "Mahmood"
+          ],
+          "answer": "Angelina Mango",
+          "funFact": "Con La noia. Geolier arrivò secondo, dopo aver vinto il televoto."
+        },
+        {
+          "value": 500,
+          "type": "open",
+          "question": "Qual è il vero nome di Lady Gaga?",
+          "answer": "Stefani Germanotta",
+          "funFact": "Stefani Joanne Angelina Germanotta: ha origini italiane, siciliane da parte di padre."
+        }
+      ]
+    },
+    {
+      "name": "Geografia & Bandiere",
+      "kind": "geo",
+      "questions": [
+        {
+          "value": 100,
+          "type": "open",
+          "question": "Quale paese ha una foglia d'acero sulla bandiera?",
+          "answer": "Canada",
+          "funFact": "La bandiera con la foglia è relativamente giovane: è del 1965."
         },
         {
           "value": 200,
           "type": "multiple",
-          "question": "Quale Nazionale ha vinto i Mondiali di calcio del 2006?",
+          "question": "Qual è la capitale dell'Australia?",
           "options": [
-            "Francia",
-            "Germania",
-            "Italia",
-            "Brasile"
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Perth"
           ],
-          "answer": "Italia",
-          "funFact": "In finale a Berlino l'Italia batté la Francia 5-3 ai rigori, dopo l'1-1 dei tempi regolamentari."
+          "answer": "Canberra",
+          "funFact": "Fu costruita apposta, a metà strada tra Sydney e Melbourne, che non volevano cedersi il titolo."
         },
         {
           "value": 300,
-          "type": "open",
-          "question": "In quale anno l'Italia vinse il suo primo Mondiale di calcio?",
-          "answer": "1934",
-          "funFact": "L'Italia vinse anche il Mondiale successivo, nel 1938, bissando il titolo."
+          "type": "multiple",
+          "question": "Con quanti stati confina l'Italia?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": "6",
+          "funFact": "Francia, Svizzera, Austria, Slovenia, più San Marino e Città del Vaticano."
         },
         {
           "value": 400,
           "type": "multiple",
-          "question": "Come si chiama il rigore calciato con un tiro morbido e centrale, reso celebre dal cecoslovacco Antonín Panenka?",
+          "question": "Quale paese ha una bandiera che non è né rettangolare né quadrata?",
           "options": [
-            "Rovesciata",
-            "Rigore a cucchiaio",
-            "Tacco",
-            "Rabona"
-          ],
-          "answer": "Rigore a cucchiaio",
-          "funFact": "Panenka lo eseguì nella finale dell'Europeo 1976 contro la Germania Ovest."
-        },
-        {
-          "value": 500,
-          "type": "open",
-          "question": "Quale Paese ospitò e vinse la prima edizione dei Mondiali di calcio, nel 1930?",
-          "answer": "Uruguay",
-          "funFact": "In finale l'Uruguay batté l'Argentina per 4-2 a Montevideo."
-        }
-      ]
-    },
-    {
-      "name": "Motori e Pixel",
-      "kind": "lui",
-      "questions": [
-        {
-          "value": 100,
-          "type": "multiple",
-          "question": "In quale Paese ha sede la Ferrari?",
-          "options": [
-            "Germania",
-            "Italia",
-            "Francia",
+            "Svizzera",
+            "Nepal",
+            "Bhutan",
             "Giappone"
           ],
-          "answer": "Italia",
-          "funFact": "La Ferrari ha sede a Maranello, in provincia di Modena."
-        },
-        {
-          "value": 200,
-          "type": "multiple",
-          "question": "Quale pilota del motociclismo è conosciuto come 'Il Dottore'?",
-          "options": [
-            "Valentino Rossi",
-            "Marc Márquez",
-            "Giacomo Agostini",
-            "Casey Stoner"
-          ],
-          "answer": "Valentino Rossi",
-          "funFact": "Il soprannome 'Il Dottore' lo accompagna dai tempi delle sue prime gare nel motomondiale."
-        },
-        {
-          "value": 300,
-          "type": "open",
-          "question": "Prima di fondare la Lamborghini, cosa produceva Ferruccio Lamborghini?",
-          "answer": "Trattori",
-          "funFact": "Lamborghini fondò la sua casa automobilistica nel 1963; secondo la leggenda, dopo uno scontro con Enzo Ferrari."
-        },
-        {
-          "value": 400,
-          "type": "open",
-          "question": "In quale anno uscì il primo Call of Duty?",
-          "answer": "2003",
-          "funFact": "Il primo capitolo fu sviluppato da Infinity Ward."
+          "answer": "Nepal",
+          "funFact": "Sono due triangoli sovrapposti. Svizzera e Vaticano hanno bandiere quadrate."
         },
         {
           "value": 500,
-          "type": "open",
-          "question": "Chi fu il primo campione del mondo di Formula 1, nel 1950?",
-          "answer": "Nino Farina",
-          "funFact": "Farina vinse il titolo con l'Alfa Romeo nella stagione inaugurale del Mondiale di F1."
+          "type": "multiple",
+          "question": "Quale paese ha più fusi orari, contando i territori d'oltremare?",
+          "options": [
+            "Russia",
+            "Stati Uniti",
+            "Francia",
+            "Cina"
+          ],
+          "answer": "Francia",
+          "funFact": "Ne ha 12, grazie a isole sparse in tutti gli oceani. La Russia ne ha 11, la Cina uno solo."
         }
       ]
     }

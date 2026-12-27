@@ -1,7 +1,7 @@
 # Profilo delle domande
 
 Regole per scrivere e correggere le domande dei giochi. Si aggiorna man mano che decidiamo insieme.
-Stato: **bozza v1**. Le voci con ❓ aspettano una risposta.
+Stato: **bozza v2**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelte provvisorie, già applicate al sito, da confermare.
 
 ## Pubblico
 
@@ -22,7 +22,9 @@ Stato: **bozza v1**. Le voci con ❓ aspettano una risposta.
   - Le altre due sono plausibili.
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
-- **Fun fact:** una riga dopo la risposta. ❓ Li teniamo?
+- **Fun fact:** una riga dopo la risposta, che aggiunge una curiosità o spiega la trappola. ⏳ Per ora li teniamo.
+- **Più risposte valide:** se la risposta dipende da come la si conta, valgono tutte e due. ⏳ (es. renne: 8 o 9)
+- **Mix per categoria:** ⏳ circa 3 domande a scelta multipla e 2 aperte.
 
 ## Difficoltà nel Jeopardy
 
@@ -43,8 +45,10 @@ Stato: **bozza v1**. Le voci con ❓ aspettano una risposta.
 | Storia | confermata |
 | Cartoni Animati & Serie TV | confermata |
 | Natale | confermata |
-| ❓ proposta 1 | da scegliere |
-| ❓ proposta 2 | da scegliere |
+| Musica dal 2000 | ⏳ provvisoria |
+| Geografia & Bandiere | ⏳ provvisoria |
+
+Altre proposte se quelle provvisorie non vanno: Cibo dal mondo · Internet, Meme & Videogiochi · Scienza & Corpo umano.
 
 ## Domande approvate (esempi di riferimento)
 
@@ -52,7 +56,17 @@ Stato: **bozza v1**. Le voci con ❓ aspettano una risposta.
    - Opzioni: Zampetto · Coda · **Freccia** · Cannella (trappola a tema cibo).
    - Risposta: Freccia (in inglese Dasher).
 2. **Natale, risposta aperta:** "Quante sono le renne di Babbo Natale?"
-   - Risposta: 8, come nella poesia di Clement C. Moore del 1823; 9 contando Rudolph, arrivato nel 1939.
+   - Risposta: 8, come nella poesia di Clement C. Moore del 1823; 9 contando Rudolph, arrivato nel 1939. Valgono tutte e due.
+
+## Jeopardy v2 (sul sito, da rivedere)
+
+| | Storia | Cartoni Animati & Serie TV | Natale | Musica dal 2000 | Geografia & Bandiere |
+|---|---|---|---|---|---|
+| 100 | Anno della caduta del muro di Berlino (1989) | Cane dei Simpson (Piccolo Aiutante di Babbo Natale; trappola Palla di Neve) | Quale renna? (Freccia; trappola Cannella) | Chi canta Despacito con Daddy Yankee (Luis Fonsi; trappola Bieber) | Bandiera con foglia d'acero (Canada) |
+| 200 | Primo imperatore romano (Augusto; trappola Giulio Cesare) | Pokémon n. 1 (Bulbasaur; trappola Pikachu) | Quante renne (8, o 9 con Rudolph) | Canzone dei Måneskin del 2021 (Zitti e buoni) | Capitale dell'Australia (Canberra; trappola Sydney) |
+| 300 | Durata della Guerra dei Cent'anni (116; trappola 100) | Città di Stranger Things (Hawkins) | Città del pandoro (Verona; trappola Milano) | Di chi è l'album "21" (Adele) | Quanti stati confinano con l'Italia (6) |
+| 400 | Prima capitale d'Italia (Torino) | Scimmia di Ross in Friends (Marcel; trappola Abu) | Santo da cui nasce Babbo Natale (San Nicola; trappola San Francesco) | Vincitrice di Sanremo 2024 (Angelina Mango; trappola Geolier) | Bandiera non rettangolare (Nepal; trappola Svizzera) |
+| 500 | Re d'Italia nel 1946 (Umberto II; trappola Vittorio Emanuele III) | Secondo nome di Homer (Jay) | Primo presepe (San Francesco, Greccio) | Vero nome di Lady Gaga (Stefani Germanotta) | Paese con più fusi orari (Francia; trappola Russia) |
 
 ## Da non fare
 

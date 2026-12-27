@@ -2,7 +2,7 @@
   "use strict";
   const { el, store, openQuestion, award } = window.Xmas;
   const game = window.JEOPARDY;
-  const st = store("natale-jeopardy-v1", { used: {} });
+  const st = store("natale-jeopardy-v2", { used: {} });
   const state = st.data;
 
   const board = document.querySelector(".board");
