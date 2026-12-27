@@ -250,56 +250,55 @@ window.JEOPARDY = {
       "questions": [
         {
           "value": 100,
-          "type": "multiple",
-          "question": "Quale formaggio va nella carbonara classica?",
-          "options": [
-            "Parmigiano",
-            "Pecorino romano",
-            "Grana padano",
-            "Mozzarella"
-          ],
-          "answer": "Pecorino romano",
-          "funFact": "Ricetta classica: guanciale, tuorli, pecorino e pepe. La panna no, e nemmeno la pancetta."
+          "type": "open",
+          "question": "Secondo il galateo, dove va messo il cucchiaio per il dolce?",
+          "answer": "Sopra il piatto, in orizzontale",
+          "funFact": "Il cucchiaio ha il manico verso destra; se c'è anche la forchetta da dolce, sta sotto, col manico verso sinistra."
         },
         {
           "value": 200,
           "type": "open",
-          "question": "Da chi prende il nome la pizza Margherita?",
-          "answer": "Dalla regina Margherita di Savoia",
-          "funFact": "Secondo la tradizione, nel 1889 il pizzaiolo napoletano Raffaele Esposito la preparò in suo onore con i colori della bandiera."
+          "question": "Quanti ingredienti ha il tiramisù originale, senza contare caffè e cacao?",
+          "answer": "4",
+          "funFact": "È la ricetta del ristorante Le Beccherie di Treviso, depositata dall'Accademia Italiana della Cucina nel 2010. Niente panna, niente albumi, niente liquore.",
+          "bonus": {
+            "points": 100,
+            "question": "sapete dire quali sono?",
+            "answer": "Savoiardi, tuorli, zucchero, mascarpone"
+          }
         },
         {
           "value": 300,
-          "type": "open",
-          "question": "Che differenza c'è tra i bucatini e gli spaghetti?",
-          "answer": "I bucatini hanno un buco in mezzo",
-          "funFact": "Il nome viene proprio da \"buco\". Sono la pasta tipica dell'amatriciana alla romana."
+          "type": "multiple",
+          "question": "A tavola, secondo il galateo, come è considerato chiedere il sale?",
+          "options": [
+            "Un complimento al cuoco",
+            "Un'offesa al cuoco",
+            "Un gesto normale",
+            "Un segno di sfortuna"
+          ],
+          "answer": "Un'offesa al cuoco",
+          "funFact": "Vuol dire che il piatto è insipido. Per questo chi ospita mette il sale in tavola, e chi è ospite non lo chiede."
         },
         {
           "value": 400,
-          "type": "open",
-          "question": "Di che colore sono le olive nere prima di maturare?",
+          "type": "multiple",
+          "question": "Secondo l'Artusi, cosa si aggiunge al ragù dei maccheroni alla bolognese per renderlo più delicato?",
           "options": [
-            "Verdi",
-            "Viola",
-            "Gialle",
-            "Rosse"
+            "Latte",
+            "Panna",
+            "Vino rosso",
+            "Zucchero"
           ],
-          "answer": "Verdi",
-          "funFact": "Olive verdi e nere sono lo stesso frutto: le nere sono solo raccolte più mature."
+          "answer": "Panna",
+          "funFact": "Mezzo bicchiere, alla fine: è nella ricetta n. 87 de \"La scienza in cucina e l'arte di mangiar bene\" (1891). E il pomodoro, nella sua versione, non c'è."
         },
         {
           "value": 500,
-          "type": "multiple",
-          "question": "Per un botanico, quale di questi frutti è una bacca?",
-          "options": [
-            "Fragola",
-            "Lampone",
-            "Banana",
-            "Ciliegia"
-          ],
-          "answer": "Banana",
-          "funFact": "La fragola invece non lo è: i veri frutti sono i semini che ha sulla buccia."
+          "type": "open",
+          "question": "Quali sono i gusti che la lingua sa percepire?",
+          "answer": "Dolce, salato, aspro, amaro e umami",
+          "funFact": "La famosa mappa con le zone della lingua è un mito: ogni zona sente tutti i gusti. L'umami è il sapore \"saporito\" di parmigiano, brodo e salsa di soia."
         }
       ]
     }

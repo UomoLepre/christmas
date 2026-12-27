@@ -31,6 +31,7 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
   - No: "sono sdraiato, mi operi con una pinzetta, se sbagli mi si accende il naso".
   - Sì: "ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma".
 - **Aperta con opzioni su richiesta:** la domanda è aperta, ma c'è il tasto "Mostra le opzioni" se nessuno la sa. Nel file: `"type": "open"` più `"options"`. ✅
+- **Bonus:** dopo la risposta, una domanda in più che vale altri punti (es. "quanti sono?" e poi "+100 se li sapete elencare"). Nel file: `"bonus": { "points": 100, "question": "...", "answer": "..." }`. ✅
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
 - **Fun fact:** una riga dopo la risposta, che aggiunge una curiosità o spiega la trappola. ✅
@@ -57,7 +58,7 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
 | Cartoni Animati & Serie TV | confermata |
 | Natale | confermata |
 | Giochi | confermata (domande dell'utente) |
-| A tavola | confermata (cibo di casa visto di sbieco) |
+| A tavola | confermata (galateo e cucina di casa, domande dell'utente) |
 
 **Categorie scartate** (non riproporre):
 - Troppo generiche: Musica dal 2000 · Geografia & Bandiere · Cibo dal mondo · Internet & Videogiochi · Scienza & Corpo umano
@@ -80,18 +81,24 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
    - 300, indovinello: ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma → L'Allegro Chirurgo
    - 400, aperta con opzioni su richiesta: la via più costosa del Monopoly → Parco della Vittoria (trappola: Viale dei Giardini)
    - 500, aperta: il seme delle carte francesi il cui re "si suicida" → Cuori
+4. **A tavola, tutta la colonna** (scritta dall'utente):
+   - 100, aperta: secondo il galateo, dove va il cucchiaio per il dolce? → Sopra il piatto, in orizzontale
+   - 200, aperta + bonus: quanti ingredienti ha il tiramisù, senza caffè e cacao? → 4; bonus +100 per l'elenco (savoiardi, tuorli, zucchero, mascarpone)
+   - 300, scelta multipla: a tavola come è considerato chiedere il sale? → Un'offesa al cuoco
+   - 400, scelta multipla: secondo l'Artusi, cosa va nel ragù per renderlo più delicato? → Panna (trappola: Latte)
+   - 500, aperta: quali gusti percepisce la lingua? → Dolce, salato, aspro, amaro, umami
 
 ## Jeopardy v5 (sul sito)
 
 | | Storia | Cartoni & Serie TV | Natale | Giochi | A tavola |
 |---|---|---|---|---|---|
-| 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Formaggio della carbonara (Pecorino; trappola Parmigiano) |
-| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Da chi prende il nome la Margherita |
-| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Bucatini vs spaghetti (il buco) |
-| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola; opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Colore delle olive nere acerbe (opzioni su richiesta) |
-| 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Quale frutto è una bacca (Banana; trappola Fragola) |
+| 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce (sopra il piatto) |
+| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Ingredienti del tiramisù senza caffè e cacao (4) + bonus 100 per l'elenco |
+| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Chiedere il sale secondo il galateo (offesa al cuoco) |
+| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola; opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Artusi: cosa rende più delicato il ragù (Panna; trappola Latte) |
+| 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Gusti che sente la lingua (dolce, salato, aspro, amaro, umami) |
 
-Domande scritte da Claude ancora da approvare: tutte tranne le due sulle renne e la colonna Giochi.
+Domande scritte da Claude ancora da approvare: Storia, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: renne, santo, Giochi, A tavola.
 
 ## Riserve (per sostituire al volo le domande scartate)
 

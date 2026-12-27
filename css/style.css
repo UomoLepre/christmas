@@ -158,7 +158,7 @@ button { cursor: pointer; }
 }
 .games::after { inset: -30px; background-size: 80px; }
 .clue::after {
-  content: ""; position: absolute; inset: -6px; pointer-events: none;
+  content: ""; position: fixed; inset: -6px; pointer-events: none;
   background: var(--holly-tl) left top / 150px no-repeat, var(--holly-tr) right top / 150px no-repeat,
     var(--holly-bl) left bottom / 150px no-repeat, var(--holly-br) right bottom / 150px no-repeat;
   filter: drop-shadow(0 5px 5px rgba(0, 0, 0, .5));
@@ -248,12 +248,12 @@ button { cursor: pointer; }
 /* ---------- domanda ---------- */
 .clue {
   position: fixed; inset: 0; z-index: 5;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3.5vh;
-  padding: 6vh 6vw; text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 2.6vh;
+  padding: 6vh 6vw; text-align: center; overflow-y: auto;
   background: var(--clue-bg);
   animation: zoom .28s ease-out;
 }
-.clue::before { content: ""; position: absolute; inset: 16px; border: var(--frame); border-radius: 6px; pointer-events: none; }
+.clue::before { content: ""; position: fixed; inset: 16px; border: var(--frame); border-radius: 6px; pointer-events: none; }
 .clue[hidden] { display: none; }
 @keyframes zoom { from { transform: scale(.25); opacity: 0; } }
 .clue-label { font-family: var(--display); color: var(--gold); font-size: clamp(1.1rem, 2vw, 2.2rem); letter-spacing: .04em; margin: 0; }
@@ -261,6 +261,10 @@ button { cursor: pointer; }
   color: var(--clue-ink); margin: 0; max-width: 24ch; font-size: clamp(1.7rem, 4.2vw, 4.8rem); line-height: 1.18;
   text-shadow: 4px 4px 0 var(--gap); text-wrap: balance;
 }
+/* dopo la risposta la domanda è già stata letta: si rimpicciolisce e lascia spazio */
+.clue.revealed .clue-q { font-size: clamp(1.3rem, 2.8vw, 3.2rem); transition: font-size .25s; }
+.clue.revealed .clue-q.emoji { font-size: clamp(2.2rem, 6vw, 6.5rem); }
+.clue.revealed .clue-q.anagram { font-size: clamp(1.5rem, 3.8vw, 4.4rem); }
 .clue-q.long { max-width: 34ch; font-size: clamp(1.4rem, 3.2vw, 3.6rem); }
 .opts[hidden] { display: none; }
 .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2vw; width: min(1400px, 100%); margin: 0; padding: 0; list-style: none; }
@@ -277,7 +281,13 @@ button { cursor: pointer; }
   margin: 0; font-family: var(--display); color: var(--gold);
   font-size: clamp(1.8rem, 4vw, 4.4rem); text-shadow: 4px 4px 0 var(--gap);
 }
-.answer:not([hidden])::before { content: ""; display: block; width: min(60vw, 900px); height: 2px; margin: 0 auto 3.5vh; background: var(--gold); opacity: .8; }
+.answer:not([hidden])::before { content: ""; display: block; width: min(60vw, 900px); height: 2px; margin: 0 auto 2vh; background: var(--gold); opacity: .8; }
+.bonus { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .6rem 1rem; padding: 1vh 1.6vw; border: 2px dashed var(--gold); border-radius: 10px; font-size: clamp(.9rem, 1.3vw, 1.4rem); }
+.bonus .clue-actions { font-size: inherit; }
+.bonus .btn { font-size: clamp(.95rem, 1.4vw, 1.5rem); padding: .35em 1em; }
+.bonus-q { margin: 0; font-size: clamp(1.05rem, 1.6vw, 1.8rem); }
+.bonus-q b { font-family: var(--display); font-weight: 400; color: var(--gold); letter-spacing: .03em; }
+.bonus-a { margin: 0; flex-basis: 100%; font-family: var(--display); color: var(--gold); font-size: clamp(1.2rem, 2vw, 2.2rem); }
 .fact { margin: 0; max-width: 60ch; font-size: clamp(1rem, 1.5vw, 1.6rem); opacity: .85; }
 .clue-actions { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; align-items: center; font-size: clamp(1rem, 1.4vw, 1.5rem); }
 .btn {
@@ -363,6 +373,12 @@ body:has(.hub) { overflow-y: auto; }
   .games a, .games a:nth-child(n + 4) { grid-column: auto; }
   .solo { grid-template-columns: repeat(3, 1fr); }
   .deck { min-height: 60vh; }
+}
+@media (max-height: 950px) {
+  .clue { gap: 1.8vh; padding: 5vh 5vw; }
+  .clue-label { font-size: clamp(1rem, 1.6vw, 1.8rem); }
+  .fact { font-size: clamp(.95rem, 1.3vw, 1.4rem); }
+  .btn { font-size: clamp(1rem, 1.5vw, 1.6rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .garland .bulb, .orn, .btree b.glint, .clue { animation: none; }

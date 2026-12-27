@@ -217,6 +217,18 @@
       extra
     );
 
+    // domanda bonus dopo la risposta: { points, question, answer }
+    function bonusBlock(b) {
+      const pts = b.points || 100;
+      const sol = el("p", { class: "bonus-a", hidden: true }, b.answer);
+      const show = el("button", { class: "btn quiet", type: "button", onclick() { sol.hidden = false; show.remove(); } }, "Mostra la soluzione");
+      const row = el("div", { class: "clue-actions" });
+      award(row, pts, "Bonus a");
+      box.append(el("div", { class: "bonus" },
+        el("p", { class: "bonus-q" }, el("b", null, `Bonus +${pts}: `), b.question),
+        el("div", { class: "clue-actions" }, show), sol, row));
+    }
+
     function reveal() {
       if (revealed) return;
       revealed = true;
@@ -225,8 +237,11 @@
       if (fact) fact.hidden = false;
       if (hintBtn) hintBtn.remove();
       const back = el("button", { class: "btn quiet", type: "button", onclick: close }, "Torna al tabellone");
-      revealBtn.replaceWith(back);
       if (opts.afterReveal) opts.afterReveal(extra, close);
+      // se ci sono bottoni dopo la risposta, "Torna al tabellone" va sulla loro riga: serve spazio in altezza
+      if (extra.childNodes.length) { revealBtn.parentNode.remove(); extra.prepend(back); }
+      else revealBtn.replaceWith(back);
+      if (q.bonus) bonusBlock(q.bonus);
       back.focus();
     }
     function close() {
@@ -320,10 +335,10 @@
   }
 
   // bottoni "Punti a: ..." nella schermata domanda, dopo la risposta
-  function award(box, points) {
+  function award(box, points, label) {
     if (!teams.length) return;
     const given = new Set();
-    box.append(`Punti a (${points}):`);
+    box.append(`${label || "Punti a"} (${points}):`);
     teams.forEach((t, i) => {
       const b = el("button", { class: "btn quiet", type: "button", onclick() {
         const on = !given.has(i);
