@@ -1,7 +1,7 @@
 # Profilo delle domande
 
 Regole per scrivere e correggere le domande dei giochi. Si aggiorna man mano che decidiamo insieme.
-Stato: **bozza v4**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelte provvisorie, già applicate al sito, da confermare.
+Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelte provvisorie, già applicate al sito, da confermare.
 
 ## Pubblico
 
@@ -55,7 +55,7 @@ Stato: **bozza v4**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
 | Cartoni Animati & Serie TV | confermata |
 | Natale | confermata |
 | Giochi | confermata (domande dell'utente) |
-| ❓ categoria 5 | sul sito c'è ancora Musica dal 2000, da sostituire |
+| A tavola | confermata (cibo di casa visto di sbieco) |
 
 **Categorie scartate** (non riproporre):
 - Troppo generiche: Musica dal 2000 · Geografia & Bandiere · Cibo dal mondo · Internet & Videogiochi · Scienza & Corpo umano
@@ -63,7 +63,7 @@ Stato: **bozza v4**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
 - "Da nonni o genitori": Animali incredibili · Italia da scoprire · Chi l'ha inventato? · Record del mondo
 - Non gradite: Reality & Trash TV · Cocktail & Aperitivi · Tormentoni estivi · Sanremo
 
-❓ La quinta categoria va trovata nello stesso spirito di Giochi.
+Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni Animati & Serie TV · Natale · Giochi · A tavola.
 
 ## Domande approvate (esempi di riferimento)
 
@@ -79,15 +79,17 @@ Stato: **bozza v4**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
    - 400, aperta con opzioni su richiesta: la via più costosa del Monopoly → Parco della Vittoria (trappola: Viale dei Giardini)
    - 500, aperta: il seme delle carte francesi il cui re "si suicida" → Cuori
 
-## Jeopardy v4 (sul sito)
+## Jeopardy v5 (sul sito)
 
-| | Storia | Cartoni Animati & Serie TV | Natale |
-|---|---|---|---|
-| 100 | Primo imperatore romano (Augusto; trappola Giulio Cesare) | Cane dei Simpson (Piccolo Aiutante di Babbo Natale; trappola Palla di Neve) | Quale renna? (Freccia; trappola Cannella) |
-| 200 | Durata della Guerra dei Cent'anni (116; trappola 100) | Scimmia di Ross in Friends (Marcel; trappola Abu) | Quante renne (8, o 9 con Rudolph) |
-| 300 | Caduta dell'Impero romano d'Occidente (476) | Soprannome di Walter White (Heisenberg) | Dove va la famiglia in "Mamma, ho perso l'aereo" (Parigi; trappola New York) |
-| 400 | Re d'Italia nel 1946 (Umberto II; trappola Vittorio Emanuele III) | Città che NON c'è nella Casa di Carta (Parigi) | Santo da cui nasce Babbo Natale (San Nicola; trappola San Francesco) |
-| 500 | Primo paese col voto alle donne (Nuova Zelanda; trappola Regno Unito) | Secondo nome di Homer (Jay) | Lingua originale di "Astro del ciel" (Tedesco; trappola Latino) |
+| | Storia | Cartoni & Serie TV | Natale | Giochi | A tavola |
+|---|---|---|---|---|---|
+| 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Formaggio della carbonara (Pecorino; trappola Parmigiano) |
+| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (8 o 9) | "Come quando fuori piove" (Poker) | Da chi prende il nome la Margherita |
+| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Bucatini vs spaghetti (il buco) |
+| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola) | Via più cara del Monopoly (opzioni su richiesta) | Colore delle olive nere acerbe (opzioni su richiesta) |
+| 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Quale frutto è una bacca (Banana; trappola Fragola) |
+
+Domande scritte da Claude ancora da approvare: tutte tranne le due sulle renne e la colonna Giochi.
 
 ## Riserve (per sostituire al volo le domande scartate)
 

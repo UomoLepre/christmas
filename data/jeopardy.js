@@ -245,61 +245,61 @@ window.JEOPARDY = {
       ]
     },
     {
-      "name": "Musica dal 2000",
-      "kind": "musica",
+      "name": "A tavola",
+      "kind": "tavola",
       "questions": [
         {
           "value": 100,
           "type": "multiple",
-          "question": "Chi canta Despacito insieme a Daddy Yankee?",
+          "question": "Quale formaggio va nella carbonara classica?",
           "options": [
-            "Justin Bieber",
-            "Luis Fonsi",
-            "J Balvin",
-            "Enrique Iglesias"
+            "Parmigiano",
+            "Pecorino romano",
+            "Grana padano",
+            "Mozzarella"
           ],
-          "answer": "Luis Fonsi",
-          "funFact": "Justin Bieber c'è solo nel remix uscito qualche mese dopo."
+          "answer": "Pecorino romano",
+          "funFact": "Ricetta classica: guanciale, tuorli, pecorino e pepe. La panna no, e nemmeno la pancetta."
         },
         {
           "value": 200,
           "type": "open",
-          "question": "Con quale canzone i Måneskin vinsero Sanremo e l'Eurovision nel 2021?",
-          "answer": "Zitti e buoni",
-          "funFact": "Erano 31 anni che l'Italia non vinceva l'Eurovision."
+          "question": "Da chi prende il nome la pizza Margherita?",
+          "answer": "Dalla regina Margherita di Savoia",
+          "funFact": "Secondo la tradizione, nel 1889 il pizzaiolo napoletano Raffaele Esposito la preparò in suo onore con i colori della bandiera."
         },
         {
           "value": 300,
-          "type": "multiple",
-          "question": "Di chi è l'album \"21\", quello di Rolling in the Deep?",
-          "options": [
-            "Amy Winehouse",
-            "Adele",
-            "Taylor Swift",
-            "Rihanna"
-          ],
-          "answer": "Adele",
-          "funFact": "Il titolo è l'età che Adele aveva quando lo scrisse."
+          "type": "open",
+          "question": "Che differenza c'è tra i bucatini e gli spaghetti?",
+          "answer": "I bucatini hanno un buco in mezzo",
+          "funFact": "Il nome viene proprio da \"buco\". Sono la pasta tipica dell'amatriciana alla romana."
         },
         {
           "value": 400,
-          "type": "multiple",
-          "question": "Chi ha vinto il Festival di Sanremo 2024?",
+          "type": "open",
+          "question": "Di che colore sono le olive nere prima di maturare?",
           "options": [
-            "Geolier",
-            "Angelina Mango",
-            "Annalisa",
-            "Mahmood"
+            "Verdi",
+            "Viola",
+            "Gialle",
+            "Rosse"
           ],
-          "answer": "Angelina Mango",
-          "funFact": "Con La noia. Geolier arrivò secondo, dopo aver vinto il televoto."
+          "answer": "Verdi",
+          "funFact": "Olive verdi e nere sono lo stesso frutto: le nere sono solo raccolte più mature."
         },
         {
           "value": 500,
-          "type": "open",
-          "question": "Qual è il vero nome di Lady Gaga?",
-          "answer": "Stefani Germanotta",
-          "funFact": "Stefani Joanne Angelina Germanotta: ha origini italiane, siciliane da parte di padre."
+          "type": "multiple",
+          "question": "Per un botanico, quale di questi frutti è una bacca?",
+          "options": [
+            "Fragola",
+            "Lampone",
+            "Banana",
+            "Ciliegia"
+          ],
+          "answer": "Banana",
+          "funFact": "La fragola invece non lo è: i veri frutti sono i semini che ha sulla buccia."
         }
       ]
     }
