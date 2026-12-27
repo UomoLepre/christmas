@@ -68,6 +68,27 @@ Altre proposte se quelle provvisorie non vanno: Cibo dal mondo · Internet, Meme
 | 400 | Prima capitale d'Italia (Torino) | Scimmia di Ross in Friends (Marcel; trappola Abu) | Santo da cui nasce Babbo Natale (San Nicola; trappola San Francesco) | Vincitrice di Sanremo 2024 (Angelina Mango; trappola Geolier) | Bandiera non rettangolare (Nepal; trappola Svizzera) |
 | 500 | Re d'Italia nel 1946 (Umberto II; trappola Vittorio Emanuele III) | Secondo nome di Homer (Jay) | Primo presepe (San Francesco, Greccio) | Vero nome di Lady Gaga (Stefani Germanotta) | Paese con più fusi orari (Francia; trappola Russia) |
 
+## Riserve (per sostituire al volo le domande scartate)
+
+| Categoria | Domanda | Risposta |
+|---|---|---|
+| Storia | In che anno Colombo arrivò in America? | 1492 |
+| Storia | Chi scoprì la penicillina? (Fleming · Pasteur · Curie · Koch) | Fleming (trappola: Pasteur) |
+| Cartoni & Serie TV | Come si chiama il papà di Nemo? | Marlin |
+| Cartoni & Serie TV | In Breaking Bad, che materia insegnava Walter White? | Chimica |
+| Natale | In quale paese è nata la tradizione dell'albero di Natale in casa? | Germania |
+| Natale | In che lingua fu scritta "Astro del ciel"? (Tedesco · Inglese · Latino · Italiano) | Tedesco, Austria 1818 (trappola: Latino) |
+| Musica dal 2000 | Chi canta "Bad Guy"? | Billie Eilish |
+| Musica dal 2000 | Quale rapper si chiama all'anagrafe Jacopo Lazzarini? | Lazza |
+| Geografia & Bandiere | Qual è la capitale del Canada? (Toronto · Ottawa · Montréal · Vancouver) | Ottawa (trappola: Toronto) |
+| Geografia & Bandiere | Qual è lo stato più piccolo del mondo? | Città del Vaticano |
+
+Un esempio per ciascuna categoria alternativa, per capire se valgono la pena:
+
+- **Cibo dal mondo:** Da quale paese viene il kimchi? → Corea
+- **Internet, Meme & Videogiochi:** In Minecraft, quale mostro verde esplode? → Creeper
+- **Scienza & Corpo umano:** Quante ossa ha un adulto? (106 · 206 · 306 · 186) → 206
+
 ## Da non fare
 
 - Le domande della prima versione: troppo scontate o troppo di nicchia (skincare, borse di lusso, ecc.).
