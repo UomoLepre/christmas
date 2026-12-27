@@ -86,7 +86,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
 | 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Formaggio della carbonara (Pecorino; trappola Parmigiano) |
 | 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Da chi prende il nome la Margherita |
 | 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Bucatini vs spaghetti (il buco) |
-| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola) | Via più cara del Monopoly (opzioni su richiesta) | Colore delle olive nere acerbe (opzioni su richiesta) |
+| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola; opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Colore delle olive nere acerbe (opzioni su richiesta) |
 | 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Quale frutto è una bacca (Banana; trappola Fragola) |
 
 Domande scritte da Claude ancora da approvare: tutte tranne le due sulle renne e la colonna Giochi.

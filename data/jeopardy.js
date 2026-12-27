@@ -165,7 +165,7 @@ window.JEOPARDY = {
         },
         {
           "value": 400,
-          "type": "multiple",
+          "type": "open",
           "question": "Da quale santo deriva la figura di Babbo Natale?",
           "options": [
             "San Francesco",
