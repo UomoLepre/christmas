@@ -27,7 +27,9 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
   - Una è giusta.
   - Una è una **trappola**: sembra ovvia o carina, ma è sbagliata (es. un nome a tema cibo tipo "Cannella" tra le renne).
   - Le altre due sono plausibili.
-- **Indovinello:** breve e semplice, descrive la cosa senza nominarla (es. l'Allegro Chirurgo). ✅
+- **Indovinello:** breve e **sagace**: un doppio senso o un gioco di parole, non una descrizione piatta. ✅
+  - No: "sono sdraiato, mi operi con una pinzetta, se sbagli mi si accende il naso".
+  - Sì: "ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma".
 - **Aperta con opzioni su richiesta:** la domanda è aperta, ma c'è il tasto "Mostra le opzioni" se nessuno la sa. Nel file: `"type": "open"` più `"options"`. ✅
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
@@ -75,7 +77,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
 3. **Giochi, tutta la colonna** (scritta dall'utente):
    - 100, scelta multipla: Di che colore è la palla numero 15 nel biliardo? → Marrone (trappola: Nera, che è la 8)
    - 200, aperta: In quale gioco si usa "Come quando fuori piove" per l'ordine dei semi? → Poker all'italiana
-   - 300, indovinello: sono sdraiato, mi operi con una pinzetta, se sbagli mi si accende il naso → L'Allegro Chirurgo
+   - 300, indovinello: ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma → L'Allegro Chirurgo
    - 400, aperta con opzioni su richiesta: la via più costosa del Monopoly → Parco della Vittoria (trappola: Viale dei Giardini)
    - 500, aperta: il seme delle carte francesi il cui re "si suicida" → Cuori
 

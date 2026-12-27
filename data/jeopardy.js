@@ -218,9 +218,9 @@ window.JEOPARDY = {
         {
           "value": 300,
           "type": "open",
-          "question": "Indovinello: sono sdraiato, tu mi operi con una pinzetta, ma se sbagli mi si accende il naso e suono. Chi sono?",
+          "question": "Indovinello: ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma. Chi sono?",
           "answer": "L'Allegro Chirurgo",
-          "funFact": "In inglese il gioco si chiama Operation, e il paziente ha anche un nome: Cavity Sam."
+          "funFact": "Cuore spezzato e farfalle nello stomaco sono davvero due dei pezzi da estrarre. In inglese il gioco si chiama Operation, e il paziente ha un nome: Cavity Sam."
         },
         {
           "value": 400,
