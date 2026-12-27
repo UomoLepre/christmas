@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Soluzioni per l'host</title>
+  <script>
+    // pagina riservata a chi conduce: senza la password inserita nella home si torna indietro
+    try { if (sessionStorage.getItem("natale-host") !== "1") location.replace("index.html"); }
+    catch (e) { location.replace("index.html"); }
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=22">
+  <script src="js/common.js?v=22"></script>
+</head>
+<body class="sol-page">
+  <header class="top">
+    <h1>Soluzioni per l'host</h1>
+    <button class="ghost" id="logout" type="button">Esci</button>
+    <a href="index.html">Tutti i giochi</a>
+  </header>
+  <nav class="sol-nav" aria-label="Giochi"></nav>
+  <main class="sol"></main>
+
+  <!-- i mazzi usano tutti window.DECK: si carica uno alla volta e lo si mette da parte -->
+  <script src="data/jeopardy.js?v=22"></script>
+  <script src="data/lui-vs-lei.js?v=22"></script>
+  <script src="data/indovina.js?v=22"></script>
+  <script>window.SOL_INDOVINA = window.DECK;</script>
+  <script src="data/emoji.js?v=22"></script>
+  <script>window.SOL_EMOJI = window.DECK;</script>
+  <script src="data/anagrammi.js?v=22"></script>
+  <script>window.SOL_ANAGRAMMI = window.DECK;</script>
+  <script src="js/soluzioni.js?v=22"></script>
+</body>
+</html>

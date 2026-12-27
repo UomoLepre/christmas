@@ -4,15 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Il gran quiz di Natale</title>
-  <link rel="stylesheet" href="css/style.css?v=21">
-  <script src="js/common.js?v=21"></script>
+  <link rel="stylesheet" href="css/style.css?v=22">
+  <script src="js/common.js?v=22"></script>
 </head>
 <body>
   <main class="hub">
     <h1>Il gran quiz di Natale</h1>
     <div class="hub-sub">
       <p>Collega il PC alla TV, riempi i bicchieri e scegli da dove cominciare.</p>
-      <button class="ghost" id="theme" type="button"></button>
+      <div class="hub-btns">
+        <button class="ghost" id="host" type="button">Area host</button>
+        <button class="ghost" id="theme" type="button"></button>
+      </div>
     </div>
     <nav class="games">
       <a href="jeopardy.html">
@@ -43,5 +46,18 @@
       <div class="scores" aria-label="Squadre e punteggi"></div>
     </section>
   </main>
+  <dialog class="host-dlg" id="host-dlg">
+    <form method="dialog">
+      <h2>Area host</h2>
+      <p>Le soluzioni di tutti i giochi, per chi conduce.</p>
+      <input type="password" id="host-pw" aria-label="Password" placeholder="Password" autocomplete="off">
+      <p class="host-err" id="host-err" hidden>Password sbagliata.</p>
+      <div class="host-actions">
+        <button class="btn quiet" type="button" id="host-cancel">Annulla</button>
+        <button class="btn" id="host-ok" value="ok">Entra</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="js/host.js?v=22"></script>
 </body>
 </html>

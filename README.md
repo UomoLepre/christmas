@@ -18,6 +18,10 @@ Apri `index.html` con un doppio click: non serve installare niente. I font arriv
 - I punteggi valgono per tutta la serata: ogni gioco mostra le stesse squadre in basso. Dopo la risposta compaiono i bottoni "Punti a": nel Jeopardy valgono quanto la casella, negli altri giochi 100.
 - Tutto resta salvato nel browser anche se ricarichi la pagina. "Nuova partita" ricopre le carte di quel gioco, ma non tocca i punteggi delle squadre.
 
+## Area host
+
+Nella home, il bottone "Area host" chiede una password (`admin`) e apre `soluzioni.html`: tutte le domande di tutti i giochi con risposta, opzioni, bonus e curiosità, da tenere aperta sul telefono o su un altro schermo mentre si conduce. Non è una protezione vera, perché le risposte stanno comunque nei file del sito: serve solo a non farle vedere per sbaglio.
+
 ## Aspetto
 
 Il tema predefinito riprende i quiz show di riferimento: lavagna scura, cornice e numeri oro, sfondo caldo da taverna. Addobbi su tutte le pagine: ghirlanda di abete con lucine e fiocchi, alberelli fatti di palline, neve e agrifoglio sui tabelloni. Dalla pagina iniziale si può passare al tabellone blu classico; la scelta resta salvata.

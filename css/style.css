@@ -374,6 +374,38 @@ body:has(.hub) { overflow-y: auto; }
   .solo { grid-template-columns: repeat(3, 1fr); }
   .deck { min-height: 60vh; }
 }
+/* ---------- area host ---------- */
+.hub-btns { display: flex; gap: .6rem; flex: none; }
+.host-dlg {
+  border: var(--frame); border-radius: 10px; padding: 2rem 2.4rem; min-width: min(420px, 90vw);
+  background: var(--clue-bg); color: var(--snow); text-align: center;
+}
+.host-dlg::backdrop { background: rgba(0, 0, 0, .7); }
+.host-dlg h2 { margin: 0 0 .4rem; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: 2rem; }
+.host-dlg p { margin: 0 0 1rem; }
+.host-dlg input { width: 100%; padding: .6em .8em; border-radius: 6px; border: 2px solid var(--gold); background: var(--gap); font-size: 1.2rem; }
+.host-err { color: #ff5c77; }
+.host-actions { display: flex; gap: .8rem; justify-content: center; margin-top: 1rem; }
+
+body.sol-page { overflow-y: auto; }
+.sol-nav { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0 2vw 1rem; }
+.sol-nav a { color: var(--gold); text-decoration: none; border: 2px solid var(--gold); border-radius: 999px; padding: .25em .9em; }
+.sol-nav a:hover { background: var(--gold); color: #1a1300; }
+.sol { position: relative; z-index: 1; padding: 0 2vw 6vh; display: flex; flex-direction: column; gap: 4vh; }
+.sol-game { scroll-margin-top: 110px; }
+.sol-game h2 { margin: 0 0 1rem; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.8rem, 3vw, 3rem); }
+.sol-cat { margin-bottom: 2rem; }
+.sol-cat h3 { margin: 0 0 .5rem; font-family: var(--cat-font); color: var(--gold); font-size: 1.4rem; }
+.sol-table { width: 100%; border-collapse: collapse; background: var(--tile); border: 2px solid var(--line); font-size: clamp(.95rem, 1.1vw, 1.15rem); }
+.sol-table th { text-align: left; background: var(--gap); color: var(--gold); font-family: var(--display); font-weight: 400; letter-spacing: .03em; padding: .5em .8em; }
+.sol-table td { padding: .6em .8em; border-top: 1px solid rgba(240, 168, 28, .35); vertical-align: top; }
+.sol-table td strong { color: var(--gold); }
+.sol-num { width: 4.5em; font-family: var(--num); color: var(--gold); }
+.sol-emoji { font-size: 1.6em; letter-spacing: .08em; }
+.sol-opts, .sol-bonus, .sol-fact { margin: .3em 0 0; font-size: .88em; }
+.sol-opts b, .sol-bonus b { color: #37d68c; }
+.sol-fact { opacity: .7; font-style: italic; }
+
 @media (max-height: 950px) {
   .clue { gap: 1.8vh; padding: 5vh 5vw; }
   .clue-label { font-size: clamp(1rem, 1.6vw, 1.8rem); }
