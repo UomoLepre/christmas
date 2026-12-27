@@ -8,13 +8,6 @@ window.JEOPARDY = {
       "questions": [
         {
           "value": 100,
-          "type": "open",
-          "question": "In che anno è caduto il muro di Berlino?",
-          "answer": "1989",
-          "funFact": "Cadde la notte del 9 novembre, dopo un annuncio sbagliato in conferenza stampa sull'apertura delle frontiere."
-        },
-        {
-          "value": 200,
           "type": "multiple",
           "question": "Chi fu il primo imperatore romano?",
           "options": [
@@ -27,7 +20,7 @@ window.JEOPARDY = {
           "funFact": "Giulio Cesare fu dittatore, mai imperatore: il titolo arrivò con il figlio adottivo Ottaviano, detto Augusto."
         },
         {
-          "value": 300,
+          "value": 200,
           "type": "multiple",
           "question": "Quanto durò la Guerra dei Cent'anni?",
           "options": [
@@ -40,14 +33,14 @@ window.JEOPARDY = {
           "funFact": "Dal 1337 al 1453, con lunghe tregue in mezzo."
         },
         {
-          "value": 400,
+          "value": 300,
           "type": "open",
-          "question": "Quale fu la prima capitale del Regno d'Italia, nel 1861?",
-          "answer": "Torino",
-          "funFact": "Poi toccò a Firenze nel 1865, e infine a Roma nel 1871."
+          "question": "In che anno cadde l'Impero romano d'Occidente?",
+          "answer": "476",
+          "funFact": "L'ultimo imperatore, Romolo Augustolo, fu deposto da Odoacre. Quello d'Oriente durò fino al 1453."
         },
         {
-          "value": 500,
+          "value": 400,
           "type": "multiple",
           "question": "Chi era il re d'Italia quando, nel 1946, vinse la Repubblica?",
           "options": [
@@ -58,6 +51,19 @@ window.JEOPARDY = {
           ],
           "answer": "Umberto II",
           "funFact": "Regnò poco più di un mese: per questo lo chiamano il \"re di maggio\"."
+        },
+        {
+          "value": 500,
+          "type": "multiple",
+          "question": "Qual è stato il primo paese a dare il voto alle donne?",
+          "options": [
+            "Regno Unito",
+            "Stati Uniti",
+            "Nuova Zelanda",
+            "Finlandia"
+          ],
+          "answer": "Nuova Zelanda",
+          "funFact": "Nel 1893. In Italia le donne votarono per la prima volta nel 1946."
         }
       ]
     },
@@ -76,30 +82,10 @@ window.JEOPARDY = {
             "Pluto"
           ],
           "answer": "Piccolo Aiutante di Babbo Natale",
-          "funFact": "Homer lo adotta proprio nel primo episodio della serie, quello di Natale. Palla di Neve è il gatto."
+          "funFact": "Homer lo adotta nel primo episodio della serie, quello di Natale. Palla di Neve è il gatto."
         },
         {
           "value": 200,
-          "type": "multiple",
-          "question": "Qual è il Pokémon numero 1 del Pokédex?",
-          "options": [
-            "Pikachu",
-            "Bulbasaur",
-            "Charmander",
-            "Mew"
-          ],
-          "answer": "Bulbasaur",
-          "funFact": "Pikachu è solo il numero 25."
-        },
-        {
-          "value": 300,
-          "type": "open",
-          "question": "In quale cittadina dell'Indiana è ambientata Stranger Things?",
-          "answer": "Hawkins",
-          "funFact": "La città è inventata: le riprese sono state fatte soprattutto in Georgia."
-        },
-        {
-          "value": 400,
           "type": "multiple",
           "question": "In Friends, come si chiama la scimmietta di Ross?",
           "options": [
@@ -110,6 +96,26 @@ window.JEOPARDY = {
           ],
           "answer": "Marcel",
           "funFact": "Abu è la scimmia di Aladdin."
+        },
+        {
+          "value": 300,
+          "type": "open",
+          "question": "In Breaking Bad, quale soprannome usa Walter White nel mondo della droga?",
+          "answer": "Heisenberg",
+          "funFact": "È il nome del fisico tedesco del principio di indeterminazione."
+        },
+        {
+          "value": 400,
+          "type": "multiple",
+          "question": "Nella Casa di Carta i rapinatori hanno nomi di città. Quale di questi NON c'è?",
+          "options": [
+            "Tokyo",
+            "Nairobi",
+            "Parigi",
+            "Denver"
+          ],
+          "answer": "Parigi",
+          "funFact": "Ci sono anche Berlino, Mosca, Rio, Helsinki, Oslo, Lisbona, Stoccolma e Palermo."
         },
         {
           "value": 500,
@@ -147,15 +153,15 @@ window.JEOPARDY = {
         {
           "value": 300,
           "type": "multiple",
-          "question": "In quale città è nato il pandoro?",
+          "question": "In \"Mamma, ho perso l'aereo\", dove va in vacanza la famiglia di Kevin?",
           "options": [
-            "Milano",
-            "Verona",
-            "Torino",
-            "Venezia"
+            "New York",
+            "Parigi",
+            "Londra",
+            "Roma"
           ],
-          "answer": "Verona",
-          "funFact": "Lo brevettò il pasticcere veronese Domenico Melegatti nel 1894. Milano è la città del panettone."
+          "answer": "Parigi",
+          "funFact": "New York è il secondo film, dove Kevin sbaglia aereo."
         },
         {
           "value": 400,
@@ -172,10 +178,16 @@ window.JEOPARDY = {
         },
         {
           "value": 500,
-          "type": "open",
-          "question": "Chi allestì il primo presepe, e dove?",
-          "answer": "San Francesco d'Assisi, a Greccio",
-          "funFact": "Era la notte di Natale del 1223, in una grotta vicino a Rieti."
+          "type": "multiple",
+          "question": "In che lingua fu scritta \"Astro del ciel\"?",
+          "options": [
+            "Latino",
+            "Tedesco",
+            "Inglese",
+            "Italiano"
+          ],
+          "answer": "Tedesco",
+          "funFact": "Nasce come \"Stille Nacht\", in Austria, nel 1818. La versione italiana non è una traduzione: è un testo nuovo."
         }
       ]
     },
