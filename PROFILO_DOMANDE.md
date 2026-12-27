@@ -1,7 +1,7 @@
 # Profilo delle domande
 
 Regole per scrivere e correggere le domande dei giochi. Si aggiorna man mano che decidiamo insieme.
-Stato: **bozza v3**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelte provvisorie, già applicate al sito, da confermare.
+Stato: **bozza v4**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelte provvisorie, già applicate al sito, da confermare.
 
 ## Pubblico
 
@@ -15,12 +15,20 @@ Stato: **bozza v3**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
 - **Curiosità con un appiglio.** Si parte da qualcosa che tutti conoscono (le renne, Babbo Natale) e si chiede il dettaglio che pochi ricordano.
 - **Il tema non va consumato.** Nella categoria Natale si possono fare una o due domande sulle renne, non cinque. Si gira su tradizioni, cibo, film, canzoni, storia del Natale.
 
+## Il gusto giusto (dal modello dell'utente) ✅
+
+- **Cose che tutti hanno vissuto o toccato con mano:** giochi da tavolo, carte, biliardo, l'infanzia, frasi che si dicono a tavola. Non nozioni da libro.
+- **Angolazione furba:** si chiede il dettaglio a cui nessuno ha mai fatto caso (il colore della 15, il re di cuori che "si suicida", la frase per ricordare i semi).
+- **Si indovina anche ragionando o ricordando una scena**, non serve aver studiato.
+
 ## Formato
 
 - **Scelta multipla:** 4 opzioni.
   - Una è giusta.
   - Una è una **trappola**: sembra ovvia o carina, ma è sbagliata (es. un nome a tema cibo tipo "Cannella" tra le renne).
   - Le altre due sono plausibili.
+- **Indovinello:** breve e semplice, descrive la cosa senza nominarla (es. l'Allegro Chirurgo). ✅
+- **Aperta con opzioni su richiesta:** la domanda è aperta, ma c'è il tasto "Mostra le opzioni" se nessuno la sa. Nel file: `"type": "open"` più `"options"`. ✅
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
 - **Fun fact:** una riga dopo la risposta, che aggiunge una curiosità o spiega la trappola. ✅
@@ -46,8 +54,8 @@ Stato: **bozza v3**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
 | Storia | confermata |
 | Cartoni Animati & Serie TV | confermata |
 | Natale | confermata |
-| ❓ categoria 4 | sul sito c'è ancora Musica dal 2000, da sostituire |
-| ❓ categoria 5 | sul sito c'è ancora Geografia & Bandiere, da sostituire |
+| Giochi | confermata (domande dell'utente) |
+| ❓ categoria 5 | sul sito c'è ancora Musica dal 2000, da sostituire |
 
 **Categorie scartate** (non riproporre):
 - Troppo generiche: Musica dal 2000 · Geografia & Bandiere · Cibo dal mondo · Internet & Videogiochi · Scienza & Corpo umano
@@ -55,7 +63,7 @@ Stato: **bozza v3**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
 - "Da nonni o genitori": Animali incredibili · Italia da scoprire · Chi l'ha inventato? · Record del mondo
 - Non gradite: Reality & Trash TV · Cocktail & Aperitivi · Tormentoni estivi · Sanremo
 
-❓ Le due categorie mancanti le propone l'utente: servono un paio di esempi suoi come modello.
+❓ La quinta categoria va trovata nello stesso spirito di Giochi.
 
 ## Domande approvate (esempi di riferimento)
 
@@ -64,8 +72,14 @@ Stato: **bozza v3**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono
    - Risposta: Freccia (in inglese Dasher).
 2. **Natale, risposta aperta:** "Quante sono le renne di Babbo Natale?"
    - Risposta: 8, come nella poesia di Clement C. Moore del 1823; 9 contando Rudolph, arrivato nel 1939. Valgono tutte e due.
+3. **Giochi, tutta la colonna** (scritta dall'utente):
+   - 100, scelta multipla: Di che colore è la palla numero 15 nel biliardo? → Marrone (trappola: Nera, che è la 8)
+   - 200, aperta: In quale gioco si usa "Come quando fuori piove" per l'ordine dei semi? → Poker all'italiana
+   - 300, indovinello: sono sdraiato, mi operi con una pinzetta, se sbagli mi si accende il naso → L'Allegro Chirurgo
+   - 400, aperta con opzioni su richiesta: la via più costosa del Monopoly → Parco della Vittoria (trappola: Viale dei Giardini)
+   - 500, aperta: il seme delle carte francesi il cui re "si suicida" → Cuori
 
-## Jeopardy v3 (sul sito)
+## Jeopardy v4 (sul sito)
 
 | | Storia | Cartoni Animati & Serie TV | Natale |
 |---|---|---|---|

@@ -192,6 +192,59 @@ window.JEOPARDY = {
       ]
     },
     {
+      "name": "Giochi",
+      "kind": "giochi",
+      "questions": [
+        {
+          "value": 100,
+          "type": "multiple",
+          "question": "Di che colore è la palla numero 15 nel biliardo?",
+          "options": [
+            "Nera",
+            "Marrone",
+            "Arancione",
+            "Viola"
+          ],
+          "answer": "Marrone",
+          "funFact": "È la gemella a strisce della 7, marrone piena. La nera è la 8."
+        },
+        {
+          "value": 200,
+          "type": "open",
+          "question": "In quale gioco si usa la frase \"Come quando fuori piove\" per ricordare l'ordine dei semi?",
+          "answer": "Poker (all'italiana)",
+          "funFact": "Cuori, Quadri, Fiori, Picche: dal più forte al più debole. Nel Texas Hold'em invece i semi valgono tutti uguale."
+        },
+        {
+          "value": 300,
+          "type": "open",
+          "question": "Indovinello: sono sdraiato, tu mi operi con una pinzetta, ma se sbagli mi si accende il naso e suono. Chi sono?",
+          "answer": "L'Allegro Chirurgo",
+          "funFact": "In inglese il gioco si chiama Operation, e il paziente ha anche un nome: Cavity Sam."
+        },
+        {
+          "value": 400,
+          "type": "open",
+          "question": "Come si chiama la via più costosa del Monopoly?",
+          "options": [
+            "Viale dei Giardini",
+            "Parco della Vittoria",
+            "Largo Augusto",
+            "Corso Impero"
+          ],
+          "answer": "Parco della Vittoria",
+          "funFact": "I nomi vengono da Milano. Viale dei Giardini, la seconda più cara, era la via dove abitava Emilio Ceretti, che portò il gioco in Italia nel 1936."
+        },
+        {
+          "value": 500,
+          "type": "open",
+          "question": "Qual è il seme delle carte francesi il cui re sembra suicidarsi?",
+          "answer": "Cuori",
+          "funFact": "Il re di cuori ha la spada dietro la testa, come se si trafiggesse: in inglese lo chiamano \"suicide king\". È anche l'unico re senza baffi."
+        }
+      ]
+    },
+    {
       "name": "Musica dal 2000",
       "kind": "musica",
       "questions": [
@@ -247,71 +300,6 @@ window.JEOPARDY = {
           "question": "Qual è il vero nome di Lady Gaga?",
           "answer": "Stefani Germanotta",
           "funFact": "Stefani Joanne Angelina Germanotta: ha origini italiane, siciliane da parte di padre."
-        }
-      ]
-    },
-    {
-      "name": "Geografia & Bandiere",
-      "kind": "geo",
-      "questions": [
-        {
-          "value": 100,
-          "type": "open",
-          "question": "Quale paese ha una foglia d'acero sulla bandiera?",
-          "answer": "Canada",
-          "funFact": "La bandiera con la foglia è relativamente giovane: è del 1965."
-        },
-        {
-          "value": 200,
-          "type": "multiple",
-          "question": "Qual è la capitale dell'Australia?",
-          "options": [
-            "Sydney",
-            "Melbourne",
-            "Canberra",
-            "Perth"
-          ],
-          "answer": "Canberra",
-          "funFact": "Fu costruita apposta, a metà strada tra Sydney e Melbourne, che non volevano cedersi il titolo."
-        },
-        {
-          "value": 300,
-          "type": "multiple",
-          "question": "Con quanti stati confina l'Italia?",
-          "options": [
-            "4",
-            "5",
-            "6",
-            "7"
-          ],
-          "answer": "6",
-          "funFact": "Francia, Svizzera, Austria, Slovenia, più San Marino e Città del Vaticano."
-        },
-        {
-          "value": 400,
-          "type": "multiple",
-          "question": "Quale paese ha una bandiera che non è né rettangolare né quadrata?",
-          "options": [
-            "Svizzera",
-            "Nepal",
-            "Bhutan",
-            "Giappone"
-          ],
-          "answer": "Nepal",
-          "funFact": "Sono due triangoli sovrapposti. Svizzera e Vaticano hanno bandiere quadrate."
-        },
-        {
-          "value": 500,
-          "type": "multiple",
-          "question": "Quale paese ha più fusi orari, contando i territori d'oltremare?",
-          "options": [
-            "Russia",
-            "Stati Uniti",
-            "Francia",
-            "Cina"
-          ],
-          "answer": "Francia",
-          "funFact": "Ne ha 12, grazie a isole sparse in tutti gli oceani. La Russia ne ha 11, la Cina uno solo."
         }
       ]
     }

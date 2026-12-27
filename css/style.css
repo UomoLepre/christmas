@@ -262,6 +262,7 @@ button { cursor: pointer; }
   text-shadow: 4px 4px 0 var(--gap); text-wrap: balance;
 }
 .clue-q.long { max-width: 34ch; font-size: clamp(1.4rem, 3.2vw, 3.6rem); }
+.opts[hidden] { display: none; }
 .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2vw; width: min(1400px, 100%); margin: 0; padding: 0; list-style: none; }
 .opts li {
   display: flex; align-items: center; gap: .7em; text-align: left;

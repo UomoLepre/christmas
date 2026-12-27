@@ -191,21 +191,29 @@
   function openQuestion(opts) {
     if (current) current.close();
     const q = opts.q;
-    const multiple = q.type === "multiple" && Array.isArray(q.options);
+    const hasOpts = Array.isArray(q.options);
+    const multiple = q.type === "multiple" && hasOpts;
+    // domanda aperta con opzioni: le opzioni compaiono solo se qualcuno le chiede
+    const onRequest = q.type === "open" && hasOpts;
     let revealed = false;
 
     const extra = el("div", { class: "clue-actions" });
     const answer = el("p", { class: "answer", hidden: true }, q.answer);
     const fact = q.funFact ? el("p", { class: "fact", hidden: true }, q.funFact) : null;
+    const optsList = hasOpts ? el("ol", { class: "opts", hidden: onRequest }, q.options.map((o, i) =>
+      el("li", { class: same(o, q.answer) ? "right" : "" }, el("b", null, "ABCD"[i]), o))) : null;
     const revealBtn = el("button", { class: "btn", type: "button", onclick: reveal }, opts.revealLabel || "Mostra la risposta");
+    const hintBtn = onRequest ? el("button", { class: "btn quiet", type: "button", onclick() {
+      optsList.hidden = false; hintBtn.remove(); revealBtn.focus();
+    } }, "Mostra le opzioni") : null;
     const box = el("section", { class: "clue", role: "dialog", "aria-modal": "true", "aria-label": opts.label },
       el("button", { class: "ghost clue-close", type: "button", onclick: close }, "Chiudi"),
       el("p", { class: "clue-label" }, opts.label),
       el("h2", { class: "clue-q" + (q.question.length > 110 ? " long" : "") + (opts.qClass ? " " + opts.qClass : "") }, q.question),
-      multiple ? el("ol", { class: "opts" }, q.options.map((o, i) =>
-        el("li", { class: same(o, q.answer) ? "right" : "" }, el("b", null, "ABCD"[i]), o))) : answer,
+      hasOpts && (multiple || onRequest) ? optsList : null,
+      multiple ? null : answer,
       fact,
-      el("div", { class: "clue-actions" }, revealBtn),
+      el("div", { class: "clue-actions" }, hintBtn, revealBtn),
       extra
     );
 
@@ -213,8 +221,9 @@
       if (revealed) return;
       revealed = true;
       box.classList.add("revealed");
-      answer.hidden = false;
+      answer.hidden = onRequest && !optsList.hidden; // con le opzioni aperte basta evidenziare quella giusta
       if (fact) fact.hidden = false;
+      if (hintBtn) hintBtn.remove();
       const back = el("button", { class: "btn quiet", type: "button", onclick: close }, "Torna al tabellone");
       revealBtn.replaceWith(back);
       if (opts.afterReveal) opts.afterReveal(extra, close);
