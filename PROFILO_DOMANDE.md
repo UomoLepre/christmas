@@ -113,6 +113,17 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 | Natale | In che lingua fu scritta "Astro del ciel"? (Tedesco · Inglese · Latino · Italiano) | Tedesco, Austria 1818 (trappola: Latino) |
 
 
+## Natale in emoji
+
+- **Niente canzoni** nelle carte nuove (scelta dell'utente). Categorie: Film, Tradizione, Cibo, Personaggio.
+- Restano dalla prima versione, perché l'utente non le ha toccate: 1–5, 7, 14, 18, 21, 24 (comprese le canzoni Jingle Bells e Feliz Navidad).
+- Rifatte su richiesta: 6, 8–13, 15–17, 19–20, 22–23. Tra queste:
+  - Film: Love Actually, Trappola di cristallo, Gremlins, Una promessa è una promessa, L'amore non va in vacanza
+  - Tradizioni: maglione brutto, mutande rosse di Capodanno, Babbo Natale segreto, mercatini
+  - Cibo: struffoli, vin brulé, zampone e lenticchie
+  - Personaggi: Rudolph, Zio Paperone
+- Solo emoji diffuse: niente emoji uscite dopo il 2020, che su PC vecchi si vedono come quadratini.
+
 ## Da non fare
 
 - Le domande della prima versione: troppo scontate o troppo di nicchia (skincare, borse di lusso, ecc.).
