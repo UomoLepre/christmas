@@ -19,7 +19,7 @@ Apri `index.html` con un doppio click: non serve installare niente. I font arriv
 
 ## Aspetto
 
-Il tema predefinito riprende i quiz show di riferimento: lavagna scura, cornice e numeri oro, sfondo caldo da taverna con le lucine. Dalla pagina iniziale si può passare al tabellone blu classico; la scelta resta salvata.
+Il tema predefinito riprende i quiz show di riferimento: lavagna scura, cornice e numeri oro, sfondo caldo da taverna. Addobbi su tutte le pagine: ghirlanda di abete con lucine e fiocchi, alberelli fatti di palline, neve e agrifoglio sui tabelloni. Dalla pagina iniziale si può passare al tabellone blu classico; la scelta resta salvata.
 
 ## Cambiare le domande
 
