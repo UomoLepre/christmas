@@ -263,6 +263,11 @@ button { cursor: pointer; }
 }
 /* dopo la risposta la domanda è già stata letta: si rimpicciolisce e lascia spazio */
 .clue.revealed .clue-q { font-size: clamp(1.3rem, 2.8vw, 3.2rem); transition: font-size .25s; }
+.letter-hint { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .35em 1.2em; font-family: var(--display); font-size: clamp(1.6rem, 3.6vw, 4rem); color: var(--snow); }
+.letter-hint .slot { min-width: .9em; text-align: center; border-bottom: 3px solid rgba(244, 247, 255, .35); line-height: 1.2; color: rgba(244, 247, 255, .35); }
+.letter-hint .slot.on { color: var(--gold); border-color: var(--gold); }
+.letter-hint .word { display: inline-flex; gap: .35em; }
+.letter-hint.long { font-size: clamp(1.3rem, 2.6vw, 3rem); }
 .clue.revealed .clue-q.emoji { font-size: clamp(2.2rem, 6vw, 6.5rem); }
 .clue.revealed .clue-q.anagram { font-size: clamp(1.5rem, 3.8vw, 4.4rem); }
 .clue-q.long { max-width: 34ch; font-size: clamp(1.4rem, 3.2vw, 3.6rem); }
@@ -320,7 +325,7 @@ body:has(.hub) { overflow-y: auto; }
 .card.used { background: var(--tile-off); color: rgba(255, 204, 77, .25); text-shadow: none; }
 .card.used small { opacity: .45; }
 .clue-q.emoji { font-size: clamp(3rem, 9vw, 10rem); text-shadow: none; max-width: none; letter-spacing: .08em; }
-.clue-q.anagram { font-family: var(--display); font-weight: 400; letter-spacing: .14em; white-space: pre-line; max-width: none; line-height: 1.5; font-size: clamp(2rem, 5.5vw, 6.5rem); }
+.clue-q.anagram { font-family: var(--display); font-weight: 400; letter-spacing: .14em; white-space: pre-wrap; max-width: none; line-height: 1.5; font-size: clamp(2rem, 5.5vw, 6.5rem); }
 .clue-q.reverse { color: var(--gold); font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 7vw, 8rem); }
 .clue-q.reverse + .answer { font-family: var(--clue); color: var(--snow); max-width: 26ch; font-size: clamp(1.5rem, 3.4vw, 3.8rem); line-height: 1.2; text-wrap: balance; }
 

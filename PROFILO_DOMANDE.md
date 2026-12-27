@@ -122,6 +122,14 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 - **Scartate** (non riproporre): Love Actually, Trappola di cristallo, Gremlins, Una promessa è una promessa, L'amore non va in vacanza, Natale sul Nilo, La vita è meravigliosa, Natale in casa Cupiello, maglione brutto, mutande rosse, Babbo Natale segreto, mercatini, struffoli, vin brulé, zampone e lenticchie, torrone, pan di zenzero, cappelletti, caldarroste, mandarini, cannella, Zio Paperone, Santa Lucia, angelo, bue e asinello, Lo Schiaccianoci, zampognari, countdown di Capodanno, San Silvestro, Vigilia, messa di mezzanotte, ghirlanda, puntale, campane, palla di neve, cappello di Babbo Natale, latte e biscotti, bastoncino di zucchero, stella di Natale, agrifoglio, stella cometa, corona dell'Avvento, trenino, albero di Natale, abete, Polo Nord, Betlemme, sette e mezzo, pattinaggio, scartare i regali, rosso e verde, pigiama coordinato.
 - Solo emoji diffuse: niente emoji uscite dopo il 2020, che su PC vecchi si vedono come quadratini.
 
+## Anagrammi
+
+- **Il gusto giusto:** parole di Natale e soprattutto **le cose che si vivono davvero durante le feste** (tredicesima, pranzo di Natale, pisolino, brindisi, petardi, ferie, shopping, saldi, discorso del Presidente). Non parole già usate negli altri giochi.
+- **Formato:** lettere mescolate parola per parola, con gli spazi tra le parole; mescolamento "forte" (poche lettere al loro posto). Niente apostrofi.
+- **Aiuto:** bottone "Aggiungi una lettera", che scopre la soluzione una lettera alla volta in ordine sparso; l'ultima non si regala. Nel file: `"letterHint": true`.
+- Mazzo attuale (24): Stella cometa · Capodanno · Epifania · Tombola · Lenticchie · Pinocchio · Risiko · Tortellini · Pinguino · Pantofole · Tredicesima · Pranzo di Natale · Pisolino · Brindisi · Petardi · Cartolina · Ferie · Shopping · Addobbi · Discorso del Presidente · Saldi · Cotillon · Tavolata · Mezzanotte.
+- **Scartate:** Torrone, Struffoli, Panforte, Cotechino, Spumante, Mangiatoia, Betlemme, Muschio, Agrifoglio, Vischio, Puntale, Candela, Fiocco di neve, Pettirosso, Settimana bianca, Santo Stefano, Cenone, Zampogna, Buone feste, Cenerentola, Ratatouille, Stranger Things, Squid Game, Scooby Doo, Scarabeo, Cluedo, Parmigiano, Lasagne, Snowboard, Ciaspole, Orso polare, Sciarpa, Piumone, Cappuccetto Rosso, Spiderman, Fisarmonica, Pallavolo, Pompiere, Mongolfiera, Arcobaleno, Melograno, Girasole, Groenlandia, Astronauta, Flamenco, Ombrello, Popcorn, Indigestione, Parenti, Avanzi, Mercante in fiera, Carta regalo, Frutta secca, Capitone, Nevicata, Videochiamata, Lotteria Italia, Regalo riciclato, Buoni propositi, Bilancia.
+
 ## Da non fare
 
 - Le domande della prima versione: troppo scontate o troppo di nicchia (skincare, borse di lusso, ecc.).

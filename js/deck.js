@@ -13,7 +13,7 @@
       onclick() {
         openQuestion({
           label: (game.label ? game.label + " · " : "") + (q.topic || ""),
-          q, revealLabel: game.revealLabel, qClass: game.qClass,
+          q, revealLabel: game.revealLabel, qClass: game.qClass, letterHint: game.letterHint,
           afterReveal(box) { award(box, game.points || 100); },
           onClose(revealed) {
             if (revealed) { used[i] = true; st.save(); card.classList.add("used"); }

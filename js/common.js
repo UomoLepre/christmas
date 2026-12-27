@@ -187,6 +187,31 @@
   const same = (a, b) => String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
   let current = null;
 
+  function letterHint(word) {
+    const chars = [...String(word).toUpperCase()];
+    const slots = chars.map((c) => (c === " " ? null : el("span", { class: "slot" }, "\u00a0")));
+    const order = chars.map((c, i) => i).filter((i) => chars[i] !== " ");
+    const rnd = rng([...word].reduce((h, c) => h * 31 + c.charCodeAt(0), 7));
+    for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+    // le caselle stanno raggruppate per parola: si va a capo solo tra una parola e l'altra
+    const words = [];
+    let cur = null;
+    chars.forEach((c, i) => {
+      if (c === " ") { cur = null; return; }
+      if (!cur) { cur = el("span", { class: "word" }); words.push(cur); }
+      cur.append(slots[i]);
+    });
+    const line = el("p", { class: "letter-hint" + (chars.length > 16 ? " long" : ""), "aria-live": "polite" }, words);
+    let shown = 0;
+    const btn = el("button", { class: "btn quiet", type: "button", onclick() {
+      const i = order[shown++];
+      slots[i].textContent = chars[i]; slots[i].classList.add("on");
+      if (shown >= order.length - 1) btn.remove(); // l'ultima lettera non si regala
+      else btn.textContent = `Aggiungi una lettera (${shown})`;
+    } }, "Aggiungi una lettera");
+    return { line, btn };
+  }
+
   // opts: { label, q, revealLabel, qClass, afterReveal(box, close), onClose(revealed) }
   function openQuestion(opts) {
     if (current) current.close();
@@ -206,6 +231,8 @@
     const hintBtn = onRequest ? el("button", { class: "btn quiet", type: "button", onclick() {
       optsList.hidden = false; hintBtn.remove(); revealBtn.focus();
     } }, "Mostra le opzioni") : null;
+    // anagrammi: la parola si scopre una lettera alla volta, in ordine sparso
+    const letters = opts.letterHint ? letterHint(q.answer) : null;
     const box = el("section", { class: "clue", role: "dialog", "aria-modal": "true", "aria-label": opts.label },
       el("button", { class: "ghost clue-close", type: "button", onclick: close }, "Chiudi"),
       el("p", { class: "clue-label" }, opts.label),
@@ -213,7 +240,8 @@
       hasOpts && (multiple || onRequest) ? optsList : null,
       multiple ? null : answer,
       fact,
-      el("div", { class: "clue-actions" }, hintBtn, revealBtn),
+      letters ? letters.line : null,
+      el("div", { class: "clue-actions" }, hintBtn, letters ? letters.btn : null, revealBtn),
       extra
     );
 
@@ -236,6 +264,7 @@
       answer.hidden = onRequest && !optsList.hidden; // con le opzioni aperte basta evidenziare quella giusta
       if (fact) fact.hidden = false;
       if (hintBtn) hintBtn.remove();
+      if (letters) { letters.btn.remove(); letters.line.remove(); }
       const back = el("button", { class: "btn quiet", type: "button", onclick: close }, "Torna al tabellone");
       if (opts.afterReveal) opts.afterReveal(extra, close);
       // se ci sono bottoni dopo la risposta, "Torna al tabellone" va sulla loro riga: serve spazio in altezza

@@ -1,128 +1,130 @@
-// Anagrammi: "question" sono le lettere mescolate e la riga di aiuto, "answer" la parola.
+// Anagrammi: "question" sono le lettere mescolate (parola per parola), "answer" la soluzione.
+// Con "letterHint" il bottone "Aggiungi una lettera" scopre la soluzione una lettera alla volta.
 window.DECK = {
-  "key": "anagrammi",
+  "key": "anagrammi-v6",
   "revealLabel": "Mostra la parola",
   "qClass": "anagram",
+  "letterHint": true,
   "cards": [
     {
-      "topic": "Dolce",
-      "question": "ETOPNNETA\n_ _ _ _ _ _ _ N _",
-      "answer": "Panettone"
+      "topic": "Presepe",
+      "question": "LSETAL   MTCAOE",
+      "answer": "Stella cometa"
     },
     {
-      "topic": "Dolce",
-      "question": "OTRNREO\n_ _ R _ _ _ _",
-      "answer": "Torrone"
+      "topic": "Festa",
+      "question": "OANCNAODP",
+      "answer": "Capodanno"
     },
     {
-      "topic": "Dolce",
-      "question": "NRPOADO\nP _ _ _ _ _ _",
-      "answer": "Pandoro"
-    },
-    {
-      "topic": "Piatto",
-      "question": "ZEPOMAN\n_ _ _ _ _ _ E",
-      "answer": "Zampone"
-    },
-    {
-      "topic": "Personaggio",
-      "question": "ANBEBBALTOA\n_ _ _ _ _    _ _ T _ _ _",
-      "answer": "Babbo Natale"
-    },
-    {
-      "topic": "Personaggio",
-      "question": "AFNEAB\n_ E _ _ _ _",
-      "answer": "Befana"
-    },
-    {
-      "topic": "Personaggio",
-      "question": "RNHICG\n_ _ _ _ C _",
-      "answer": "Grinch"
-    },
-    {
-      "topic": "Personaggio",
-      "question": "DHPRLOU\n_ _ _ _ L _ _",
-      "answer": "Rudolph"
-    },
-    {
-      "topic": "Decorazione",
-      "question": "NLADIARGH\n_ _ _ _ _ _ _ _ A",
-      "answer": "Ghirlanda"
-    },
-    {
-      "topic": "Decorazione",
-      "question": "TLASIT\n_ _ _ _ _ A",
-      "answer": "Slitta"
-    },
-    {
-      "topic": "Decorazione",
-      "question": "LCDNAEA\nC _ _ _ _ _ _",
-      "answer": "Candela"
+      "topic": "Festa",
+      "question": "PIAFNIEA",
+      "answer": "Epifania"
     },
     {
       "topic": "Tradizione",
-      "question": "EPPERES\nP _ _ _ _ _ _",
-      "answer": "Presepe"
-    },
-    {
-      "topic": "Tradizione",
-      "question": "OMOTABL\n_ _ _ _ _ L _",
+      "question": "BATOMLO",
       "answer": "Tombola"
     },
     {
-      "topic": "Tradizione",
-      "question": "OEBNCAR\nC _ _ _ _ _ _",
-      "answer": "Carbone"
+      "topic": "Cibo",
+      "question": "ELCIETINCH",
+      "answer": "Lenticchie"
     },
     {
-      "topic": "Canzone",
-      "question": "LIESBEGLJNL\n_ _ _ _ _ _    _ _ _ L _",
-      "answer": "Jingle Bells"
+      "topic": "Disney",
+      "question": "IICCNHPOO",
+      "answer": "Pinocchio"
     },
     {
-      "topic": "Canzone",
-      "question": "THCWRTMASIIHES\n_ _ _ _ _    _ _ _ _ _ _ _ _ S",
-      "answer": "White Christmas"
+      "topic": "Gioco da tavolo",
+      "question": "KORISI",
+      "answer": "Risiko"
     },
     {
-      "topic": "Augurio",
-      "question": "ALNNTOEBAU\n_ _ _ _    _ _ _ _ _ E",
-      "answer": "Buon Natale"
+      "topic": "A tavola",
+      "question": "OLENITLRIT",
+      "answer": "Tortellini"
     },
     {
-      "topic": "Simbolo",
-      "question": "AAESTTMOCELL\n_ _ _ _ _ _    _ O _ _ _ _",
-      "answer": "Stella Cometa"
+      "topic": "Animale",
+      "question": "UIPNNOIG",
+      "answer": "Pinguino"
     },
     {
-      "topic": "Simbolo",
-      "question": "OVSHICI\n_ _ _ _ _ _ O",
-      "answer": "Vischio"
+      "topic": "Casa d'inverno",
+      "question": "OPFTELOAN",
+      "answer": "Pantofole"
     },
     {
-      "topic": "Simbolo",
-      "question": "OGGFLAROII\n_ _ _ _ _ _ _ L _ _",
-      "answer": "Agrifoglio"
+      "topic": "Soldi",
+      "question": "MCEETAIDSRI",
+      "answer": "Tredicesima"
     },
     {
-      "topic": "Film",
-      "question": "SXROSLPERAEP\n_ _ _ _ _    _ _ _ _ _ S _",
-      "answer": "Polar Express"
+      "topic": "Pranzo",
+      "question": "OANPRZ   DI   TENLAA",
+      "answer": "Pranzo di Natale"
     },
     {
-      "topic": "Film",
-      "question": "TLYCOLAEVLUA\n_ _ _ E    _ _ _ _ _ _ _ _",
-      "answer": "Love Actually"
+      "topic": "Dopo pranzo",
+      "question": "LNSPIOOI",
+      "answer": "Pisolino"
     },
     {
-      "topic": "Bevanda",
-      "question": "ACOTICCOLA\n_ _ _ _ _ _ _ _ T _",
-      "answer": "Cioccolata"
+      "topic": "Brindisi",
+      "question": "IRDISIBN",
+      "answer": "Brindisi"
     },
     {
-      "topic": "Strumento",
-      "question": "ZOPMAANG\n_ A _ _ _ _ _ _",
-      "answer": "Zampogna"
+      "topic": "Capodanno",
+      "question": "IADTERP",
+      "answer": "Petardi"
+    },
+    {
+      "topic": "Auguri",
+      "question": "ILATCONRA",
+      "answer": "Cartolina"
+    },
+    {
+      "topic": "Lavoro",
+      "question": "EFEIR",
+      "answer": "Ferie"
+    },
+    {
+      "topic": "Regali",
+      "question": "IOPPGSHN",
+      "answer": "Shopping"
+    },
+    {
+      "topic": "Casa",
+      "question": "DBODBIA",
+      "answer": "Addobbi"
+    },
+    {
+      "topic": "31 dicembre",
+      "question": "OSOCRSDI   DEL   DRNEESITPE",
+      "answer": "Discorso del Presidente"
+    },
+    {
+      "topic": "Gennaio",
+      "question": "ILDSA",
+      "answer": "Saldi"
+    },
+    {
+      "topic": "Capodanno",
+      "question": "LITNOCOL",
+      "answer": "Cotillon"
+    },
+    {
+      "topic": "Pranzo",
+      "question": "OTAAALVT",
+      "answer": "Tavolata"
+    },
+    {
+      "topic": "Capodanno",
+      "question": "ZAENZETMTO",
+      "answer": "Mezzanotte"
     }
   ]
 };
