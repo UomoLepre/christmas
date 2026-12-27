@@ -113,6 +113,34 @@
     window.addEventListener("resize", () => { clearTimeout(timer); timer = setTimeout(build, 150); });
   }
 
+  // alberello fatto di palline impilate a triangolo, stella in cima
+  function baubleTree(rows, cls, seed) {
+    const rnd = rng(seed);
+    const t = el("div", { class: "btree " + cls, "aria-hidden": "true" },
+      el("span", { class: "star" }, el("i")));
+    for (let r = 1; r <= rows; r++) {
+      const row = el("div");
+      for (let k = 0; k < r; k++) {
+        const b = el("b");
+        b.style.setProperty("--c", BAUBLES[Math.floor(rnd() * BAUBLES.length)]);
+        if (rnd() < .3) { b.className = "glint"; b.style.setProperty("--d", `${-rnd() * 3}s`); }
+        row.append(b);
+      }
+      t.append(row);
+    }
+    t.append(el("span", { class: "pot" }));
+    return t;
+  }
+  function trees() {
+    const hub = document.querySelector(".hub");
+    if (hub) {
+      document.body.append(baubleTree(7, "big left", 3), baubleTree(7, "big right", 8));
+      return;
+    }
+    const top = document.querySelector(".top");
+    if (top) top.prepend(baubleTree(4, "mini", 5));
+  }
+
   function snow() {
     const c = el("canvas", { id: "snow", "aria-hidden": "true" });
     document.body.prepend(c);
@@ -221,7 +249,7 @@
 
   window.Xmas = { el, store, openQuestion };
   document.addEventListener("DOMContentLoaded", () => {
-    snow(); garland();
+    snow(); garland(); trees();
     const btn = document.getElementById("theme");
     if (btn) themeButton(btn);
   });
