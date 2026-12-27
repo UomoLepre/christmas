@@ -270,15 +270,13 @@ window.JEOPARDY = {
         {
           "value": 300,
           "type": "multiple",
-          "question": "A tavola, secondo il galateo, come è considerato chiedere il sale?",
+          "question": "Vero o falso: le banane che compriamo sono tutte cloni di un'unica banana.",
           "options": [
-            "Un complimento al cuoco",
-            "Un'offesa al cuoco",
-            "Un gesto normale",
-            "Un segno di sfortuna"
+            "Vero",
+            "Falso"
           ],
-          "answer": "Un'offesa al cuoco",
-          "funFact": "Vuol dire che il piatto è insipido. Per questo chi ospita mette il sale in tavola, e chi è ospite non lo chiede."
+          "answer": "Vero",
+          "funFact": "Sono quasi tutte Cavendish: non hanno semi e si riproducono per talea, quindi sono geneticamente identiche. Per questo una sola malattia potrebbe spazzarle via, come successe negli anni '50 alla Gros Michel."
         },
         {
           "value": 400,

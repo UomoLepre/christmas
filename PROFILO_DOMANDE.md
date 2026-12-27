@@ -31,6 +31,7 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
   - No: "sono sdraiato, mi operi con una pinzetta, se sbagli mi si accende il naso".
   - Sì: "ho il cuore spezzato e le farfalle nello stomaco, ma non mi serve un fidanzato: mi serve una mano ferma".
 - **Aperta con opzioni su richiesta:** la domanda è aperta, ma c'è il tasto "Mostra le opzioni" se nessuno la sa. Nel file: `"type": "open"` più `"options"`. ✅
+- **Vero o falso:** affermazione sorprendente ma vera (o credibile ma falsa); due opzioni, Vero e Falso. ✅
 - **Bonus:** dopo la risposta, una domanda in più che vale altri punti (es. "quanti sono?" e poi "+100 se li sapete elencare"). Nel file: `"bonus": { "points": 100, "question": "...", "answer": "..." }`. ✅
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
@@ -84,7 +85,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
 4. **A tavola, tutta la colonna** (scritta dall'utente):
    - 100, aperta: secondo il galateo, dove va il cucchiaio per il dolce? → Sopra il piatto, in orizzontale
    - 200, aperta + bonus: quanti ingredienti ha il tiramisù, senza caffè e cacao? → 4; bonus +100 per l'elenco (savoiardi, tuorli, zucchero, mascarpone)
-   - 300, scelta multipla: a tavola come è considerato chiedere il sale? → Un'offesa al cuoco
+   - 300, vero o falso: le banane che compriamo sono tutte cloni di un'unica banana → Vero (Cavendish)
    - 400, scelta multipla: secondo l'Artusi, cosa va nel ragù per renderlo più delicato? → Panna (trappola: Latte)
    - 500, aperta: quali gusti percepisce la lingua? → Dolce, salato, aspro, amaro, umami
 
@@ -94,7 +95,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
 |---|---|---|---|---|---|
 | 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce (sopra il piatto) |
 | 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Ingredienti del tiramisù senza caffè e cacao (4) + bonus 100 per l'elenco |
-| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Chiedere il sale secondo il galateo (offesa al cuoco) |
+| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Vero o falso: banane tutte cloni (Vero) |
 | 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola; opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Artusi: cosa rende più delicato il ragù (Panna; trappola Latte) |
 | 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Gusti che sente la lingua (dolce, salato, aspro, amaro, umami) |
 
@@ -116,3 +117,4 @@ Domande scritte da Claude ancora da approvare: Storia, Cartoni & Serie TV, Natal
 
 - Le domande della prima versione: troppo scontate o troppo di nicchia (skincare, borse di lusso, ecc.).
 - Domande da quiz televisivo per adulti o da libro di scuola elementare.
+- Risposte contestabili: se una fonte seria dice il contrario, la domanda si riformula o si cambia (es. "il sale è una spezia": è un minerale).
