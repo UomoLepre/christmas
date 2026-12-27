@@ -116,8 +116,8 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 ## Natale in emoji
 
 - **Niente canzoni** nelle carte nuove (scelta dell'utente). Categorie: Film, Tradizione, Cibo, Personaggio.
-- Restano dalla prima versione, perché l'utente non le ha toccate: 1–5, 7, 14, 18, 21, 24 (comprese le canzoni Jingle Bells e Feliz Navidad).
-- Rifatte su richiesta: 6, 8–13, 15–17, 19–20, 22–23. Tra queste:
+- Carte 1–10: quelle rimaste dalla prima versione (comprese le canzoni Jingle Bells e Feliz Navidad), nel loro ordine originale.
+- Carte 11–24: le 14 rifatte su richiesta, da rivedere. Tra queste:
   - Film: Love Actually, Trappola di cristallo, Gremlins, Una promessa è una promessa, L'amore non va in vacanza
   - Tradizioni: maglione brutto, mutande rosse di Capodanno, Babbo Natale segreto, mercatini
   - Cibo: struffoli, vin brulé, zampone e lenticchie

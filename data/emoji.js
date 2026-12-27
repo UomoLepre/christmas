@@ -1,6 +1,6 @@
 // Domande del gioco. Per cambiarle basta modificare questo file.
 window.DECK = {
-  "key": "emoji-v2",
+  "key": "emoji-v3",
   "revealLabel": "Mostra la soluzione",
   "qClass": "emoji",
   "cards": [
@@ -34,15 +34,37 @@ window.DECK = {
     },
     {
       "topic": "Film",
+      "question": "💚👹🎄🐶🎁",
+      "answer": "Il Grinch"
+    },
+    {
+      "topic": "Tradizione",
+      "question": "🗓️🍫🚪🎄",
+      "answer": "Calendario dell'Avvento"
+    },
+    {
+      "topic": "Canzone",
+      "question": "🌮🎄🎸🌴",
+      "answer": "Feliz Navidad",
+      "funFact": "La canzone è di José Feliciano."
+    },
+    {
+      "topic": "Film",
+      "question": "⚡👓🧙🦉🏰",
+      "answer": "Harry Potter"
+    },
+    {
+      "topic": "Film",
+      "question": "🏔️⛷️🎄🥂",
+      "answer": "Vacanze di Natale",
+      "funFact": "Il film è del 1983, diretto da Carlo Vanzina e ambientato a Cortina."
+    },
+    {
+      "topic": "Film",
       "type": "open",
       "question": "❤️🇬🇧🎄📝🚪",
       "answer": "Love Actually",
       "funFact": "Uscito nel 2003: la scena dei cartelli sulla porta è una delle più citate (e parodiate) di sempre."
-    },
-    {
-      "topic": "Film",
-      "question": "💚👹🎄🐶🎁",
-      "answer": "Il Grinch"
     },
     {
       "topic": "Tradizione",
@@ -87,11 +109,6 @@ window.DECK = {
       "funFact": "Mai bagnarli, mai esporli alla luce e mai dargli da mangiare dopo mezzanotte. Il film (1984) è ambientato a Natale."
     },
     {
-      "topic": "Tradizione",
-      "question": "🗓️🍫🚪🎄",
-      "answer": "Calendario dell'Avvento"
-    },
-    {
       "topic": "Cibo",
       "type": "open",
       "question": "🍷🔥🍊⭐",
@@ -113,12 +130,6 @@ window.DECK = {
       "funFact": "Arnold Schwarzenegger passa la vigilia di Natale a caccia dell'ultimo pupazzo di Turbo-Man (1996)."
     },
     {
-      "topic": "Canzone",
-      "question": "🌮🎄🎸🌴",
-      "answer": "Feliz Navidad",
-      "funFact": "La canzone è di José Feliciano."
-    },
-    {
       "topic": "Cibo",
       "type": "open",
       "question": "🐷🦶🟤🟤💰",
@@ -133,11 +144,6 @@ window.DECK = {
       "funFact": "In Italia i più famosi sono quelli di Bolzano e di Trento."
     },
     {
-      "topic": "Film",
-      "question": "⚡👓🧙🦉🏰",
-      "answer": "Harry Potter"
-    },
-    {
       "topic": "Personaggio",
       "type": "open",
       "question": "🦆💰🎩👓",
@@ -150,12 +156,6 @@ window.DECK = {
       "question": "🏠🔄🇬🇧🇺🇸💕",
       "answer": "L'amore non va in vacanza",
       "funFact": "Cameron Diaz e Kate Winslet si scambiano casa per le feste (2006)."
-    },
-    {
-      "topic": "Film",
-      "question": "🏔️⛷️🎄🥂",
-      "answer": "Vacanze di Natale",
-      "funFact": "Il film è del 1983, diretto da Carlo Vanzina e ambientato a Cortina."
     }
   ]
 };
