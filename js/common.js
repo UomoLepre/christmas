@@ -245,6 +245,7 @@
   // Si creano dalla home; in ogni gioco si vedono in basso e prendono punti.
   const TEAMS_KEY = "natale-squadre-v1";
   const STEP = 50;
+  const MAX_TEAMS = 9;
   function loadTeams() {
     let t;
     try { t = JSON.parse(localStorage.getItem(TEAMS_KEY)); } catch (e) { /* ignora */ }
@@ -266,6 +267,7 @@
   function teamsBar(root, editable) {
     function draw() {
       root.replaceChildren();
+      root.classList.toggle("many", teams.length > 4);
       teams.forEach((t, i) => {
         const bump = (d) => () => { t.score += d; changed(); };
         root.append(el("div", { class: "team" },
@@ -280,19 +282,27 @@
             onclick() { if (confirm(`Eliminare ${t.name}?`)) { teams.splice(i, 1); changed(); } } }, "×") : null
         ));
       });
-      if (editable) {
-        if (teams.length < 6) {
-          root.append(el("button", { class: "ghost", type: "button", onclick() {
-            teams.push({ name: `Squadra ${teams.length + 1}`, score: 0 }); changed();
-            const inputs = root.querySelectorAll("input"); inputs[inputs.length - 1].select();
-          } }, "Aggiungi squadra"));
-        }
-        root.append(el("button", { class: "ghost", type: "button", onclick() {
-          if (confirm("Azzerare i punteggi di tutte le squadre?")) { teams.forEach((t) => { t.score = 0; }); changed(); }
-        } }, "Azzera punteggi"));
-      } else if (!teams.length) {
+      if (addBtn) {
+        const full = teams.length >= MAX_TEAMS;
+        addBtn.disabled = full;
+        addBtn.textContent = full ? `Massimo ${MAX_TEAMS} squadre` : "Aggiungi squadra";
+      }
+      if (!editable && !teams.length) {
         root.append(el("a", { href: "index.html" }, "Crea le squadre dalla pagina iniziale"));
       }
+    }
+    // nella home i comandi stanno fermi accanto al titolo "Squadre", non in coda alle squadre
+    let addBtn = null;
+    const ctl = editable && document.querySelector(".team-ctl");
+    if (ctl) {
+      addBtn = el("button", { class: "ghost add", type: "button", onclick() {
+        if (teams.length >= MAX_TEAMS) return;
+        teams.push({ name: `Squadra ${teams.length + 1}`, score: 0 }); changed();
+        const inputs = root.querySelectorAll("input"); inputs[inputs.length - 1].select();
+      } });
+      ctl.append(addBtn, el("button", { class: "ghost", type: "button", onclick() {
+        if (confirm("Azzerare i punteggi di tutte le squadre?")) { teams.forEach((t) => { t.score = 0; }); changed(); }
+      } }, "Azzera punteggi"));
     }
     bars.push(draw);
     draw();

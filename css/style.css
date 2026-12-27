@@ -231,6 +231,11 @@ button { cursor: pointer; }
   font-family: var(--num); color: var(--gold); min-width: 3.2em; text-align: right;
   font-size: clamp(1.3rem, 2.1vw, 2.4rem);
 }
+.scores.many { gap: .5vw; padding-top: 8px; padding-bottom: 8px; }
+.scores.many .team { padding: .1rem .5rem .1rem .8rem; gap: .3rem; }
+.scores.many .team output { min-width: 2.3em; font-size: clamp(1.1rem, 1.6vw, 1.9rem); }
+.scores.many .team button { width: 1.5em; height: 1.5em; font-size: clamp(.9rem, 1.1vw, 1.2rem); }
+.scores.many .team-name { min-width: 0; }
 .team-name { min-width: 5em; font-size: clamp(.9rem, 1.2vw, 1.3rem); }
 .scores > a { color: var(--gold); }
 .team button {
@@ -284,10 +289,14 @@ button { cursor: pointer; }
 .btn.on { background: var(--pine); color: var(--snow); }
 .btn.no { background: var(--berry); color: var(--snow); }
 .clue-close { position: absolute; top: 40px; right: calc(2.5vw + 110px); z-index: 1; }
-.hub-foot { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.hub-foot { display: flex; align-items: flex-start; gap: 1.2rem; }
+.team-ctl { flex: none; display: flex; flex-direction: column; align-items: stretch; gap: .4rem; }
+.team-ctl .ghost { font-size: clamp(.8rem, min(1vw, 1.9vh), 1.1rem); padding: .3em .8em; }
+.team-ctl .add { border-color: var(--gold); color: var(--gold); }
+.team-ctl .add:disabled { opacity: .45; cursor: default; border-color: rgba(244, 247, 255, .35); color: var(--snow); }
 .hub-foot h2 { margin: 0; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.3rem, 2vw, 2.2rem); letter-spacing: .03em; }
-.hub-foot .scores { padding: 0; justify-content: flex-start; flex: 1; gap: .6rem; }
-.hub-foot .team { padding: .2rem .4rem .2rem .9rem; gap: .35rem; }
+.hub-foot .scores { padding: 0; justify-content: flex-start; align-content: flex-start; flex: 1; gap: .5rem; }
+.hub-foot .team { padding: .1rem .4rem .1rem .9rem; gap: .35rem; }
 .hub-foot .team input { width: 6.5em; font-size: clamp(.85rem, min(1.1vw, 2vh), 1.25rem); }
 .hub-foot .team output { min-width: 2.4em; font-size: clamp(1.1rem, 1.6vw, 1.9rem); }
 .hub-foot .team button { width: 1.6em; height: 1.6em; }
