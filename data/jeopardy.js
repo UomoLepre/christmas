@@ -8,16 +8,10 @@ window.JEOPARDY = {
       "questions": [
         {
           "value": 100,
-          "type": "multiple",
-          "question": "Come si chiama la tigre di Jasmine in Aladdin?",
-          "options": [
-            "Shere Khan",
-            "Rajah",
-            "Abu",
-            "Iago"
-          ],
-          "answer": "Rajah",
-          "funFact": "Shere Khan è la tigre del Libro della giungla; Abu è la scimmia di Aladdin, Iago il pappagallo di Jafar."
+          "type": "open",
+          "question": "In Kung Fu Panda, cosa c'è scritto nella pergamena del Drago?",
+          "answer": "Niente: è vuota, e ci si vede riflessi",
+          "funFact": "Il messaggio è lo stesso della zuppa del papà di Po: l'ingrediente segreto non esiste, sei tu a rendere speciale le cose."
         },
         {
           "value": 200,

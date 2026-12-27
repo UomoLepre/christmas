@@ -95,13 +95,13 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Disney, Pixar & D
 
 | | Disney, Pixar & DreamWorks | Cartoni & Serie TV | Natale | Giochi | A tavola |
 |---|---|---|---|---|---|
-| 100 | Tigre di Jasmine (Rajah; trappola Shere Khan) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce |
+| 100 | Pergamena del Drago in Kung Fu Panda (vuota, ti riflette) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce |
 | 200 | Regno dei genitori di Fiona (Molto Molto Lontano) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Ingredienti del tiramisù (4) + bonus elenco |
 | 300 | Vero o falso: Nemo ha una pinna più piccola (Vero) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello sagace: Allegro Chirurgo | Vero o falso: banane tutte cloni (Vero) |
 | 400 | Cosa c'è scritto sotto lo stivale di Woody (Andy) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Artusi: cosa rende delicato il ragù (Panna) |
 | 500 | "Non è un cane, né un lupo: sa solo cosa non è" (Balto; opzioni su richiesta) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Gusti della lingua (5, umami compreso) |
 
-Domande scritte da Claude ancora da approvare: Disney 100–400, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: Disney 500 (Balto), renne, santo, Giochi, A tavola.
+Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: Disney 100 (Kung Fu Panda) e 500 (Balto), renne, santo, Giochi, A tavola.
 
 ## Riserve (per sostituire al volo le domande scartate)
 
