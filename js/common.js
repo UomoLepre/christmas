@@ -268,6 +268,8 @@
     function draw() {
       root.replaceChildren();
       root.classList.toggle("many", teams.length > 4);
+      const n = teams.length;
+      document.documentElement.style.setProperty("--k", n <= 2 ? 1 : n <= 4 ? .92 : n <= 6 ? .85 : .78);
       teams.forEach((t, i) => {
         const bump = (d) => () => { t.score += d; changed(); };
         root.append(el("div", { class: "team" },
