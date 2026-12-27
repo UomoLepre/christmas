@@ -55,7 +55,7 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
 
 | Categoria | Stato |
 |---|---|
-| Storia | confermata |
+| Disney, Pixar & DreamWorks | confermata (al posto di Storia, scelta dall'utente) |
 | Cartoni Animati & Serie TV | confermata |
 | Natale | confermata |
 | Giochi | confermata (domande dell'utente) |
@@ -66,8 +66,10 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
 - Formato non gradito: Prima o dopo? · Loghi & Marchi · Citazioni di film · Pubblicità italiane
 - "Da nonni o genitori": Animali incredibili · Italia da scoprire · Chi l'ha inventato? · Record del mondo
 - Non gradite: Reality & Trash TV · Cocktail & Aperitivi · Tormentoni estivi · Sanremo
+- Scartate nel secondo giro: Modi di dire · Superstizioni · Oggetti di tutti i giorni · Patente & Strada · Sport da bar e da spiaggia · Film cult · Viaggi & Aerei · Simboli & Etichette · Natale nel mondo · Fiabe & Favole · Indovina chi · Mitologia · Anni 2000 · Mondiali 2006 · Harry Potter · Indovinelli · Vero o falso · Numeri · Il primo… · Horror · Coppie famose
+- Tolta dal tabellone: Storia (sostituita da Disney)
 
-Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni Animati & Serie TV · Natale · Giochi · A tavola.
+Tutte e cinque le categorie sono decise. Ordine sul tabellone: Disney, Pixar & DreamWorks · Cartoni Animati & Serie TV · Natale · Giochi · A tavola.
 
 ## Domande approvate (esempi di riferimento)
 
@@ -89,24 +91,22 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
    - 400, scelta multipla: secondo l'Artusi, cosa va nel ragù per renderlo più delicato? → Panna (trappola: Latte)
    - 500, aperta: quali gusti percepisce la lingua? → Dolce, salato, aspro, amaro, umami
 
-## Jeopardy v5 (sul sito)
+## Jeopardy v6 (sul sito)
 
-| | Storia | Cartoni & Serie TV | Natale | Giochi | A tavola |
+| | Disney, Pixar & DreamWorks | Cartoni & Serie TV | Natale | Giochi | A tavola |
 |---|---|---|---|---|---|
-| 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce (sopra il piatto) |
-| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Ingredienti del tiramisù senza caffè e cacao (4) + bonus 100 per l'elenco |
-| 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Vero o falso: banane tutte cloni (Vero) |
-| 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola; opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Artusi: cosa rende più delicato il ragù (Panna; trappola Latte) |
-| 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Gusti che sente la lingua (dolce, salato, aspro, amaro, umami) |
+| 100 | Tigre di Jasmine (Rajah; trappola Shere Khan) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Galateo: posto del cucchiaio da dolce |
+| 200 | Regno dei genitori di Fiona (Molto Molto Lontano) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Ingredienti del tiramisù (4) + bonus elenco |
+| 300 | Vero o falso: Nemo ha una pinna più piccola (Vero) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello sagace: Allegro Chirurgo | Vero o falso: banane tutte cloni (Vero) |
+| 400 | Cosa c'è scritto sotto lo stivale di Woody (Andy) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (opzioni su richiesta) | Via più cara del Monopoly (opzioni su richiesta) | Artusi: cosa rende delicato il ragù (Panna) |
+| 500 | "Non è un cane, né un lupo: sa solo cosa non è" (Balto; opzioni su richiesta) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Gusti della lingua (5, umami compreso) |
 
-Domande scritte da Claude ancora da approvare: Storia, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: renne, santo, Giochi, A tavola.
+Domande scritte da Claude ancora da approvare: Disney 100–400, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: Disney 500 (Balto), renne, santo, Giochi, A tavola.
 
 ## Riserve (per sostituire al volo le domande scartate)
 
 | Categoria | Domanda | Risposta |
 |---|---|---|
-| Storia | In che anno Colombo arrivò in America? | 1492 |
-| Storia | Chi scoprì la penicillina? (Fleming · Pasteur · Curie · Koch) | Fleming (trappola: Pasteur) |
 | Cartoni & Serie TV | Come si chiama il papà di Nemo? | Marlin |
 | Cartoni & Serie TV | In Breaking Bad, che materia insegnava Walter White? | Chimica |
 | Natale | In quale paese è nata la tradizione dell'albero di Natale in casa? | Germania |

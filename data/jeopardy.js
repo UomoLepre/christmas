@@ -3,67 +3,59 @@
 window.JEOPARDY = {
   "categories": [
     {
-      "name": "Storia",
-      "kind": "storia",
+      "name": "Disney, Pixar & DreamWorks",
+      "kind": "disney",
       "questions": [
         {
           "value": 100,
           "type": "multiple",
-          "question": "Chi fu il primo imperatore romano?",
+          "question": "Come si chiama la tigre di Jasmine in Aladdin?",
           "options": [
-            "Giulio Cesare",
-            "Augusto",
-            "Nerone",
-            "Caligola"
+            "Shere Khan",
+            "Rajah",
+            "Abu",
+            "Iago"
           ],
-          "answer": "Augusto",
-          "funFact": "Giulio Cesare fu dittatore, mai imperatore: il titolo arrivò con il figlio adottivo Ottaviano, detto Augusto."
+          "answer": "Rajah",
+          "funFact": "Shere Khan è la tigre del Libro della giungla; Abu è la scimmia di Aladdin, Iago il pappagallo di Jafar."
         },
         {
           "value": 200,
-          "type": "multiple",
-          "question": "Quanto durò la Guerra dei Cent'anni?",
-          "options": [
-            "100 anni",
-            "99 anni",
-            "116 anni",
-            "130 anni"
-          ],
-          "answer": "116 anni",
-          "funFact": "Dal 1337 al 1453, con lunghe tregue in mezzo."
+          "type": "open",
+          "question": "In Shrek 2, come si chiama il regno dei genitori di Fiona?",
+          "answer": "Molto Molto Lontano",
+          "funFact": "In originale è Far Far Away: una presa in giro di Hollywood, con tanto di scritta sulla collina."
         },
         {
           "value": 300,
-          "type": "open",
-          "question": "In che anno cadde l'Impero romano d'Occidente?",
-          "answer": "476",
-          "funFact": "L'ultimo imperatore, Romolo Augustolo, fu deposto da Odoacre. Quello d'Oriente durò fino al 1453."
+          "type": "multiple",
+          "question": "Vero o falso: Nemo ha una pinna più piccola dell'altra.",
+          "options": [
+            "Vero",
+            "Falso"
+          ],
+          "answer": "Vero",
+          "funFact": "È la sua \"pinna fortunata\": l'uovo era stato ferito nell'attacco del barracuda, all'inizio del film."
         },
         {
           "value": 400,
-          "type": "multiple",
-          "question": "Chi era il re d'Italia quando, nel 1946, vinse la Repubblica?",
-          "options": [
-            "Vittorio Emanuele III",
-            "Umberto II",
-            "Umberto I",
-            "Vittorio Emanuele II"
-          ],
-          "answer": "Umberto II",
-          "funFact": "Regnò poco più di un mese: per questo lo chiamano il \"re di maggio\"."
+          "type": "open",
+          "question": "In Toy Story, cosa c'è scritto sotto lo stivale di Woody?",
+          "answer": "Andy",
+          "funFact": "Ce l'ha scritto Andy, il suo bambino, con il pennarello: così tutti sanno di chi è."
         },
         {
           "value": 500,
-          "type": "multiple",
-          "question": "Qual è stato il primo paese a dare il voto alle donne?",
+          "type": "open",
+          "question": "Non è un cane, né un lupo: sa solo cosa non è. Chi è?",
           "options": [
-            "Regno Unito",
-            "Stati Uniti",
-            "Nuova Zelanda",
-            "Finlandia"
+            "Zanna Bianca",
+            "Balto",
+            "Bolt",
+            "Pongo"
           ],
-          "answer": "Nuova Zelanda",
-          "funFact": "Nel 1893. In Italia le donne votarono per la prima volta nel 1946."
+          "answer": "Balto",
+          "funFact": "Balto è esistito davvero: nel 1925 corse l'ultima tratta della staffetta che portò il siero contro la difterite a Nome, in Alaska. Il film del 1995 è di Amblimation, lo studio di Spielberg da cui nacque DreamWorks."
         }
       ]
     },
