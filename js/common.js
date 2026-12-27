@@ -241,15 +241,92 @@
     revealBtn.focus();
   }
 
+  // ---------- squadre: una sola classifica per tutta la serata ----------
+  // Si creano dalla home; in ogni gioco si vedono in basso e prendono punti.
+  const TEAMS_KEY = "natale-squadre-v1";
+  const STEP = 50;
+  function loadTeams() {
+    let t;
+    try { t = JSON.parse(localStorage.getItem(TEAMS_KEY)); } catch (e) { /* ignora */ }
+    if (!Array.isArray(t)) {
+      // recupera le squadre create prima nel Jeopardy
+      try { const old = JSON.parse(localStorage.getItem("natale-jeopardy-v1")); if (old && Array.isArray(old.teams) && old.teams.length) t = old.teams; } catch (e) { /* ignora */ }
+    }
+    if (!Array.isArray(t)) t = [{ name: "Squadra 1", score: 0 }, { name: "Squadra 2", score: 0 }];
+    return t;
+  }
+  let teams = loadTeams();
+  const bars = [];
+  function saveTeams() { try { localStorage.setItem(TEAMS_KEY, JSON.stringify(teams)); } catch (e) { /* ignora */ } }
+  function redraw() { bars.forEach((b) => b()); }
+  function changed() { saveTeams(); redraw(); }
+  // un'altra scheda del browser ha cambiato le squadre
+  window.addEventListener("storage", (e) => { if (e.key === TEAMS_KEY) { teams = loadTeams(); redraw(); } });
+
+  function teamsBar(root, editable) {
+    function draw() {
+      root.replaceChildren();
+      teams.forEach((t, i) => {
+        const bump = (d) => () => { t.score += d; changed(); };
+        root.append(el("div", { class: "team" },
+          editable
+            ? el("input", { value: t.name, "aria-label": "Nome squadra", maxlength: 18,
+              oninput(e) { t.name = e.target.value; saveTeams(); } })
+            : el("span", { class: "team-name" }, t.name),
+          el("button", { type: "button", "aria-label": `Togli ${STEP} a ${t.name}`, onclick: bump(-STEP) }, "−"),
+          el("output", null, String(t.score)),
+          el("button", { type: "button", "aria-label": `Aggiungi ${STEP} a ${t.name}`, onclick: bump(STEP) }, "+"),
+          editable && teams.length > 1 ? el("button", { class: "rm", type: "button", "aria-label": `Elimina ${t.name}`,
+            onclick() { if (confirm(`Eliminare ${t.name}?`)) { teams.splice(i, 1); changed(); } } }, "×") : null
+        ));
+      });
+      if (editable) {
+        if (teams.length < 6) {
+          root.append(el("button", { class: "ghost", type: "button", onclick() {
+            teams.push({ name: `Squadra ${teams.length + 1}`, score: 0 }); changed();
+            const inputs = root.querySelectorAll("input"); inputs[inputs.length - 1].select();
+          } }, "Aggiungi squadra"));
+        }
+        root.append(el("button", { class: "ghost", type: "button", onclick() {
+          if (confirm("Azzerare i punteggi di tutte le squadre?")) { teams.forEach((t) => { t.score = 0; }); changed(); }
+        } }, "Azzera punteggi"));
+      } else if (!teams.length) {
+        root.append(el("a", { href: "index.html" }, "Crea le squadre dalla pagina iniziale"));
+      }
+    }
+    bars.push(draw);
+    draw();
+  }
+
+  // bottoni "Punti a: ..." nella schermata domanda, dopo la risposta
+  function award(box, points) {
+    if (!teams.length) return;
+    const given = new Set();
+    box.append(`Punti a (${points}):`);
+    teams.forEach((t, i) => {
+      const b = el("button", { class: "btn quiet", type: "button", onclick() {
+        const on = !given.has(i);
+        if (on) given.add(i); else given.delete(i);
+        t.score += on ? points : -points;
+        b.classList.toggle("on", on);
+        b.classList.toggle("quiet", !on);
+        changed();
+      } }, t.name);
+      box.append(b);
+    });
+  }
+
   function themeButton(btn) {
     const label = () => { btn.textContent = theme() === "blu" ? "Passa al tema taverna" : "Passa al tema blu classico"; };
     btn.addEventListener("click", () => { theme(theme() === "blu" ? "taverna" : "blu"); label(); });
     label();
   }
 
-  window.Xmas = { el, store, openQuestion };
+  window.Xmas = { el, store, openQuestion, award };
   document.addEventListener("DOMContentLoaded", () => {
     snow(); garland(); trees();
+    const bar = document.querySelector(".scores");
+    if (bar) teamsBar(bar, !!document.querySelector(".hub"));
     const btn = document.getElementById("theme");
     if (btn) themeButton(btn);
   });

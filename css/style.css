@@ -231,6 +231,8 @@ button { cursor: pointer; }
   font-family: var(--num); color: var(--gold); min-width: 3.2em; text-align: right;
   font-size: clamp(1.3rem, 2.1vw, 2.4rem);
 }
+.team-name { min-width: 5em; font-size: clamp(.9rem, 1.2vw, 1.3rem); }
+.scores > a { color: var(--gold); }
 .team button {
   width: 1.9em; height: 1.9em; border-radius: 50%; border: 0; line-height: 1;
   background: var(--tile-hi); font-size: clamp(1rem, 1.3vw, 1.4rem);
@@ -282,7 +284,16 @@ button { cursor: pointer; }
 .btn.on { background: var(--pine); color: var(--snow); }
 .btn.no { background: var(--berry); color: var(--snow); }
 .clue-close { position: absolute; top: 40px; right: calc(2.5vw + 110px); z-index: 1; }
-.hub .ghost { align-self: flex-start; }
+.hub-foot { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.hub-foot h2 { margin: 0; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.3rem, 2vw, 2.2rem); letter-spacing: .03em; }
+.hub-foot .scores { padding: 0; justify-content: flex-start; flex: 1; gap: .6rem; }
+.hub-foot .team { padding: .2rem .4rem .2rem .9rem; gap: .35rem; }
+.hub-foot .team input { width: 6.5em; font-size: clamp(.85rem, min(1.1vw, 2vh), 1.25rem); }
+.hub-foot .team output { min-width: 2.4em; font-size: clamp(1.1rem, 1.6vw, 1.9rem); }
+.hub-foot .team button { width: 1.6em; height: 1.6em; }
+.hub-sub { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 10px; }
+.hub-sub .ghost { flex: none; }
+body:has(.hub) { overflow-y: auto; }
 
 /* ---------- mazzo singolo ---------- */
 .solo { position: relative; z-index: 1; flex: 1; min-height: 0; margin: 0 2vw 2vh; grid-template-columns: repeat(6, 1fr); }
@@ -294,21 +305,22 @@ button { cursor: pointer; }
 .clue-q.reverse + .answer { font-family: var(--clue); color: var(--snow); max-width: 26ch; font-size: clamp(1.5rem, 3.4vw, 3.8rem); line-height: 1.2; text-wrap: balance; }
 
 /* ---------- hub ---------- */
-.hub { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 84px 15vw 2vh; gap: 2.6vh; }
+.hub { position: relative; z-index: 1; flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; padding: 80px 15vw 2vh; gap: 2.2vh; }
 .hub h1 {
   font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.08;
   font-size: clamp(2.6rem, min(6.6vw, 11vh), 8rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
 }
 .hub p { margin: 0; font-size: clamp(1.1rem, 1.8vw, 2rem); max-width: 40ch; }
-.games a:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.games { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gapw); padding: var(--gapw); background: var(--line); border: var(--frame); border-radius: 4px; }
+.games { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--gapw); padding: var(--gapw); background: var(--line); border: var(--frame); border-radius: 4px; }
 .games a {
-  display: block; padding: 2vh 2.2vw; text-decoration: none; color: var(--snow);
+  display: block; padding: 1.5vh 2.2vw; text-decoration: none; color: var(--snow);
   background: linear-gradient(160deg, var(--tile-hi), var(--tile) 55%);
 }
 .games a:hover { filter: brightness(1.2); }
-.games strong { display: block; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.6rem, min(3.4vw, 6vh), 3.8rem); text-shadow: 4px 4px 0 var(--gap); }
-.games span { font-size: clamp(1rem, 1.4vw, 1.5rem); }
+.games a { grid-column: span 2; }
+.games a:nth-child(n + 4) { grid-column: span 3; }
+.games strong { display: block; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(1.3rem, min(2.7vw, 5vh), 3.4rem); line-height: 1.15; text-shadow: 4px 4px 0 var(--gap); }
+.games span { font-size: clamp(.9rem, min(1.25vw, 2.3vh), 1.45rem); }
 
 /* ---------- lui vs lei ---------- */
 .duel { position: relative; z-index: 1; flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2vw; padding: 0 2vw 2vh; }
@@ -338,6 +350,7 @@ button { cursor: pointer; }
   .btree.big { display: none; }
   .board { min-height: 70vh; margin: 0 4px; gap: 3px; padding: 3px; }
   .duel, .games, .opts { grid-template-columns: 1fr; }
+  .games a, .games a:nth-child(n + 4) { grid-column: auto; }
   .solo { grid-template-columns: repeat(3, 1fr); }
   .deck { min-height: 60vh; }
 }

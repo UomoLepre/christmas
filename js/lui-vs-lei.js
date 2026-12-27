@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const { el, store, openQuestion } = window.Xmas;
+  const { el, store, openQuestion, award } = window.Xmas;
   const game = window.LUI_VS_LEI;
   const st = store("natale-lui-vs-lei-v1", { played: {} });
   const played = st.data.played;
@@ -41,6 +41,8 @@
       label: `Rispondono ${sides[key].who} · ${q.topic || ""}`,
       q,
       afterReveal(box, close) {
+        award(box, 100);
+        box.append(el("br"));
         const mark = (res) => () => { played[id] = res; st.save(); close(); };
         box.append(
           el("button", { class: "btn on", type: "button", onclick: mark("ok") }, "L'hanno saputa: +1"),

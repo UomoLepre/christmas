@@ -1,7 +1,7 @@
 // Gioco a mazzo singolo: carte numerate, un indizio e una soluzione da rivelare.
 (function () {
   "use strict";
-  const { el, store, openQuestion } = window.Xmas;
+  const { el, store, openQuestion, award } = window.Xmas;
   const game = window.DECK; // { key, cards, revealLabel, qClass, label }
   const st = store(`natale-${game.key}-v1`, { used: {} });
   const used = st.data.used;
@@ -14,6 +14,7 @@
         openQuestion({
           label: (game.label ? game.label + " · " : "") + (q.topic || ""),
           q, revealLabel: game.revealLabel, qClass: game.qClass,
+          afterReveal(box) { award(box, game.points || 100); },
           onClose(revealed) {
             if (revealed) { used[i] = true; st.save(); card.classList.add("used"); }
             card.focus();
