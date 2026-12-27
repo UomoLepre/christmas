@@ -32,7 +32,7 @@ Stato: **v5**. Le voci con ❓ aspettano una risposta; quelle con ⏳ sono scelt
 - **Risposta aperta:** quando la risposta è breve (un numero, un nome, una parola). Se esistono due risposte "giuste", sono scritte tutte e due (es. "8, 9 con Rudolph").
 - **Fatti verificati.** Niente leggende spacciate per verità.
 - **Fun fact:** una riga dopo la risposta, che aggiunge una curiosità o spiega la trappola. ✅
-- **Più risposte valide:** se la risposta dipende da come la si conta, valgono tutte e due. ⏳ (es. renne: 8 o 9)
+- **Una sola risposta giusta:** anche quando si potrebbe contare in due modi, si sceglie una risposta (es. renne: 9, Rudolph compreso). ✅
 - **Mix per categoria:** ⏳ circa 3 domande a scelta multipla e 2 aperte.
 
 ## Difficoltà nel Jeopardy
@@ -71,7 +71,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
    - Opzioni: Zampetto · Coda · **Freccia** · Cannella (trappola a tema cibo).
    - Risposta: Freccia (in inglese Dasher).
 2. **Natale, risposta aperta:** "Quante sono le renne di Babbo Natale?"
-   - Risposta: 8, come nella poesia di Clement C. Moore del 1823; 9 contando Rudolph, arrivato nel 1939. Valgono tutte e due.
+   - Risposta: 8, come nella poesia di Clement C. Moore del 1823; 9 contando Rudolph, arrivato nel 1939. **Risposta giusta: 9** (decisione dell'utente).
 3. **Giochi, tutta la colonna** (scritta dall'utente):
    - 100, scelta multipla: Di che colore è la palla numero 15 nel biliardo? → Marrone (trappola: Nera, che è la 8)
    - 200, aperta: In quale gioco si usa "Come quando fuori piove" per l'ordine dei semi? → Poker all'italiana
@@ -84,7 +84,7 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Storia · Cartoni
 | | Storia | Cartoni & Serie TV | Natale | Giochi | A tavola |
 |---|---|---|---|---|---|
 | 100 | Primo imperatore romano (Augusto) | Cane dei Simpson | Quale renna? (Freccia) | Colore della palla 15 (Marrone) | Formaggio della carbonara (Pecorino; trappola Parmigiano) |
-| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (8 o 9) | "Come quando fuori piove" (Poker) | Da chi prende il nome la Margherita |
+| 200 | Durata Guerra dei Cent'anni (116) | Scimmietta di Ross (Marcel) | Quante renne (9) | "Come quando fuori piove" (Poker) | Da chi prende il nome la Margherita |
 | 300 | Caduta Impero d'Occidente (476) | Soprannome di Walter White | Vacanza in "Mamma, ho perso l'aereo" (Parigi) | Indovinello: Allegro Chirurgo | Bucatini vs spaghetti (il buco) |
 | 400 | Re d'Italia nel 1946 (Umberto II) | Città che non c'è nella Casa di Carta | Santo di Babbo Natale (San Nicola) | Via più cara del Monopoly (opzioni su richiesta) | Colore delle olive nere acerbe (opzioni su richiesta) |
 | 500 | Primo voto alle donne (Nuova Zelanda) | Secondo nome di Homer (Jay) | Lingua di "Astro del ciel" (Tedesco) | Re di cuori "suicida" | Quale frutto è una bacca (Banana; trappola Fragola) |

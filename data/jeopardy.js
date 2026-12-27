@@ -147,8 +147,8 @@ window.JEOPARDY = {
           "value": 200,
           "type": "open",
           "question": "Quante sono le renne di Babbo Natale?",
-          "answer": "8, oppure 9 contando Rudolph: valgono tutte e due",
-          "funFact": "Le 8 vengono dalla poesia di Clement C. Moore del 1823. Rudolph, quello col naso rosso, arrivò nel 1939."
+          "answer": "9",
+          "funFact": "Le prime 8 vengono dalla poesia di Clement C. Moore del 1823. La nona è Rudolph, quella col naso rosso, arrivata nel 1939."
         },
         {
           "value": 300,
