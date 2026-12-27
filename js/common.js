@@ -29,17 +29,88 @@
   }
 
   // ---------- decorazioni ----------
-  function lights() {
-    const colors = ["#ff3b4e", "#ffcc4d", "#37d68c", "#ffe6a8"];
-    const row = el("div", { class: "lights", "aria-hidden": "true" });
-    const n = Math.max(12, Math.round(window.innerWidth / 70));
-    for (let i = 0; i < n; i++) {
-      const b = el("i");
-      b.style.setProperty("--c", colors[i % colors.length]);
-      b.style.setProperty("--d", `${(i % 4) * -0.6}s`);
-      row.append(b);
+  const NS = "http://www.w3.org/2000/svg";
+  function svg(tag, attrs) {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) n.setAttribute(k, v);
+    return n;
+  }
+  // numeri casuali ma ripetibili: la ghirlanda non cambia a ogni ridimensionamento
+  function rng(seed) {
+    return function () {
+      seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const BULBS = ["#ff3b4e", "#ffcc4d", "#37d68c", "#5ab8ff", "#ffe6a8"];
+  const BAUBLES = ["#d4142f", "#e6a817", "#0f7b4b", "#c9d3de", "#2563c9", "#b0123f"];
+  const BOW = '<svg viewBox="0 0 44 40" width="44" height="40">' +
+    '<path d="M20 17 L11 38 L16 35 L19 39 L23 18Z M24 17 L33 38 L28 35 L25 39 L21 18Z" fill="#a80d26" stroke="#5e0716" stroke-width="1.2"/>' +
+    '<path d="M22 15 C12 1 1 4 3 12 C5 21 15 19 22 15Z M22 15 C32 1 43 4 41 12 C39 21 29 19 22 15Z" fill="#d4142f" stroke="#5e0716" stroke-width="1.4"/>' +
+    '<path d="M8 9 C11 7 15 9 18 13 M36 9 C33 7 29 9 26 13" stroke="#ff6f80" stroke-width="1.4" fill="none" stroke-linecap="round"/>' +
+    '<rect x="18" y="11" width="8" height="8" rx="3" fill="#e2203f" stroke="#5e0716" stroke-width="1.2"/></svg>';
+
+  // ghirlanda di abete a festoni lungo il bordo alto, con lucine e fiocchi
+  function garland() {
+    const wrap = el("div", { class: "garland", "aria-hidden": "true" });
+    document.body.prepend(wrap);
+    const hub = !!document.querySelector(".hub");
+    function build() {
+      wrap.textContent = "";
+      const W = window.innerWidth, top = 8, sag = 38;
+      const n = Math.max(3, Math.round(W / 320)), sw = W / n;
+      const yAt = (x) => { const t = (((x % sw) + sw) % sw) / sw; return top + sag * 4 * t * (1 - t); };
+      const rnd = rng(11);
+      const greens = ["#08381d", "#0d5129", "#156c37", "#1f8a49", "#2ea35b"];
+      const d = greens.map(() => "");
+      for (let x = -10; x <= W + 10; x += 2) {
+        const y = yAt(x);
+        for (let k = 0; k < 5; k++) {
+          const a = rnd() * Math.PI * 2, len = 8 + rnd() * 12;
+          const c = Math.min(greens.length - 1, Math.floor(rnd() * greens.length * (k ? 1 : .5)));
+          const ox = (rnd() - .5) * 12, oy = (rnd() - .5) * 12;
+          d[c] += `M${(x + ox).toFixed(1)} ${(y + oy).toFixed(1)}l${(Math.cos(a) * len).toFixed(1)} ${(Math.sin(a) * len).toFixed(1)}`;
+        }
+      }
+      const H = top + sag + 28;
+      const s = svg("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}` });
+      greens.forEach((g, i) => s.append(svg("path", { d: d[i], stroke: g, "stroke-width": i < 2 ? 3 : 2.2, "stroke-linecap": "round", fill: "none" })));
+      wrap.append(s);
+
+      let i = 0;
+      for (let j = 0; j < n; j++) {
+        for (let k = 1; k <= 6; k++) {
+          const x = j * sw + (sw * k) / 7;
+          const b = el("i", { class: "bulb" });
+          b.style.left = x + "px";
+          b.style.top = yAt(x) + 9 + "px";
+          b.style.setProperty("--c", BULBS[i % BULBS.length]);
+          b.style.setProperty("--d", `${(i % 5) * -0.55}s`);
+          b.style.setProperty("--r", `${(rnd() - .5) * 30}deg`);
+          wrap.append(b);
+          i++;
+        }
+      }
+      for (let j = 0; j <= n; j++) {
+        if (hub && j === n - 1) {
+          const o = el("span", { class: "orn" });
+          o.style.left = j * sw + "px";
+          o.style.setProperty("--len", "120px");
+          o.style.setProperty("--c", BAUBLES[j % BAUBLES.length]);
+          o.style.setProperty("--d", `${-rnd() * 4}s`);
+          wrap.append(o);
+        }
+        const bow = el("span", { class: "bow" });
+        bow.innerHTML = BOW;
+        bow.style.left = j * sw + "px";
+        wrap.append(bow);
+      }
     }
-    document.body.prepend(row);
+    build();
+    let timer;
+    window.addEventListener("resize", () => { clearTimeout(timer); timer = setTimeout(build, 150); });
   }
 
   function snow() {
@@ -150,7 +221,7 @@
 
   window.Xmas = { el, store, openQuestion };
   document.addEventListener("DOMContentLoaded", () => {
-    snow(); lights();
+    snow(); garland();
     const btn = document.getElementById("theme");
     if (btn) themeButton(btn);
   });

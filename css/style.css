@@ -6,7 +6,6 @@
     radial-gradient(45% 45% at 0% 100%, rgba(28, 100, 12, .3), transparent 70%),
     radial-gradient(120% 90% at 50% 0%, #5a2c14 0%, #2a1309 45%, #120704 100%);
   --clue-ink: #f7c03a;
-  --garland: 9px;
   --gap: #0a0503;
   --line: #f0a81c;
   --gapw: 3px;
@@ -30,7 +29,6 @@
 :root[data-theme="blu"] {
   --bg: radial-gradient(120% 90% at 50% 0%, #0c1a6e 0%, #050a33 60%);
   --clue-ink: #f4f7ff;
-  --garland: 3px;
   --cat-font: var(--display);
   --cat-case: uppercase;
   --gap: #01031a;
@@ -65,24 +63,51 @@ button { cursor: pointer; }
 
 #snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
 
-/* ---------- luci ---------- */
-.lights {
-  position: fixed; top: 0; left: 0; right: 0; height: 26px; z-index: 3;
-  display: flex; justify-content: space-around; pointer-events: none;
-  border-top: var(--garland) solid #14663a; box-shadow: inset 0 2px 0 #0a3d27;
+/* ---------- ghirlanda ---------- */
+.garland {
+  position: fixed; top: 0; left: 0; right: 0; height: 80px; z-index: 3; pointer-events: none;
 }
-.lights i {
-  width: 12px; height: 17px; margin-top: 3px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
-  background: var(--c); box-shadow: 0 0 12px 3px var(--c);
-  animation: twinkle 2.4s ease-in-out infinite; animation-delay: var(--d);
+.garland svg { position: absolute; top: 0; left: 0; filter: drop-shadow(0 5px 4px rgba(0, 0, 0, .55)); }
+.garland .bulb {
+  position: absolute; width: 13px; height: 19px; margin-left: -6.5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .8), transparent 35%), var(--c);
+  box-shadow: 0 0 12px 3px var(--c);
+  transform: rotate(var(--r)); transform-origin: 50% 0;
+  animation: twinkle 2.6s ease-in-out infinite; animation-delay: var(--d);
 }
-@keyframes twinkle { 50% { opacity: .35; box-shadow: 0 0 3px 0 var(--c); } }
+.garland .bulb::before {
+  content: ""; position: absolute; top: -4px; left: 2.5px; width: 6px; height: 5px;
+  border-radius: 1px; background: linear-gradient(90deg, #6d6d6d, #c9c9c9, #6d6d6d);
+}
+@keyframes twinkle { 50% { opacity: .4; box-shadow: 0 0 3px 0 var(--c); } }
+.garland .bow { position: absolute; top: -3px; transform: translateX(-50%); filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .5)); }
+.garland .bow svg { position: static; filter: none; display: block; }
+
+/* pallina di Natale appesa a un filo */
+.orn {
+  position: absolute; top: 18px; width: 2px; height: var(--len); margin-left: -1px;
+  background: linear-gradient(#f0d27a, #b8892c);
+  transform-origin: 50% 0; animation: sway 4s ease-in-out infinite; animation-delay: var(--d);
+}
+.orn::before {
+  content: ""; position: absolute; top: 100%; left: -5px; width: 12px; height: 8px;
+  border-radius: 2px 2px 1px 1px; background: linear-gradient(90deg, #8a6a1f, #f4d77e, #8a6a1f);
+}
+.orn::after {
+  content: ""; position: absolute; top: calc(100% + 6px); left: -25px; width: 52px; height: 52px; border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 30%, rgba(255, 255, 255, .85) 0, rgba(255, 255, 255, 0) 24%),
+    radial-gradient(circle at 50% 55%, var(--c) 40%, color-mix(in srgb, var(--c), #000 55%) 100%);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, .5);
+}
+@keyframes sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
 
 /* ---------- testata ---------- */
 .top {
   position: relative; z-index: 1;
   display: flex; align-items: center; gap: 1.5rem;
-  padding: 38px 2vw 10px;
+  padding: 84px 2vw 10px;
 }
 .top h1 {
   font-family: var(--display); font-weight: 400; margin: 0; flex: 1;
@@ -209,7 +234,7 @@ button { cursor: pointer; }
 .clue-q.reverse + .answer { font-family: var(--clue); color: var(--snow); max-width: 26ch; font-size: clamp(1.5rem, 3.4vw, 3.8rem); line-height: 1.2; text-wrap: balance; }
 
 /* ---------- hub ---------- */
-.hub { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 30px 8vw 0; gap: 3.5vh; }
+.hub { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 90px 8vw 0; gap: 3.5vh; }
 .hub h1 {
   font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.08;
   font-size: clamp(2.6rem, min(7.5vw, 13vh), 9rem); color: var(--gold); text-shadow: 6px 6px 0 var(--gap);
@@ -256,5 +281,5 @@ button { cursor: pointer; }
   .deck { min-height: 60vh; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .lights i, .clue { animation: none; }
+  .garland .bulb, .orn, .clue { animation: none; }
 }
