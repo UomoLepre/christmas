@@ -1,14 +1,14 @@
 // Secondo mazzo di anagrammi: stesse regole del primo (data/anagrammi.js), parole nuove.
 window.DECK = {
-  "key": "anagrammi-2-v1",
+  "key": "anagrammi-2-v2",
   "revealLabel": "Mostra la parola",
   "qClass": "anagram",
   "letterHint": true,
   "cards": [
     {
-      "topic": "Regali",
-      "question": "NSNOOITCR",
-      "answer": "Scontrino"
+      "topic": "Film",
+      "question": "NEETCEOPNNTIA",
+      "answer": "Cinepanettone"
     },
     {
       "topic": "Pranzo",
@@ -17,13 +17,13 @@ window.DECK = {
     },
     {
       "topic": "Capodanno",
-      "question": "NISETLEL",
-      "answer": "Stelline"
+      "question": "ESLETL   ITANIFL",
+      "answer": "Stelle filanti"
     },
     {
       "topic": "A tavola",
-      "question": "ATLOAVGI   SRAOS",
-      "answer": "Tovaglia rossa"
+      "question": "RSTTAPCAE",
+      "answer": "Scarpetta"
     },
     {
       "topic": "Carte",
@@ -61,14 +61,14 @@ window.DECK = {
       "answer": "Cinquina"
     },
     {
-      "topic": "Divano",
-      "question": "EONTOCLMDEA",
-      "answer": "Telecomando"
+      "topic": "Dopo pranzo",
+      "question": "BCICBOOA",
+      "answer": "Abbiocco"
     },
     {
-      "topic": "Shopping",
-      "question": "IAFL   LAEL   SSECA",
-      "answer": "Fila alle casse"
+      "topic": "Regali",
+      "question": "ALINCIZ",
+      "answer": "Calzini"
     },
     {
       "topic": "Centro commerciale",
@@ -76,9 +76,9 @@ window.DECK = {
       "answer": "Parcheggio"
     },
     {
-      "topic": "Telefono",
-      "question": "RPOGUP   ID   LMIAIAFG",
-      "answer": "Gruppo di famiglia"
+      "topic": "Capodanno",
+      "question": "EONVLEGI",
+      "answer": "Veglione"
     },
     {
       "topic": "Pranzo",
@@ -86,9 +86,9 @@ window.DECK = {
       "answer": "Antipasto"
     },
     {
-      "topic": "Fine pasto",
-      "question": "ARDITET",
-      "answer": "Datteri"
+      "topic": "Dolci",
+      "question": "BNOEAZIA",
+      "answer": "Zabaione"
     },
     {
       "topic": "Regali",
@@ -96,9 +96,9 @@ window.DECK = {
       "answer": "Pensierino"
     },
     {
-      "topic": "Divano",
-      "question": "AMTRAAON   ID   MLFI",
-      "answer": "Maratona di film"
+      "topic": "Montagna",
+      "question": "TIOINSTL",
+      "answer": "Slittino"
     },
     {
       "topic": "Anno nuovo",
@@ -116,14 +116,14 @@ window.DECK = {
       "answer": "Suocera"
     },
     {
-      "topic": "A tavola",
-      "question": "NOTSPOSAGE",
-      "answer": "Segnaposto"
+      "topic": "Pranzo",
+      "question": "NAATSIAL   ASRUS",
+      "answer": "Insalata russa"
     },
     {
-      "topic": "Gennaio",
-      "question": "ELSAVGI",
-      "answer": "Sveglia"
+      "topic": "Capodanno",
+      "question": "APRIDET",
+      "answer": "Petardi"
     }
   ]
 };
