@@ -65,6 +65,23 @@
       el("td", null, el("strong", null, q.answer), extras(q))))));
   }
 
+  // La catena: le parole in ordine e il legame tra una e l'altra
+  const cat = window.CATENA;
+  if (cat) {
+    section("catena", "La catena", table(["#", "Tema", "Catena", "Legami"], cat.chains.map((c, i) => el("tr", null,
+      el("td", { class: "sol-num" }, String(i + 1)), el("td", null, c.topic || ""),
+      el("td", null, el("strong", null, c.words.join(" → "))),
+      el("td", null, (c.links || []).join(" · "))))));
+  }
+
+  // La frase nascosta
+  const fr = window.FRASE;
+  if (fr) {
+    section("frase", "La frase nascosta", table(["#", "Indizio", "Frase"], fr.cards.map((q, i) => el("tr", null,
+      el("td", { class: "sol-num" }, String(i + 1)), el("td", null, q.topic || ""),
+      el("td", null, el("strong", null, q.answer))))));
+  }
+
   document.getElementById("logout").addEventListener("click", () => {
     try { sessionStorage.removeItem("natale-host"); } catch (e) { /* ignora */ }
     location.href = "index.html";

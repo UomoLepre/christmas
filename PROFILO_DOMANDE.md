@@ -130,6 +130,20 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 - Mazzo attuale (24): Stella cometa · Capodanno · Epifania · Tombola · Lenticchie · Pinocchio · Risiko · Tortellini · Pinguino · Pantofole · Tredicesima · Pranzo di Natale · Pisolino · Brindisi · Petardi · Cartolina · Ferie · Shopping · Addobbi · Discorso del Presidente · Saldi · Cotillon · Tavolata · Mezzanotte.
 - **Scartate:** Torrone, Struffoli, Panforte, Cotechino, Spumante, Mangiatoia, Betlemme, Muschio, Agrifoglio, Vischio, Puntale, Candela, Fiocco di neve, Pettirosso, Settimana bianca, Santo Stefano, Cenone, Zampogna, Buone feste, Cenerentola, Ratatouille, Stranger Things, Squid Game, Scooby Doo, Scarabeo, Cluedo, Parmigiano, Lasagne, Snowboard, Ciaspole, Orso polare, Sciarpa, Piumone, Cappuccetto Rosso, Spiderman, Fisarmonica, Pallavolo, Pompiere, Mongolfiera, Arcobaleno, Melograno, Girasole, Groenlandia, Astronauta, Flamenco, Ombrello, Popcorn, Indigestione, Parenti, Avanzi, Mercante in fiera, Carta regalo, Frutta secca, Capitone, Nevicata, Videochiamata, Lotteria Italia, Regalo riciclato, Buoni propositi, Bilancia.
 
+## La catena
+
+- Sette parole, dall'alto al basso; la prima e l'ultima sono scoperte. Ogni parola si lega alla precedente e alla successiva con un modo di dire o un nome composto che tutti conoscono (albero di Natale → albero maestro → maestro di scuola).
+- Catene scritte per il sito, non prese da programmi TV. Si parte da una parola delle feste, poi la catena può andare dove vuole.
+- Nel file `data/catena.js`: `"words"` (in ordine) e `"links"` (il legame tra una parola e la successiva, si vede nell'area host).
+- Temi attuali (10): Babbo Natale · In giardino · Sotto l'albero · Dolci · Polo Nord · Al calduccio · 6 gennaio · Dopo cena · Capodanno · Presepe. ⏳ da approvare.
+
+## La frase nascosta
+
+- Una frase delle feste, con un indizio (Proverbio, A tavola, Capodanno…). Scene che tutti hanno vissuto, come negli anagrammi.
+- Solo lettere dell'alfabeto italiano (niente J K W X Y); la punteggiatura si vede subito.
+- Lettere a disposizione: 3 consonanti e 1 vocale di partenza (`"consonants"`, `"vowels"` in `data/frase.js`), modificabili durante il gioco.
+- Frasi scritte per il sito, non prese da programmi TV. ⏳ da approvare.
+
 ## Da non fare
 
 - Le domande della prima versione: troppo scontate o troppo di nicchia (skincare, borse di lusso, ecc.).

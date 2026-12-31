@@ -6,6 +6,8 @@ Giochi a quiz per una serata di Natale tra amici: si collega il PC alla TV, uno 
 - **Lui vs Lei** (`lui-vs-lei.html`): i ragazzi rispondono alle domande da ragazze, le ragazze a quelle da ragazzi. 16 carte per parte.
 - **Indovina la domanda** (`indovina-la-domanda.html`): sullo schermo appare la risposta, bisogna trovare la domanda. 24 carte, Natale e cultura pop.
 - **Natale in emoji** (`natale-in-emoji.html`): film, canzoni e tradizioni natalizie da indovinare dalle emoji. 24 carte.
+- **La catena** (`la-catena.html`): sette parole legate una all'altra, la prima e l'ultima già scoperte. Si sceglie se partire dall'alto o dal basso (o si clicca la parola che si vuole), poi si scopre una lettera alla volta o la parola intera. 10 catene in `data/catena.js`.
+- **La frase nascosta** (`la-frase-nascosta.html`): una frase coperta e un indizio. La squadra chiama un numero di consonanti e di vocali (regolabile con − e +), poi prova a leggerla. 10 frasi in `data/frase.js`.
 - **Anagrammi di Natale** (`anagrammi.html`): parole natalizie con le lettere mescolate e una sola lettera di aiuto. 24 carte.
 
 ## Come si gioca

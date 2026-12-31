@@ -294,6 +294,30 @@
     revealBtn.focus();
   }
 
+  // ---------- schermata di gioco libera (catena, frase nascosta) ----------
+  // opts: { onClose(), onKey(event) }. Restituisce { box, close }: il gioco ci mette dentro quello che serve.
+  function openStage(label, opts) {
+    let open = true;
+    const box = el("section", { class: "clue stage", role: "dialog", "aria-modal": "true", "aria-label": label },
+      el("button", { class: "ghost clue-close", type: "button", onclick: close }, "Chiudi"),
+      el("p", { class: "clue-label" }, label));
+    function close() {
+      if (!open) return;
+      open = false;
+      document.removeEventListener("keydown", keys);
+      box.remove();
+      if (opts.onClose) opts.onClose();
+    }
+    function keys(e) {
+      if (e.key === "Escape") { close(); return; }
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (opts.onKey) opts.onKey(e);
+    }
+    document.addEventListener("keydown", keys);
+    document.body.append(box);
+    return { box, close };
+  }
+
   // ---------- squadre: una sola classifica per tutta la serata ----------
   // Si creano dalla home; in ogni gioco si vedono in basso e prendono punti.
   const TEAMS_KEY = "natale-squadre-v1";
@@ -387,7 +411,7 @@
     label();
   }
 
-  window.Xmas = { el, store, openQuestion, award };
+  window.Xmas = { el, store, openQuestion, openStage, award };
   document.addEventListener("DOMContentLoaded", () => {
     snow(); garland(); trees();
     const bar = document.querySelector(".scores");
