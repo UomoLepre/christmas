@@ -161,11 +161,13 @@ Stesse cinque categorie, domande nuove. **Approvato dall'utente casella per case
 
 ## La frase nascosta
 
-- Una frase delle feste, con un indizio (Proverbio, A tavola, Capodanno…). Scene che tutti hanno vissuto, come negli anagrammi.
-- Solo lettere dell'alfabeto italiano (niente J K W X Y); la punteggiatura si vede subito.
+- Una frase coperta con una categoria come indizio. Solo lettere dell'alfabeto italiano (niente J K W X Y); la punteggiatura si vede subito.
 - Lettere a disposizione: 3 consonanti e 1 vocale di partenza (`"consonants"`, `"vowels"` in `data/frase.js`), modificabili durante il gioco.
-- Frasi scritte per il sito, non prese da programmi TV. ⏳ da approvare.
-- La 2 l'ha scritta l'utente (31/12/2026): "Vinsero battaglie grazie alla loro foga"; indizio "Storia" scelto da Claude, da confermare. Sostituisce "Il panettone con i canditi o senza?".
+- **Frasi 2-10 scelte dall'utente il 31/12/2026** (categorie comprese): proverbi, modi di dire, scioglilingua, frasi famose. Non a tema Natale: l'utente preferisce frasi che tutti conoscono.
+- La categoria non deve mai contenere la parola "Trabocchetto" (richiesta dell'utente): la 5 è diventata "Proverbi", la 9 "Scioglilingua".
+- Mazzo attuale: Natale con i tuoi, Pasqua con chi vuoi · Vinsero battaglie grazie alla loro foga · Spaghetti aglio, olio e peperoncino · Tutte le strade portano a Roma · Il lupo perde il pelo ma non il vizio · L'erba del vicino è sempre più verde · Prendere due piccioni con una fava · Veni, vidi, vici · Sopra la panca la capra campa · A caval donato non si guarda in bocca.
+- La 1 è di Claude (⏳ da approvare); indizio "Storia" della 2 scelto da Claude, da confermare.
+- Scartate (di Claude, tutte a tema feste): panettone con i canditi, maglione con le renne, Epifania, latte e biscotti, bacio sotto il vischio, tombola con i fagioli, pisolino sul divano, battaglia a palle di neve, palestra da gennaio.
 
 ## Da non fare
 
