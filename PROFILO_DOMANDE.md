@@ -165,6 +165,7 @@ Stesse cinque categorie, domande nuove. **Approvato dall'utente casella per case
 - Solo lettere dell'alfabeto italiano (niente J K W X Y); la punteggiatura si vede subito.
 - Lettere a disposizione: 3 consonanti e 1 vocale di partenza (`"consonants"`, `"vowels"` in `data/frase.js`), modificabili durante il gioco.
 - Frasi scritte per il sito, non prese da programmi TV. ⏳ da approvare.
+- La 2 l'ha scritta l'utente (31/12/2026): "Vinsero battaglie grazie alla loro foga"; indizio "Storia" scelto da Claude, da confermare. Sostituisce "Il panettone con i canditi o senza?".
 
 ## Da non fare
 

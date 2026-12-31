@@ -3,13 +3,13 @@
 // "consonants" e "vowels": quante lettere può chiamare la squadra (si cambia anche durante il gioco).
 // Frasi scritte per questo sito.
 window.FRASE = {
-  "key": "frase-v1",
+  "key": "frase-v2",
   "points": 100,
   "consonants": 3,
   "vowels": 1,
   "cards": [
     { "topic": "Proverbio", "answer": "Natale con i tuoi, Pasqua con chi vuoi" },
-    { "topic": "A tavola", "answer": "Il panettone con i canditi o senza?" },
+    { "topic": "Storia", "answer": "Vinsero battaglie grazie alla loro foga" },
     { "topic": "Sotto l'albero", "answer": "Un maglione con le renne dalla zia" },
     { "topic": "Proverbio", "answer": "L'Epifania tutte le feste porta via" },
     { "topic": "La vigilia", "answer": "Latte e biscotti per Babbo Natale" },
