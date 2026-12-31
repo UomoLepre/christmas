@@ -2,7 +2,7 @@
 // "words" va dall'alto al basso; la prima e l'ultima sono già scoperte. "links" spiega ogni legame, per l'host.
 // Catene scritte per questo sito.
 window.CATENA = {
-  "key": "catena-v1",
+  "key": "catena-v2",
   "points": 100,
   "chains": [
     {
@@ -22,8 +22,8 @@ window.CATENA = {
     },
     {
       "topic": "Dolci",
-      "words": ["Pan", "Oro", "Bocca", "Lupo", "Mare", "Frutti", "Bosco"],
-      "links": ["pandoro", "il mattino ha l'oro in bocca", "in bocca al lupo", "lupo di mare", "frutti di mare", "frutti di bosco"]
+      "words": ["Zucchero", "Velo", "Sposa", "Abito", "Sera", "Buona", "Fortuna"],
+      "links": ["zucchero a velo", "velo da sposa", "abito da sposa", "abito da sera", "buonasera", "buona fortuna"]
     },
     {
       "topic": "Polo Nord",
@@ -51,9 +51,9 @@ window.CATENA = {
       "links": ["mezzanotte", "notte bianca", "settimana bianca", "fine settimana", "lieto fine", "lieto evento"]
     },
     {
-      "topic": "Presepe",
-      "words": ["Magi", "Re", "Leone", "Cuore", "Asso", "Manica", "Vento"],
-      "links": ["i Re Magi", "Il Re Leone", "cuor di leone", "asso di cuori", "asso nella manica", "manica a vento"]
+      "topic": "Al ristorante",
+      "words": ["Conto", "Corrente", "Elettrica", "Chitarra", "Corda", "Salto", "Mortale"],
+      "links": ["conto corrente", "corrente elettrica", "chitarra elettrica", "corda della chitarra", "salto della corda", "salto mortale"]
     }
   ]
 };

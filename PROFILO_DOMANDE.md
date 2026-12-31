@@ -155,7 +155,9 @@ Stesse cinque categorie, domande nuove. **Approvato dall'utente casella per case
 - Sette parole, dall'alto al basso; la prima e l'ultima sono scoperte. Ogni parola si lega alla precedente e alla successiva con un modo di dire o un nome composto che tutti conoscono (albero di Natale → albero maestro → maestro di scuola).
 - Catene scritte per il sito, non prese da programmi TV. Si parte da una parola delle feste, poi la catena può andare dove vuole.
 - Nel file `data/catena.js`: `"words"` (in ordine) e `"links"` (il legame tra una parola e la successiva, si vede nell'area host).
-- Temi attuali (10): Babbo Natale · In giardino · Sotto l'albero · Dolci · Polo Nord · Al calduccio · 6 gennaio · Dopo cena · Capodanno · Presepe. ⏳ da approvare.
+- Temi attuali (10): Babbo Natale · In giardino · Sotto l'albero · Dolci · Polo Nord · Al calduccio · 6 gennaio · Dopo cena · Capodanno · Al ristorante.
+- Scelte dall'utente il 31/12/2026: la 4 (Zucchero → Velo → Sposa → Abito → Sera → Buona → Fortuna) e la 10 (Conto → Corrente → Elettrica → Chitarra → Corda → Salto → Mortale). Le altre otto: ⏳ da approvare.
+- **Scartate** (non riproporre): Pan → Oro → Bocca → Lupo → Mare → Frutti → Bosco ("non mi piace proprio") · Magi → Re → Leone → Cuore → Asso → Manica → Vento.
 
 ## La frase nascosta
 
