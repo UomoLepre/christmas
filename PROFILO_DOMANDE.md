@@ -103,17 +103,23 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Disney, Pixar & D
 
 Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: Disney 100 (Kung Fu Panda) e 500 (Balto), renne, santo, Giochi, A tavola.
 
-## Jeopardy: tabellone 2 (sul sito, ⏳ da approvare)
+## Jeopardy: tabellone 2 (sul sito) ✅
 
-Stesse cinque categorie, domande nuove scritte da Claude. Il tabellone 1 resta com'è: si cambia dalla testata ("Tabellone 1" / "Tabellone 2") e ognuno ricorda le sue caselle. File: `data/jeopardy-2.js`.
+Stesse cinque categorie, domande nuove. **Approvato dall'utente casella per casella il 31/12/2026.** Il tabellone 1 resta com'è: si cambia dalla testata ("Tabellone 1" / "Tabellone 2") e ognuno ricorda le sue caselle. File: `data/jeopardy-2.js`.
 
 | | Disney, Pixar & DreamWorks | Cartoni & Serie TV | Natale | Giochi | A tavola |
 |---|---|---|---|---|---|
-| 100 | Shrek: gli orchi sono come… (Cipolle; trappola Torte) | Lumaca di SpongeBob (Gary) | Giorno dell'albero (8 dicembre) | Carte a testa a Uno (7) | Galateo: la frase da non dire (Buon appetito) |
-| 200 | Il topo di Ratatouille (Rémy; trappola Ratatouille) | Motto degli Stark (trappola Lannister) | Doni dei Magi + bonus nomi | Briscola: la carta dopo l'asso (il tre) | Uovo fresco nell'acqua (va a fondo) |
-| 300 | Emozioni di Inside Out (5) + bonus elenco | I tre Pokémon iniziali | Vero o falso: Coca-Cola e il rosso di Babbo Natale (Falso) | Indovinello sagace: Jenga | Vero o falso: arachidi legumi (Vero) |
-| 400 | Numero di Saetta McQueen (95) | Squid Game: forma che non c'è (Quadrato) | Scommessa in "Una poltrona per due" (1 dollaro) | Facce opposte del dado (7) | Pasta "piccoli vermi" (Vermicelli) |
-| 500 | Le tre regole del Genio | Razza di Scooby-Doo (Alano; opzioni su richiesta) | Smorfia: la paura (90; opzioni su richiesta) | Scopa: carta migliore per la primiera (il sette; opzioni su richiesta) | I sette ingredienti del pesto |
+| 100 | Il topo di Ratatouille (Rémy) | Lumaca di SpongeBob (Gary) | Presepe: quando si mette Gesù Bambino (notte del 24) | Scopa: i quattro punti | Pasta "piccoli vermi" (Vermicelli) |
+| 200 | Zoo di Madagascar (Central Park) | Perry l'ornitorinco (opzioni su richiesta) | Spiriti del Natale di Scrooge (3) | I due mazzi del Monopoly | Centilitri in una bottiglia di vino (75) |
+| 300 | Drago di Hiccup (Sdentato; trappola Furia Buia) | I tre Pokémon iniziali | Smorfia: la paura (90; opzioni su richiesta) | Indovinello sagace: Tabù | Vero o falso: espresso e caffeina (Falso) |
+| 400 | Numero di Saetta McQueen (95) | Furgone di Scooby-Doo (opzioni su richiesta) | Numeri su una cartella della tombola (15) | Facce opposte del dado (7) | Stagionatura minima del Parmigiano (12 mesi; opzioni su richiesta) |
+| 500 | Che animale è Shifu (panda rosso; opzioni su richiesta) | Simpson: chi ha cinque dita (Dio; opzioni su richiesta, tutte figure religiose) | Pandoro: stella a 8 punte | Freccette: massimo con una freccetta (60; opzioni su richiesta) | Uova: prima cifra del codice (allevamento) |
+
+**Cosa ha insegnato questo giro** (correzioni dell'utente alla prima stesura di Claude):
+- La scala era troppo facile: più domande proposte a 200 o 400 sono scese a 100 (Rémy, vermicelli, briscola). Meglio puntare più in alto.
+- "Troppo di nicchia" per il 500 di Cartoni & Serie TV: Los Pollos Hermanos, Fiat 500 di Lupin, lamette dei Peaky Blinders, Drake Ramoray, vero nome di Conan. Il 500 giusto è un dettaglio di una cosa che tutti hanno visto (le dita dei Simpson), non una serie che hanno visto in pochi.
+- Piacciono le domande su carte e giochi di casa (scopa, tombola, Monopoly, freccette) e i dettagli di oggetti che si hanno in mano a Natale (pandoro, cartella della tombola).
+- Scartate in questo giro (non riproporre): cipolle di Shrek · emozioni di Inside Out · regole del Genio · risate di Monsters & Co. · "Scoiattolo!" di Up · motto degli Stark · forme di Squid Game · razza di Scooby-Doo · waffle di Undici · divorzi di Ross · via dei Simpson · giorno dell'albero · doni dei Magi · Coca-Cola e Babbo Natale · cavallo di Jingle Bells · cane del Grinch · scommessa di "Una poltrona per due" · carte a Uno · tre di briscola · cavallo degli scacchi · Jenga · primiera · calcio balilla · "Buon appetito" · uovo nell'acqua · arachidi legumi · pecorino sull'amatriciana · ingredienti del pesto.
 
 ## Riserve (per sostituire al volo le domande scartate)
 

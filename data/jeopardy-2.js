@@ -9,19 +9,6 @@ window.JEOPARDY_2 = {
         {
           "value": 100,
           "type": "multiple",
-          "question": "In Shrek, a cosa Shrek paragona gli orchi?",
-          "options": [
-            "Carciofi",
-            "Torte",
-            "Cipolle",
-            "Lasagne"
-          ],
-          "answer": "Cipolle",
-          "funFact": "Perché hanno gli strati. Ciuchino avrebbe preferito le torte: hanno gli strati anche loro, e piacciono a tutti."
-        },
-        {
-          "value": 200,
-          "type": "multiple",
           "question": "In Ratatouille, come si chiama il topo che cucina?",
           "options": [
             "Ratatouille",
@@ -33,16 +20,24 @@ window.JEOPARDY_2 = {
           "funFact": "Ratatouille è il piatto che conquista il critico Anton Ego. Linguini è lo sguattero, Émile il fratello di Rémy."
         },
         {
-          "value": 300,
+          "value": 200,
           "type": "open",
-          "question": "In Inside Out, quante emozioni guidano la testa di Riley?",
-          "answer": "5",
-          "funFact": "Nel secondo film ne arrivano altre quattro: Ansia, Invidia, Imbarazzo ed Ennui (la noia).",
-          "bonus": {
-            "points": 100,
-            "question": "sapete dire quali sono?",
-            "answer": "Gioia, Tristezza, Rabbia, Paura e Disgusto"
-          }
+          "question": "In Madagascar, da quale zoo scappano i protagonisti?",
+          "answer": "Lo zoo di Central Park, a New York",
+          "funFact": "L'idea della fuga è dei pinguini, che vogliono arrivare in Antartide."
+        },
+        {
+          "value": 300,
+          "type": "multiple",
+          "question": "In Dragon Trainer, come si chiama il drago di Hiccup?",
+          "options": [
+            "Furia Buia",
+            "Sdentato",
+            "Tempestosa",
+            "Zannacurva"
+          ],
+          "answer": "Sdentato",
+          "funFact": "Furia Buia è la sua specie, non il nome. Tempestosa è il drago di Astrid, Zannacurva quello di Moccicoso."
         },
         {
           "value": 400,
@@ -60,9 +55,15 @@ window.JEOPARDY_2 = {
         {
           "value": 500,
           "type": "open",
-          "question": "In Aladdin, quali sono le tre cose che il Genio non può fare?",
-          "answer": "Uccidere, far innamorare qualcuno e resuscitare i morti",
-          "funFact": "C'è anche una quarta regola, detta di sfuggita: non si possono desiderare altri desideri."
+          "question": "In Kung Fu Panda, che animale è il maestro Shifu?",
+          "options": [
+            "Procione",
+            "Panda rosso",
+            "Volpe",
+            "Lemure"
+          ],
+          "answer": "Panda rosso",
+          "funFact": "Il panda rosso, nonostante il nome, non è parente stretto del panda gigante. Il maestro Oogway invece è una tartaruga."
         }
       ]
     },
@@ -85,16 +86,16 @@ window.JEOPARDY_2 = {
         },
         {
           "value": 200,
-          "type": "multiple",
-          "question": "Nel Trono di Spade, qual è il motto di casa Stark?",
+          "type": "open",
+          "question": "In Phineas e Ferb, che animale è Perry?",
           "options": [
-            "Un Lannister paga sempre i suoi debiti",
-            "Fuoco e sangue",
-            "L'inverno sta arrivando",
-            "Noi non seminiamo"
+            "Castoro",
+            "Ornitorinco",
+            "Lontra",
+            "Papera"
           ],
-          "answer": "L'inverno sta arrivando",
-          "funFact": "\"Un Lannister paga sempre i suoi debiti\" lo dicono tutti, ma non è il motto dei Lannister: quello ufficiale è \"Udite il mio ruggito\"."
+          "answer": "Ornitorinco",
+          "funFact": "In casa è un animale domestico che non fa niente; appena resta solo mette il cappello e diventa l'Agente P."
         },
         {
           "value": 300,
@@ -105,29 +106,29 @@ window.JEOPARDY_2 = {
         },
         {
           "value": 400,
-          "type": "multiple",
-          "question": "In Squid Game, quale di queste forme NON c'è nel gioco del biscotto?",
+          "type": "open",
+          "question": "In Scooby-Doo, come si chiama il furgone della banda?",
           "options": [
-            "Stella",
-            "Quadrato",
-            "Ombrello",
-            "Triangolo"
+            "Scooby Mobile",
+            "Mystery Machine",
+            "Ghost Wagon",
+            "Fantasmobile"
           ],
-          "answer": "Quadrato",
-          "funFact": "Le forme del biscotto sono cerchio, triangolo, stella e ombrello. Il quadrato sta sulle maschere delle guardie e sul biglietto d'invito."
+          "answer": "Mystery Machine",
+          "funFact": "Azzurro e verde, con i fiori arancioni: è rimasto uguale dal 1969."
         },
         {
           "value": 500,
           "type": "open",
-          "question": "Di che razza è Scooby-Doo?",
+          "question": "Nei Simpson tutti hanno quattro dita per mano. Chi è l'unico ad averne cinque?",
           "options": [
-            "San Bernardo",
-            "Alano",
-            "Labrador",
-            "Dobermann"
+            "Gesù",
+            "Buddha",
+            "Dio",
+            "Maria"
           ],
-          "answer": "Alano",
-          "funFact": "Un alano disegnato apposta \"sbagliato\": zampe storte, mento sfuggente e schiena curva, il contrario di un cane da concorso."
+          "answer": "Dio",
+          "funFact": "Quando compare, Dio ha cinque dita e il volto sempre fuori dall'inquadratura. In qualche puntata cinque dita le ha anche Gesù."
         }
       ]
     },
@@ -138,54 +139,25 @@ window.JEOPARDY_2 = {
         {
           "value": 100,
           "type": "multiple",
-          "question": "Secondo la tradizione, in che giorno si fa l'albero di Natale?",
+          "question": "Nel presepe, quando si mette Gesù Bambino nella mangiatoia?",
           "options": [
-            "1 dicembre",
-            "8 dicembre",
-            "13 dicembre",
-            "24 dicembre"
+            "L'8 dicembre",
+            "La notte del 24",
+            "Il 25 a pranzo",
+            "Il 6 gennaio"
           ],
-          "answer": "8 dicembre",
-          "funFact": "È il giorno dell'Immacolata. A Milano si anticipa al 7, Sant'Ambrogio; a Bari al 6, San Nicola."
+          "answer": "La notte del 24",
+          "funFact": "Il presepe si fa l'8 dicembre, ma la mangiatoia resta vuota fino a mezzanotte. Il 6 gennaio arrivano i Re Magi."
         },
         {
           "value": 200,
           "type": "open",
-          "question": "Quali doni portarono i Re Magi?",
-          "answer": "Oro, incenso e mirra",
-          "funFact": "La mirra è una resina profumata: si usava per unguenti e profumi.",
-          "bonus": {
-            "points": 100,
-            "question": "e come si chiamano i tre Magi?",
-            "answer": "Gaspare, Melchiorre e Baldassarre"
-          }
+          "question": "Nel \"Canto di Natale\" di Dickens, quanti sono gli spiriti del Natale che visitano Scrooge?",
+          "answer": "3",
+          "funFact": "Natale passato, presente e futuro. Prima di loro passa il fantasma del vecchio socio Marley, che li annuncia."
         },
         {
           "value": 300,
-          "type": "multiple",
-          "question": "Vero o falso: è stata la Coca-Cola a vestire Babbo Natale di rosso.",
-          "options": [
-            "Vero",
-            "Falso"
-          ],
-          "answer": "Falso",
-          "funFact": "Babbo Natale vestito di rosso si vedeva già nelle illustrazioni dell'Ottocento. Le pubblicità della Coca-Cola, dal 1931, lo hanno solo reso famoso così in tutto il mondo."
-        },
-        {
-          "value": 400,
-          "type": "multiple",
-          "question": "In \"Una poltrona per due\", quanto scommettono tra loro i fratelli Duke?",
-          "options": [
-            "1 dollaro",
-            "100 dollari",
-            "1 milione di dollari",
-            "Una poltrona"
-          ],
-          "answer": "1 dollaro",
-          "funFact": "Rovinano la vita a un uomo per un dollaro. In Italia il film è l'appuntamento fisso della vigilia su Italia 1."
-        },
-        {
-          "value": 500,
           "type": "open",
           "question": "Nella smorfia napoletana, quale numero della tombola è \"la paura\"?",
           "options": [
@@ -196,6 +168,20 @@ window.JEOPARDY_2 = {
           ],
           "answer": "90",
           "funFact": "Il 17 è la disgrazia, il 47 il morto, il 77 le gambe delle donne."
+        },
+        {
+          "value": 400,
+          "type": "open",
+          "question": "Quanti numeri ci sono su una cartella della tombola?",
+          "answer": "15",
+          "funFact": "Tre righe da cinque numeri ciascuna: per questo dopo la cinquina si va dritti alla tombola."
+        },
+        {
+          "value": 500,
+          "type": "open",
+          "question": "Visto dall'alto, il pandoro è una stella: a quante punte?",
+          "answer": "8",
+          "funFact": "Lo stampo a otto punte è quello brevettato da Domenico Melegatti a Verona, nel 1894."
         }
       ]
     },
@@ -205,36 +191,24 @@ window.JEOPARDY_2 = {
       "questions": [
         {
           "value": 100,
-          "type": "multiple",
-          "question": "A Uno, quante carte riceve ogni giocatore all'inizio?",
-          "options": [
-            "5",
-            "7",
-            "8",
-            "10"
-          ],
-          "answer": "7",
-          "funFact": "Chi resta con una carta sola deve gridare \"Uno!\": se se ne dimentica e gli altri se ne accorgono, ne pesca due."
+          "type": "open",
+          "question": "A scopa, quali sono i quattro punti di una mano, scope a parte?",
+          "answer": "Carte, denari, settebello e primiera",
+          "funFact": "Chi ha più carte, chi ha più denari, chi ha il sette di denari e chi ha la primiera migliore. In più, ogni scopa vale un punto."
         },
         {
           "value": 200,
-          "type": "multiple",
-          "question": "A briscola, quale carta vale di più dopo l'asso?",
-          "options": [
-            "Il re",
-            "Il tre",
-            "Il cavallo",
-            "Il sette"
-          ],
-          "answer": "Il tre",
-          "funFact": "L'asso vale 11 punti, il tre 10. Poi vengono re (4), cavallo (3) e fante (2). In tutto il mazzo ci sono 120 punti: si vince con 61."
+          "type": "open",
+          "question": "Come si chiamano i due mazzi di carte del Monopoly?",
+          "answer": "Imprevisti e Probabilità",
+          "funFact": "È da lì che arriva il famoso \"Andate in prigione senza passare dal Via\"."
         },
         {
           "value": 300,
           "type": "open",
-          "question": "Indovinello: più pezzi mi togli, più divento alto. Ma a furia di crescere, crollo. Che gioco sono?",
-          "answer": "Jenga",
-          "funFact": "\"Jenga\" in swahili vuol dire \"costruire\": l'inventrice, Leslie Scott, è cresciuta in Africa orientale."
+          "question": "Indovinello: per vincere devi parlare, ma guai a dire la parola giusta. Che gioco sono?",
+          "answer": "Tabù",
+          "funFact": "Se scappa una parola vietata, l'avversario suona e la carta è persa."
         },
         {
           "value": 400,
@@ -246,15 +220,15 @@ window.JEOPARDY_2 = {
         {
           "value": 500,
           "type": "open",
-          "question": "A scopa, quale carta vale di più per la primiera?",
+          "question": "A freccette, qual è il punteggio massimo che si può fare con una sola freccetta?",
           "options": [
-            "L'asso",
-            "Il re",
-            "Il sette",
-            "Il sei"
+            "20",
+            "50",
+            "60",
+            "100"
           ],
-          "answer": "Il sette",
-          "funFact": "Il sette vale 21 punti, il sei 18, l'asso 16. Per questo il settebello, il sette di denari, fa così gola."
+          "answer": "60",
+          "funFact": "È il triplo 20. Il centro pieno vale \"solo\" 50. Con tre freccette il massimo è 180."
         }
       ]
     },
@@ -264,37 +238,6 @@ window.JEOPARDY_2 = {
       "questions": [
         {
           "value": 100,
-          "type": "multiple",
-          "question": "Secondo il galateo, quale di queste frasi a tavola non si dovrebbe dire?",
-          "options": [
-            "Grazie",
-            "Buon appetito",
-            "Mi passi il sale?",
-            "Era tutto buonissimo"
-          ],
-          "answer": "Buon appetito",
-          "funFact": "Per il galateo a tavola ci si va per stare insieme, non per fame: si comincia quando comincia la padrona di casa, senza dire niente."
-        },
-        {
-          "value": 200,
-          "type": "open",
-          "question": "Metti un uovo in un bicchiere d'acqua: come capisci se è fresco?",
-          "answer": "Va a fondo e resta sdraiato",
-          "funFact": "Invecchiando l'uovo perde acqua e dentro si allarga la camera d'aria: prima si alza in piedi sul fondo, poi galleggia. Se galleggia, meglio buttarlo."
-        },
-        {
-          "value": 300,
-          "type": "multiple",
-          "question": "Vero o falso: le arachidi sono legumi, come fagioli e piselli.",
-          "options": [
-            "Vero",
-            "Falso"
-          ],
-          "answer": "Vero",
-          "funFact": "Crescono sotto terra, dentro un baccello. Noci e nocciole, invece, crescono sugli alberi."
-        },
-        {
-          "value": 400,
           "type": "multiple",
           "question": "Quale pasta ha un nome che vuol dire \"piccoli vermi\"?",
           "options": [
@@ -307,11 +250,42 @@ window.JEOPARDY_2 = {
           "funFact": "Gli spaghetti sono \"piccoli spaghi\", le linguine \"piccole lingue\", le farfalle… farfalle."
         },
         {
+          "value": 200,
+          "type": "open",
+          "question": "Quanti centilitri contiene una normale bottiglia di vino?",
+          "answer": "75",
+          "funFact": "Tre quarti di litro. La magnum ne contiene il doppio: un litro e mezzo."
+        },
+        {
+          "value": 300,
+          "type": "multiple",
+          "question": "Vero o falso: un espresso ha più caffeina di una tazza di caffè americano.",
+          "options": [
+            "Vero",
+            "Falso"
+          ],
+          "answer": "Falso",
+          "funFact": "L'espresso è più concentrato, ma è poco: una tazzina ha meno caffeina di una tazza grande di americano."
+        },
+        {
+          "value": 400,
+          "type": "open",
+          "question": "Quanti mesi almeno deve stagionare il Parmigiano Reggiano?",
+          "options": [
+            "6",
+            "12",
+            "24",
+            "36"
+          ],
+          "answer": "12",
+          "funFact": "Dodici mesi è il minimo per potersi chiamare Parmigiano Reggiano. Poi si arriva a 24, 36 e anche oltre."
+        },
+        {
           "value": 500,
           "type": "open",
-          "question": "Quali sono i sette ingredienti del pesto alla genovese?",
-          "answer": "Basilico, aglio, pinoli, Parmigiano, Pecorino, olio extravergine e sale",
-          "funFact": "È la ricetta del Consorzio del Pesto Genovese. Il mortaio è di marmo, il pestello di legno."
+          "question": "Sul guscio delle uova è stampato un codice: cosa indica la prima cifra, da 0 a 3?",
+          "answer": "Il tipo di allevamento",
+          "funFact": "0 biologico, 1 all'aperto, 2 a terra, 3 in gabbia. Subito dopo viene la sigla del paese: IT per l'Italia."
         }
       ]
     }
