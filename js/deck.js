@@ -1,8 +1,9 @@
 // Gioco a mazzo singolo: carte numerate, un indizio e una soluzione da rivelare.
 (function () {
   "use strict";
-  const { el, store, openQuestion, award } = window.Xmas;
-  const game = window.DECK; // { key, cards, revealLabel, qClass, label }
+  const { el, store, openQuestion, pickSet, award } = window.Xmas;
+  // con più mazzi (window.DECK_SETS) si sceglie dalla testata; ognuno ha la sua "key" e ricorda le sue carte
+  const game = window.DECK_SETS ? pickSet(window.DECK_SETS, "Mazzo").game : window.DECK; // { key, cards, revealLabel, qClass, label }
   const st = store(`natale-${game.key}-v1`, { used: {} });
   const used = st.data.used;
   const deck = document.querySelector(".deck");

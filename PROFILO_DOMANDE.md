@@ -103,6 +103,18 @@ Tutte e cinque le categorie sono decise. Ordine sul tabellone: Disney, Pixar & D
 
 Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie TV, Natale 300 e 500. Scritte o corrette dall'utente: Disney 100 (Kung Fu Panda) e 500 (Balto), renne, santo, Giochi, A tavola.
 
+## Jeopardy: tabellone 2 (sul sito, ⏳ da approvare)
+
+Stesse cinque categorie, domande nuove scritte da Claude. Il tabellone 1 resta com'è: si cambia dalla testata ("Tabellone 1" / "Tabellone 2") e ognuno ricorda le sue caselle. File: `data/jeopardy-2.js`.
+
+| | Disney, Pixar & DreamWorks | Cartoni & Serie TV | Natale | Giochi | A tavola |
+|---|---|---|---|---|---|
+| 100 | Shrek: gli orchi sono come… (Cipolle; trappola Torte) | Lumaca di SpongeBob (Gary) | Giorno dell'albero (8 dicembre) | Carte a testa a Uno (7) | Galateo: la frase da non dire (Buon appetito) |
+| 200 | Il topo di Ratatouille (Rémy; trappola Ratatouille) | Motto degli Stark (trappola Lannister) | Doni dei Magi + bonus nomi | Briscola: la carta dopo l'asso (il tre) | Uovo fresco nell'acqua (va a fondo) |
+| 300 | Emozioni di Inside Out (5) + bonus elenco | I tre Pokémon iniziali | Vero o falso: Coca-Cola e il rosso di Babbo Natale (Falso) | Indovinello sagace: Jenga | Vero o falso: arachidi legumi (Vero) |
+| 400 | Numero di Saetta McQueen (95) | Squid Game: forma che non c'è (Quadrato) | Scommessa in "Una poltrona per due" (1 dollaro) | Facce opposte del dado (7) | Pasta "piccoli vermi" (Vermicelli) |
+| 500 | Le tre regole del Genio | Razza di Scooby-Doo (Alano; opzioni su richiesta) | Smorfia: la paura (90; opzioni su richiesta) | Scopa: carta migliore per la primiera (il sette; opzioni su richiesta) | I sette ingredienti del pesto |
+
 ## Riserve (per sostituire al volo le domande scartate)
 
 | Categoria | Domanda | Risposta |
@@ -127,7 +139,8 @@ Domande scritte da Claude ancora da approvare: Disney 200–400, Cartoni & Serie
 - **Il gusto giusto:** parole di Natale e soprattutto **le cose che si vivono davvero durante le feste** (tredicesima, pranzo di Natale, pisolino, brindisi, petardi, ferie, shopping, saldi, discorso del Presidente). Non parole già usate negli altri giochi.
 - **Formato:** lettere mescolate parola per parola, con gli spazi tra le parole; mescolamento "forte" (poche lettere al loro posto). Niente apostrofi.
 - **Aiuto:** bottone "Aggiungi una lettera", che scopre la soluzione una lettera alla volta in ordine sparso; l'ultima non si regala. Nel file: `"letterHint": true`.
-- Mazzo attuale (24): Stella cometa · Capodanno · Epifania · Tombola · Lenticchie · Pinocchio · Risiko · Tortellini · Pinguino · Pantofole · Tredicesima · Pranzo di Natale · Pisolino · Brindisi · Petardi · Cartolina · Ferie · Shopping · Addobbi · Discorso del Presidente · Saldi · Cotillon · Tavolata · Mezzanotte.
+- Mazzo 1 (24): Stella cometa · Capodanno · Epifania · Tombola · Lenticchie · Pinocchio · Risiko · Tortellini · Pinguino · Pantofole · Tredicesima · Pranzo di Natale · Pisolino · Brindisi · Petardi · Cartolina · Ferie · Shopping · Addobbi · Discorso del Presidente · Saldi · Cotillon · Tavolata · Mezzanotte.
+- **Mazzo 2** (24, ⏳ da approvare; `data/anagrammi-2.js`, si sceglie dalla testata): Scontrino · Abbuffata · Stelline · Tovaglia rossa · Scopone · Bollicine · Digestivo · Oroscopo · Dieta · Bigliettino · Cinquina · Telecomando · Fila alle casse · Parcheggio · Gruppo di famiglia · Antipasto · Datteri · Pensierino · Maratona di film · Calendario · Briciole · Suocera · Segnaposto · Sveglia.
 - **Scartate:** Torrone, Struffoli, Panforte, Cotechino, Spumante, Mangiatoia, Betlemme, Muschio, Agrifoglio, Vischio, Puntale, Candela, Fiocco di neve, Pettirosso, Settimana bianca, Santo Stefano, Cenone, Zampogna, Buone feste, Cenerentola, Ratatouille, Stranger Things, Squid Game, Scooby Doo, Scarabeo, Cluedo, Parmigiano, Lasagne, Snowboard, Ciaspole, Orso polare, Sciarpa, Piumone, Cappuccetto Rosso, Spiderman, Fisarmonica, Pallavolo, Pompiere, Mongolfiera, Arcobaleno, Melograno, Girasole, Groenlandia, Astronauta, Flamenco, Ombrello, Popcorn, Indigestione, Parenti, Avanzi, Mercante in fiera, Carta regalo, Frutta secca, Capitone, Nevicata, Videochiamata, Lotteria Italia, Regalo riciclato, Buoni propositi, Bilancia.
 
 ## La catena

@@ -30,9 +30,9 @@
   }
 
   // Jeopardy: una tabella per categoria
-  const jeo = window.JEOPARDY;
-  if (jeo) {
-    section("jeopardy", "Jeopardy", ...jeo.categories.map((c) => el("div", { class: "sol-cat" },
+  for (const [id, title, jeo] of [["jeopardy", "Jeopardy 1", window.JEOPARDY], ["jeopardy-2", "Jeopardy 2", window.JEOPARDY_2]]) {
+    if (!jeo) continue;
+    section(id, title, ...jeo.categories.map((c) => el("div", { class: "sol-cat" },
       el("h3", null, c.name),
       table(["Punti", "Domanda", "Risposta"], c.questions.map((q) => el("tr", null,
         el("td", { class: "sol-num" }, String(q.value)),
@@ -55,7 +55,8 @@
   const decks = [
     ["indovina", "Indovina la domanda", window.SOL_INDOVINA, ["#", "Argomento", "Sullo schermo", "Domanda da indovinare"]],
     ["emoji", "Natale in emoji", window.SOL_EMOJI, ["#", "Categoria", "Emoji", "Soluzione"]],
-    ["anagrammi", "Anagrammi di Natale", window.SOL_ANAGRAMMI, ["#", "Categoria", "Lettere", "Parola"]],
+    ["anagrammi", "Anagrammi 1", window.SOL_ANAGRAMMI, ["#", "Categoria", "Lettere", "Parola"]],
+    ["anagrammi-2", "Anagrammi 2", window.SOL_ANAGRAMMI_2, ["#", "Categoria", "Lettere", "Parola"]],
   ];
   for (const [id, title, d, head] of decks) {
     if (!d) continue;

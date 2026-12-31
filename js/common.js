@@ -318,6 +318,19 @@
     return { box, close };
   }
 
+  // ---------- più versioni dello stesso gioco (tabellone 1 e 2, mazzo 1 e 2) ----------
+  // Si sceglie con ?set=N nell'indirizzo; senza, vale l'ultima. I link per cambiare stanno nella testata.
+  function pickSet(list, label) {
+    const asked = parseInt(new URLSearchParams(location.search).get("set"), 10);
+    const index = asked >= 1 && asked <= list.length ? asked - 1 : list.length - 1;
+    const reset = document.getElementById("reset");
+    if (reset && list.length > 1) {
+      list.forEach((g, i) => reset.before(el("a", { href: `?set=${i + 1}`, class: i === index ? "on" : "",
+        "aria-current": i === index ? "page" : false }, `${label} ${i + 1}`)));
+    }
+    return { game: list[index], index };
+  }
+
   // ---------- squadre: una sola classifica per tutta la serata ----------
   // Si creano dalla home; in ogni gioco si vedono in basso e prendono punti.
   const TEAMS_KEY = "natale-squadre-v1";
@@ -411,7 +424,7 @@
     label();
   }
 
-  window.Xmas = { el, store, openQuestion, openStage, award };
+  window.Xmas = { el, store, openQuestion, openStage, pickSet, award };
   document.addEventListener("DOMContentLoaded", () => {
     snow(); garland(); trees();
     const bar = document.querySelector(".scores");

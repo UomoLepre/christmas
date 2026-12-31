@@ -4,6 +4,7 @@ Giochi a quiz per una serata di Natale tra amici: si collega il PC alla TV, uno 
 
 - **Jeopardy** (`jeopardy.html`): 5 categorie × 5 domande, da 100 a 500 punti. Due categorie "da ragazze", due "da ragazzi", una natalizia.
 - **Lui vs Lei** (`lui-vs-lei.html`): i ragazzi rispondono alle domande da ragazze, le ragazze a quelle da ragazzi. 16 carte per parte.
+- Jeopardy e Anagrammi hanno due versioni: **Tabellone 1 / 2** e **Mazzo 1 / 2**, da scegliere nella testata (o con `?set=1`, `?set=2`). Si apre l'ultima; le vecchie restano in `data/jeopardy.js` e `data/anagrammi.js`, le nuove in `data/jeopardy-2.js` e `data/anagrammi-2.js`.
 - **Indovina la domanda** (`indovina-la-domanda.html`): sullo schermo appare la risposta, bisogna trovare la domanda. 24 carte, Natale e cultura pop.
 - **Natale in emoji** (`natale-in-emoji.html`): film, canzoni e tradizioni natalizie da indovinare dalle emoji. 24 carte.
 - **La catena** (`la-catena.html`): sette parole legate una all'altra, la prima e l'ultima già scoperte. Si sceglie se partire dall'alto o dal basso (o si clicca la parola che si vuole), poi si scopre una lettera alla volta o la parola intera. 10 catene in `data/catena.js`.

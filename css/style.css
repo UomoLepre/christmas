@@ -180,7 +180,8 @@ button { cursor: pointer; }
   padding: .35em .9em; font-size: clamp(.85rem, 1.1vw, 1.15rem);
   color: var(--snow); text-decoration: none;
 }
-.top a:hover, .ghost:hover { border-color: var(--gold); color: var(--gold); }
+.top a:hover, .ghost:hover, .top a.on { border-color: var(--gold); color: var(--gold); }
+.top a.on { background: rgba(247, 192, 58, .16); }
 
 /* ---------- tabellone ---------- */
 .board {
